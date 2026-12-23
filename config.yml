@@ -1,6 +1,6 @@
 # Everything you are likely to change lives here.
 brand: "Robotics Roles Daily"
-handle: "@your_handle"          # shown in the video and captions
+handle: "@robotics.everything"          # shown in the video and captions
 
 timezone: "America/New_York"
 
@@ -16,7 +16,7 @@ include_phd_only: true
 post_reel: true
 post_carousel: true
 hashtags: ["#robotics", "#roboticsjobs", "#internships", "#newgrad", "#engineeringjobs"]
-graph_api: "https://graph.instagram.com/v26.0"
+graph_api: "https://graph.facebook.com/v26.0"
 
 # Optional second opinion on ambiguous titles. Used only if ANTHROPIC_API_KEY is set.
 llm_model: "claude-haiku-5-5"

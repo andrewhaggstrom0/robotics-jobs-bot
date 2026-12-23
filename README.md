@@ -23,13 +23,17 @@ When the run finishes, open `preview.html` on your Pages site to see that day's 
 **3. Get an Instagram token.**
 1. In the Instagram app, switch the account to Professional (Creator or Business).
 2. At https://developers.facebook.com/apps create an app with the use case
-   "Manage messaging & content on Instagram", then open "API setup with Instagram login".
-3. Under "Generate access tokens", add your account and generate a token. It needs
-   `instagram_business_basic` and `instagram_business_content_publish`. It lasts 60 days.
-   App review is not needed for an account you own.
-4. Store it. The command prompts for the value, so it stays out of your shell history:
+   "Manage messaging & content on Instagram", owned by a business portfolio. Choose Customize,
+   then "API setup with Unified login".
+3. Under "Configure your app", create a configuration that includes `instagram_basic` and
+   `instagram_content_publish`, with a token that never expires. Any HTTPS page of yours works as
+   the redirect URL, such as your Pages site.
+4. Under "Generate access tokens", add your account, accept the invite on instagram.com
+   (Settings > Website permissions > Apps and websites > Tester invites), then generate the token.
+5. Store it, then check it. The check posts nothing.
 
        gh secret set IG_ACCESS_TOKEN
+       gh workflow run check-token.yml
 
 **4. Turn posting on.**
 
@@ -38,17 +42,7 @@ When the run finishes, open `preview.html` on your Pages site to see that day's 
 
 Open the run, check the preview, then choose Review deployments > Approve.
 
-**5. Automatic token renewal.** Create a fine-grained token at
-https://github.com/settings/personal-access-tokens limited to this repo, with
-Repository permissions > Secrets: Read and write. Then:
-
-    gh secret set SECRETS_PAT
-    gh workflow run refresh-token.yml
-
-Instagram refuses to refresh a token less than 24 hours old, so run the second command a day
-later. When this GitHub token expires, make a new one.
-
-**6. Put the Pages URL in your Instagram bio.**
+**5. Put the Pages URL in your Instagram bio.**
 
 ## Role numbers
 

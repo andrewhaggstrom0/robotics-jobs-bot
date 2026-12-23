@@ -154,17 +154,18 @@ class FakeReply:
 
 
 class FakeMeta:
-    """Behaves like graph.instagram.com, and can lose the reply to a publish call."""
+    """Behaves like graph.facebook.com, and can lose the reply to a publish call."""
 
     def __init__(self, lose_reply=False, fail_carousel=False):
         self.n, self.published, self.calls = 0, [], []
+        self.accounts = [{"id": "77", "username": "t"}]
         self.lose, self.fail = lose_reply, fail_carousel
 
     def request(self, method, url, timeout=None, params=None, data=None):
         path, d = url.split("/v26.0/")[1], params or data
         self.calls.append((method, path, d))
-        if path == "me":
-            return FakeReply({"user_id": "77", "username": "t"})
+        if path == "me/assigned_instagram_accounts":
+            return FakeReply({"data": self.accounts})
         if path == "77/media":
             if self.fail and d.get("media_type") == "CAROUSEL":
                 return FakeReply({"error": {"message": "bad children"}}, 400)
@@ -183,10 +184,10 @@ class Publish(unittest.TestCase):
     m = dict(date="2026-12-22", dir="media/x", reel=True, reel_caption="r", carousel_caption="c",
              slides=[{"file": "1.jpg", "alt": "a"}, {"file": "2.jpg", "alt": "b"}],
              reel_keys=["a"], all_keys=["a", "b"])
-    cfg = dict(post_reel=True, post_carousel=True)
+    cfg = dict(post_reel=True, post_carousel=True, handle="@T")
 
     def go(self, meta, posted):
-        ig = publish.Instagram("SECRET", "https://graph.instagram.com/v26.0", sleep=lambda s: 0)
+        ig = publish.Instagram("SECRET", "https://graph.facebook.com/v26.0", sleep=lambda s: 0)
         ig.http.request = meta.request
         saves = []
         with mock.patch.object(publish, "wait_until_live"):
@@ -204,6 +205,18 @@ class Publish(unittest.TestCase):
         reel = next(d for _, p, d in meta.calls if p == "77/media")
         self.assertEqual((reel["media_type"], reel["video_url"]), ("REELS", "https://p/media/x/reel.mp4"))
         self.assertNotIn("SECRET", json.dumps(meta.calls))
+
+    def test_picks_the_right_account(self):
+        meta = FakeMeta()
+        meta.accounts = [{"id": "1", "username": "personal"}, {"id": "77", "username": "t"}]
+        self.go(meta, {"jobs": {}, "posts": {}})
+        self.assertEqual(len(meta.published), 2)
+        for wrong in ([], [{"id": "1", "username": "a"}, {"id": "2", "username": "b"}]):
+            meta = FakeMeta()
+            meta.accounts = wrong
+            with self.assertRaises(RuntimeError):
+                self.go(meta, {"jobs": {}, "posts": {}})
+            self.assertEqual(meta.published, [])
 
     def test_lost_reply_does_not_double_post(self):
         meta = FakeMeta(lose_reply=True)

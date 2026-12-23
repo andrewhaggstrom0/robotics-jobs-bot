@@ -1,4 +1,4 @@
-"""Publish through Instagram's official API (Instagram Login, graph.instagram.com).
+"""Publish through Instagram's official API (Unified Login, graph.facebook.com).
 
 Meta downloads the media itself, so every file must already be live at a public URL.
 The token travels in a header, never in a URL, so it cannot end up in a log.
@@ -28,9 +28,21 @@ class Instagram:
                                f"{e.get('error_user_msg') or e.get('message') or 'no details'}")
         return body
 
-    def me(self):
-        d = self.call("GET", "me", fields="user_id,username")
-        return (d.get("data") or [d])[0]
+    def account(self, handle):
+        """The Instagram account this token may post to. With Unified Login, /me is a system user."""
+        found = self.call("GET", "me/assigned_instagram_accounts", fields="id,username").get("data", [])
+        if not found:
+            raise RuntimeError("The token works but has no Instagram account attached. Generate it "
+                               "again and choose your account when Meta asks.")
+        if len(found) == 1:
+            return found[0]
+        want = handle.lstrip("@").lower()
+        match = [a for a in found if a.get("username", "").lower() == want]
+        if not match:
+            names = ", ".join(a.get("username", "?") for a in found)
+            raise RuntimeError(f"The token covers several accounts ({names}). Set handle in config.yml "
+                               "to the one to post from.")
+        return match[0]
 
     def status(self, container):
         d = self.call("GET", container, fields="status_code,status")
@@ -104,8 +116,8 @@ def run(manifest, base, cfg, posted, save, now, dry_run=False, client=None):
         print("Dry run: media is live, nothing was sent to Instagram.")
         return
     ig = client or Instagram(os.environ["IG_ACCESS_TOKEN"].strip(), cfg["graph_api"])
-    who = ig.me()
-    user = who.get("user_id") or who["id"]
+    who = ig.account(cfg["handle"])
+    user = who["id"]
     print(f"Posting as @{who.get('username')}")
 
     def record(kind, media_id, keys):
@@ -123,15 +135,3 @@ def run(manifest, base, cfg, posted, save, now, dry_run=False, client=None):
     if want_car:
         record("carousel", ig.carousel(user, slides, m["carousel_caption"]), m["all_keys"])
 
-
-def refresh(token, api):
-    host = api.rsplit("/", 1)[0]
-    try:
-        r = requests.get(f"{host}/refresh_access_token", timeout=60,
-                         params={"grant_type": "ig_refresh_token", "access_token": token})
-        body = r.json()
-    except Exception as e:
-        raise SystemExit(f"Refresh failed: {type(e).__name__}")  # the message would hold the token
-    if "access_token" not in body:
-        raise SystemExit(f"Refresh refused: {body.get('error', {}).get('message', r.status_code)}")
-    return body["access_token"], body.get("expires_in", 0) // 86400

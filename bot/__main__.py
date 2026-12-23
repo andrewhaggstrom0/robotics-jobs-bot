@@ -1,4 +1,4 @@
-"""python -m bot build | publish --base-url URL | whoami | check-boards | refresh-token --out FILE"""
+"""python -m bot build | publish --base-url URL | whoami | check-boards"""
 import argparse
 import json
 import os
@@ -123,7 +123,11 @@ def do_publish(a):
 
 
 def whoami(_):
-    print(publish.Instagram(os.environ["IG_ACCESS_TOKEN"].strip(), CFG["graph_api"]).me())
+    ig = publish.Instagram(os.environ["IG_ACCESS_TOKEN"].strip(), CFG["graph_api"])
+    who = ig.account(CFG["handle"])
+    limit = ig.call("GET", f"{who['id']}/content_publishing_limit", fields="quota_usage")
+    print(f"Token works. Posts will go to @{who.get('username')}. "
+          f"Used today: {(limit.get('data') or [{}])[0].get('quota_usage', 0)}")
 
 
 def check_boards(_):
@@ -141,14 +145,6 @@ def check_boards(_):
     sys.exit(1 if bad else 0)
 
 
-def refresh_token(a):
-    token, days = publish.refresh(os.environ["IG_ACCESS_TOKEN"].strip(), CFG["graph_api"])
-    fd = os.open(a.out, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
-    with os.fdopen(fd, "w") as f:
-        f.write(token)
-    print(f"Token refreshed, valid for {days} days.")
-
-
 p = argparse.ArgumentParser(prog="python -m bot")
 s = p.add_subparsers(required=True)
 s.add_parser("build").set_defaults(f=build)
@@ -159,9 +155,6 @@ q.add_argument("--dry-run", action="store_true")
 q.set_defaults(f=do_publish)
 s.add_parser("whoami").set_defaults(f=whoami)
 s.add_parser("check-boards").set_defaults(f=check_boards)
-q = s.add_parser("refresh-token")
-q.add_argument("--out", required=True)
-q.set_defaults(f=refresh_token)
 if __name__ == "__main__":
     args = p.parse_args()
     args.f(args)
