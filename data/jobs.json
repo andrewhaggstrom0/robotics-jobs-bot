@@ -9687,31 +9687,6 @@
   "title": "Summer Intern - Machine Learning - Planning/Prediction",
   "url": "https://careers.withwaymo.com/jobs?gh_jid=8262154"
  },
- "waymo|summer intern research post training": {
-  "company": "Waymo",
-  "discipline": "research",
-  "feed": "intern",
-  "id": "waymo|summer intern research post training",
-  "intern_flag": false,
-  "key": "gh-8257006",
-  "keys": [
-   "gh-8257006"
-  ],
-  "level": "intern",
-  "locations": [
-   "San Francisco, CA",
-   "Mountain View, CA"
-  ],
-  "n": null,
-  "pay": null,
-  "phd": true,
-  "phd_only": true,
-  "posted": 1791594526,
-  "scope": "robotics",
-  "source": "simplify:intern",
-  "title": "Summer Intern - Research - Post Training",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8257006"
- },
  "waymo|vehicle dynamics modeling and simulation intern ms phd": {
   "company": "Waymo",
   "discipline": "research",
