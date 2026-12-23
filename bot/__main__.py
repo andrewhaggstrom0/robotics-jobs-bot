@@ -55,6 +55,9 @@ def github(name, text):
 
 
 def build(_):
+    book = load("numbers.json")
+    # Checked first, so a mistyped number stops the run before any work is done.
+    pick.update_blocked(book, os.environ.get("BLOCK"), os.environ.get("UNBLOCK"))
     ts = sources.now_ts()
     tz = ZoneInfo(CFG["timezone"])
     t = datetime.fromtimestamp(ts, tz)
@@ -62,8 +65,8 @@ def build(_):
     yes, unsure = classify.classify(raw)
     yes += classify.second_opinion(unsure, CFG["llm_model"])
     jobs = pick.carry_over(pick.merge(yes), load("jobs.json"), set(failed))
+    jobs = pick.drop_blocked(jobs, book)
     reel, carousel = pick.choose(jobs, load("posted.json")["jobs"], CFG, ts)
-    book = load("numbers.json")
     ready = len(carousel) >= CFG["min_new_roles"]
     pick.number(jobs, carousel if ready else [], book)
     if ready:

@@ -134,6 +134,20 @@ class Pick(unittest.TestCase):
         pick.number([renamed], [renamed], book)
         self.assertEqual((renamed["n"], book["next"]), (1, 3))
 
+    def test_blocked_roles_stay_gone(self):
+        book = {"next": 1, "numbers": {}}
+        a, b = self.ready(job("Robotics Intern A"), job("Robotics Intern B"))
+        pick.number([a, b], [a, b], book)
+        pick.update_blocked(book, "#1, ")
+        self.assertEqual([j["n"] for j in pick.drop_blocked([a, b], book)], [2])
+        pick.update_blocked(book, None, None)  # the next day
+        retitled = {**a, "id": "acme|new title"}
+        self.assertEqual(pick.drop_blocked([retitled], book), [])
+        with self.assertRaises(SystemExit):
+            pick.update_blocked(book, "99")
+        pick.update_blocked(book, "", "1")
+        self.assertEqual(len(pick.drop_blocked([a, b], book)), 2)
+
     def test_company_colors(self):
         colors = {"companies": {"Waymo": "#00E89D"}, "palette": ["#00E090", "#1F5FD6", "#E85D1F"]}
         book = {"next": 1, "numbers": {}}  # a book saved before colors existed
@@ -165,6 +179,9 @@ class Pick(unittest.TestCase):
         prev = {j["id"]: j for j in self.ready(job("Robotics Intern"))}
         self.assertEqual(len(pick.carry_over([], prev, {"ashby:x"})), 1)
         self.assertEqual(len(pick.carry_over([], prev, set())), 0)
+        # The same posting, seen today through another source under a different title.
+        again = [{**j, "id": "acme|other title"} for j in prev.values()]
+        self.assertEqual(len(pick.carry_over(again, prev, {"ashby:x"})), 1)
 
 
 class FakeReply:

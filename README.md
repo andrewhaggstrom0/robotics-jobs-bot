@@ -53,6 +53,9 @@ than `#214`, because Instagram treats the latter as a hashtag.
 ## Day to day
 
 - **Skip a day:** do not approve. The roles stay in line until they are 7 days old.
+- **Remove a role:** before approving, run `gh workflow run daily.yml -f block="29 19"` with the
+  numbers from the cards. It rebuilds the post without them, and they never come back, on the jobs
+  page either. Undo with `-f unblock="29"`.
 - **Go fully automatic:** repo Settings > Environments > instagram, remove yourself as reviewer.
 - **Stop posting:** `gh variable set PUBLISH_ENABLED --body false`
 - **Retry a failed post:** use "Re-run failed jobs" on that run. It sends only what is missing.

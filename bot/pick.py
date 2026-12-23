@@ -27,8 +27,9 @@ def merge(jobs):
 
 def carry_over(current, previous, failed):
     """If a source was down today, keep yesterday's roles from it instead of closing them."""
-    have = {j["id"] for j in current}
-    return current + [j for i, j in previous.items() if i not in have and j["source"] in failed]
+    have = {k for j in current for k in [j["id"], *j["keys"]]}
+    return current + [j for j in previous.values() if j["source"] in failed
+                      and not have & {j["id"], *j["keys"]}]
 
 
 def was_posted(job, posted):
@@ -84,6 +85,24 @@ def number(jobs, chosen, book):
             book["numbers"].setdefault(k, n)
     for j in [*jobs, *chosen]:
         j["n"] = known(j)
+
+
+def update_blocked(book, block="", unblock=""):
+    """Add or remove role numbers typed by a person, such as "29 19" or "#29, #19"."""
+    blocked = set(book.get("blocked", []))
+    given = set(book["numbers"].values())
+    for text, change in ((block, blocked.add), (unblock, blocked.discard)):
+        for n in map(int, re.findall(r"\d+", text or "")):
+            if n not in given:
+                raise SystemExit(f"There is no role #{n}. Check the number on its card.")
+            change(n)
+    book["blocked"] = sorted(blocked)
+
+
+def drop_blocked(jobs, book):
+    blocked = set(book["blocked"])
+    return [j for j in jobs
+            if not blocked & {book["numbers"].get(k) for k in [j["id"], *j["keys"]]}]
 
 
 def rgb(hex_color):
