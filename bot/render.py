@@ -1,6 +1,7 @@
 """Draw the Reel, its cover and the carousel slides.
 
-Look: robot-arm yellow, black type, white job cards. A two-link arm places each card.
+Look: white job cards on each company's color, robot-arm yellow for the opening and closing.
+A two-link arm places each card.
 """
 import math
 import subprocess
@@ -13,11 +14,11 @@ import imageio_ffmpeg
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
+from .pick import rgb
+
 FONTS = Path(__file__).resolve().parent.parent / "assets" / "fonts"
 YELLOW, INK, WHITE = (255, 205, 0), (22, 21, 18), (255, 255, 255)
 MUTED, RULE = (98, 94, 84), (222, 218, 206)
-CHIP = {"hardware": ((232, 72, 20), WHITE), "software": ((24, 72, 214), WHITE),
-        "research": ((14, 116, 84), WHITE), "robotics": (INK, YELLOW)}
 LEVEL = {"intern": "INTERNSHIP", "new_grad": "NEW GRAD"}
 
 W, H, FPS = 1080, 1920, 30
@@ -25,6 +26,21 @@ CARD_W, CARD_H = 900, 880
 CARD_X, CARD_Y = (W - CARD_W) // 2, 470
 TAB_W, TAB_H = 180, 34
 INTRO, PER_JOB, OUTRO = 2.6, 2.8, 2.8
+
+
+def light(c):
+    lin = [v / 3294.6 if v <= 10 else ((v / 255 + 0.055) / 1.055) ** 2.4 for v in c]
+    return 0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2]
+
+
+def on(c):
+    """Black or white, whichever reads better on this color."""
+    return max((INK, WHITE), key=lambda t: (max(light(t), light(c)) + 0.05)
+               / (min(light(t), light(c)) + 0.05))
+
+
+def blend(a, b, t):
+    return tuple(round(x + (y - x) * t) for x, y in zip(a, b))
 
 
 def font(size, weight="Bold"):
@@ -95,23 +111,35 @@ def chip(d, x, y, text, bg, fg, size=40):
     return x + w + 14
 
 
-def tabbed(fill=WHITE):
-    """Card with a grip tab on top, on the video's yellow so it can be pasted opaque."""
-    im = Image.new("RGB", (CARD_W, CARD_H + TAB_H), YELLOW)
+def tabbed(fill=WHITE, tab=INK):
+    """Card with a grip tab on top. Pixels outside its outline are masked when pasted."""
+    im = Image.new("RGB", (CARD_W, CARD_H + TAB_H), tab)
     d = ImageDraw.Draw(im)
     cx = CARD_W // 2
-    d.rounded_rectangle((cx - TAB_W // 2, 0, cx + TAB_W // 2, TAB_H + 30), 12, fill=INK)
+    d.rounded_rectangle((cx - TAB_W // 2, 0, cx + TAB_W // 2, TAB_H + 30), 12, fill=tab)
     d.rounded_rectangle((0, TAB_H, CARD_W - 1, TAB_H + CARD_H - 1), 26, fill=fill)
     return im, d
 
 
+def outline():
+    """Coverage of the card's shape (0 to 1), smooth at the edges."""
+    k = 4
+    im = Image.new("L", (CARD_W * k, (CARD_H + TAB_H) * k), 0)
+    d = ImageDraw.Draw(im)
+    cx = CARD_W // 2
+    d.rounded_rectangle([v * k for v in (cx - TAB_W // 2, 0, cx + TAB_W // 2, TAB_H + 30)], 12 * k, fill=255)
+    d.rounded_rectangle([v * k for v in (0, TAB_H, CARD_W - 1 / k, TAB_H + CARD_H - 1 / k)], 26 * k, fill=255)
+    return np.asarray(im.resize((CARD_W, CARD_H + TAB_H), Image.BOX), np.float32)[..., None] / 255
+
+
 def job_card(job, now):
-    im, d = tabbed()
+    theme = rgb(job["color"])
+    im, d = tabbed(tab=on(theme))
     x, right = 56, CARD_W - 56
     top = TAB_H + 52
     nx = chip(d, x, top, LEVEL[job["level"]], INK, WHITE)
     if job["discipline"] != "robotics":
-        nx = chip(d, nx, top, job["discipline"].upper(), *CHIP[job["discipline"]])
+        nx = chip(d, nx, top, job["discipline"].upper(), theme, on(theme))
     if job["phd"]:
         chip(d, nx, top, "PHD", RULE, INK)
     d.text((right, top + 29), f"#{job['n']}", font=font(76), fill=INK, anchor="rm")
@@ -182,8 +210,9 @@ def _pt(p):
     return round(p[0] * (1 << _SH)), round(p[1] * (1 << _SH))
 
 
-def draw_arm(img, tip, grip):
+def draw_arm(img, tip, grip, bg):
     """Two-link inverse kinematics from BASE to tip. grip: 0 open, 1 closed."""
+    fg = on(bg)
     tx, ty = tip
     dx, dy = tx - BASE[0], ty - BASE[1]
     r = min(math.hypot(dx, dy), L1 + L2 - 2)
@@ -196,18 +225,18 @@ def draw_arm(img, tip, grip):
     dot = lambda p, rad, c: cv2.circle(img, _pt(p), rad << _SH, c, -1, cv2.LINE_AA, _SH)
     wrist = (tx, ty - 62)
     # Aim the links at the wrist, so the hand always hangs straight down.
-    line(BASE, elbow, INK, 66)
-    line(elbow, wrist, INK, 50)
-    line(BASE, elbow, WHITE, 12)
-    line(elbow, wrist, WHITE, 8)
+    line(BASE, elbow, fg, 66)
+    line(elbow, wrist, fg, 50)
+    line(BASE, elbow, bg, 12)
+    line(elbow, wrist, bg, 8)
     for p, rad in ((BASE, 64), (elbow, 46), (wrist, 36)):
-        dot(p, rad, INK)
-        dot(p, rad // 2, YELLOW)
-        dot(p, rad // 5, INK)
+        dot(p, rad, fg)
+        dot(p, rad // 2, bg)
+        dot(p, rad // 5, fg)
     half = 64 + (1 - grip) * 34 + 30
-    line((tx - half, ty - 26), (tx + half, ty - 26), INK, 22)
+    line((tx - half, ty - 26), (tx + half, ty - 26), fg, 22)
     for s in (-1, 1):
-        line((tx + s * half, ty - 26), (tx + s * half, ty + 24), INK, 20)
+        line((tx + s * half, ty - 26), (tx + s * half, ty + 24), fg, 20)
 
 
 def ease(t):
@@ -224,26 +253,41 @@ def lerp(p, q, t):
     return p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t
 
 
+MASK = outline()
+
+
 def paste(frame, card, x, y):
     h, w = card.shape[:2]
     x, y = round(x), round(y)
     x0, x1, y0, y1 = max(0, x), min(W, x + w), max(0, y), min(H, y + h)
-    if x0 < x1 and y0 < y1:
-        frame[y0:y1, x0:x1] = card[y0 - y:y1 - y, x0 - x:x1 - x]
+    if x0 >= x1 or y0 >= y1:
+        return
+    # Only the rows with the tab and the round corners need blending.
+    edge = TAB_H + 28
+    for a, b in ((0, edge), (h - 28, h)):
+        r0, r1 = max(y0, y + a), min(y1, y + b)
+        if r0 < r1:
+            m = MASK[r0 - y:r1 - y, x0 - x:x1 - x]
+            under = frame[r0:r1, x0:x1]
+            frame[r0:r1, x0:x1] = (card[r0 - y:r1 - y, x0 - x:x1 - x] * m + under * (1 - m) + 0.5)
+    r0, r1 = max(y0, y + edge), min(y1, y + h - 28)
+    if r0 < r1:
+        frame[r0:r1, x0:x1] = card[r0 - y:r1 - y, x0 - x:x1 - x]
 
 
-def footer(base, i, n, cfg):
-    """Brand and progress, just under the card and above Instagram's caption area."""
-    im = Image.fromarray(base)
+def footer(bg, i, n, cfg):
+    """Background with brand and progress, just under the card and above Instagram's caption."""
+    im = Image.new("RGB", (W, H), bg)
+    fg = on(bg)
     d = ImageDraw.Draw(im)
     y = CARD_Y + CARD_H + 74
-    d.text((CARD_X, y), cfg["brand"], font=font(52), fill=INK, anchor="ls")
+    d.text((CARD_X, y), cfg["brand"], font=font(52), fill=fg, anchor="ls")
     if i is not None:
-        d.text((CARD_X + CARD_W, y), f"{i + 1} of {n}", font=font(52), fill=INK, anchor="rs")
+        d.text((CARD_X + CARD_W, y), f"{i + 1} of {n}", font=font(52), fill=fg, anchor="rs")
         seg = (CARD_W - 10 * (n - 1)) / n
         for k in range(n):
             x = CARD_X + k * (seg + 10)
-            d.rectangle((x, y + 26, x + seg, y + 36), fill=INK if k <= i else (214, 172, 0))
+            d.rectangle((x, y + 26, x + seg, y + 36), fill=fg if k <= i else blend(bg, fg, 0.28))
     return np.array(im)
 
 
@@ -251,7 +295,7 @@ TAB_TOP = (W / 2, CARD_Y - TAB_H + 4)
 AWAY = (W / 2 + 560, CARD_Y - TAB_H - 60)
 
 
-def frame_at(cards, backs, starts, t):
+def frame_at(cards, backs, themes, starts, t):
     i = max(k for k, s in enumerate(starts) if s <= t + 1e-9)
     u = t - starts[i]
     frame = backs[i].copy()
@@ -261,6 +305,9 @@ def frame_at(cards, backs, starts, t):
         tip, grip = lerp(TAB_TOP, PARK, smooth((u - 0.7) / 0.6)), 1 - smooth((u - 0.45) / 0.2)
     else:
         go = ease(u / 0.6)
+        # The new color sweeps in from the right behind the arriving card.
+        cut = round(W * (1 - smooth(u / 0.42)))
+        frame[:, :cut] = backs[i - 1][:, :cut]
         paste(frame, cards[i - 1], home_x - (W + 40) * smooth(u / 0.36), home_y)
         hold = lerp(AWAY, TAB_TOP, go)
         paste(frame, cards[i], hold[0] - CARD_W / 2, hold[1] - 4)
@@ -272,7 +319,7 @@ def frame_at(cards, backs, starts, t):
         left = starts[i + 1] - t
         if left < 0.45:
             tip, grip = lerp(tip, AWAY, smooth(1 - left / 0.45)), smooth(1 - left / 0.2)
-    draw_arm(frame, tip, grip)
+    draw_arm(frame, tip, grip, themes[i])
     return frame
 
 
@@ -333,9 +380,9 @@ def reel(jobs, total_open, cfg, now, out):
              + [job_card(j, now) for j in jobs] + [outro_card(total_open, cfg)]]
     starts = [0.0] + [INTRO + PER_JOB * k for k in range(len(jobs) + 1)]
     total = starts[-1] + OUTRO
-    blank = np.full((H, W, 3), YELLOW, np.uint8)
-    backs = [footer(blank, None, 0, cfg)] + [footer(blank, i, len(jobs), cfg)
-                                           for i in range(len(jobs))] + [footer(blank, None, 0, cfg)]
+    themes = [YELLOW] + [rgb(j["color"]) for j in jobs] + [YELLOW]
+    backs = [footer(c, k - 1 if 0 < k <= len(jobs) else None, len(jobs), cfg)
+             for k, c in enumerate(themes)]
     wav = out / "track.wav"
     soundtrack(wav, total, starts)
     cmd = [imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error",
@@ -347,12 +394,12 @@ def reel(jobs, total_open, cfg, now, out):
            "-movflags", "+faststart", str(out / "reel.mp4")]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for k in range(round(total * FPS)):
-        p.stdin.write(frame_at(cards, backs, starts, k / FPS).tobytes())
+        p.stdin.write(frame_at(cards, backs, themes, starts, k / FPS).tobytes())
     p.stdin.close()
     if p.wait():
         raise RuntimeError("ffmpeg failed")
     wav.unlink()
-    Image.fromarray(frame_at(cards, backs, starts, 0)).save(out / "cover.jpg", quality=93)
+    Image.fromarray(frame_at(cards, backs, themes, starts, 0)).save(out / "cover.jpg", quality=93)
     return total
 
 
@@ -385,11 +432,14 @@ def slides(jobs, total_open, cfg, now, out):
         d.rectangle((0, 0, SW, 104), fill=YELLOW)
         d.text((70, 54), cfg["brand"], font=font(48), fill=INK, anchor="lm")
         d.text((SW - 70, 54), f"{n} of {len(pages)}", font=font(48), fill=INK, anchor="rm")
-        row = (SH - 104 - 30) / PER_SLIDE
+        row = (SH - 104) / PER_SLIDE
         for k, j in enumerate(page):
-            y = 104 + 15 + k * row
-            if k:
-                d.line((70, y, SW - 70, y), fill=RULE, width=3)
+            y = 104 + k * row
+            bg = rgb(j["color"])
+            fg = on(bg)
+            d.rectangle((0, round(y), SW, SH if k == PER_SLIDE - 1 else round(y + row)), fill=bg)
+            if k and page[k - 1]["color"] == j["color"]:
+                d.line((70, y, SW - 70, y), fill=blend(bg, fg, 0.35), width=3)
             f, lines = fit(j["title"], SW - 140, 2, (58, 52, 48))
             tag = LEVEL[j["level"]].lower()
             tag = (tag if j["discipline"] == "robotics" else f"{j['discipline']} {tag}").capitalize()
@@ -400,14 +450,13 @@ def slides(jobs, total_open, cfg, now, out):
             cf, cl = fit(j["company"], SW - 170 - tw - nw, 1, (44,), "SemiBold")
             block = 44 + len(lines) * f.size + 50
             ty = y + (row - block) / 2 + 36
-            d.text((70, ty), no, font=font(48), fill=INK, anchor="ls")
-            d.text((70 + nw, ty), cl[0], font=cf, fill=MUTED, anchor="ls")
-            color = CHIP[j["discipline"]][0]
-            d.text((SW - 70, ty), tag, font=font(38, "SemiBold"), fill=color, anchor="rs")
-            ty = put(d, (70, ty + f.size), lines, f, INK, 1.0)
+            d.text((70, ty), no, font=font(48), fill=fg, anchor="ls")
+            d.text((70 + nw, ty), cl[0], font=cf, fill=fg, anchor="ls")
+            d.text((SW - 70, ty), tag, font=font(38, "SemiBold"), fill=fg, anchor="rs")
+            ty = put(d, (70, ty + f.size), lines, f, fg, 1.0)
             meta = "  |  ".join(filter(None, [places(j), j["pay"]]))
             mf, ml = fit(meta, SW - 140, 1, (42, 38), "Medium")
-            d.text((70, ty - f.size + 50), ml[0], font=mf, fill=INK, anchor="ls")
+            d.text((70, ty - f.size + 50), ml[0], font=mf, fill=fg, anchor="ls")
         save(im)
 
     im = Image.new("RGB", (SW, SH), INK)

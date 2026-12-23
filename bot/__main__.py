@@ -17,6 +17,7 @@ from . import classify, page, pick, publish, render, sources
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
 CFG = yaml.safe_load((ROOT / "config.yml").read_text(encoding="utf-8"))
+COLORS = yaml.safe_load((ROOT / "colors.yml").read_text(encoding="utf-8"))
 COMPANIES = yaml.safe_load((ROOT / "companies.yml").read_text(encoding="utf-8"))
 
 
@@ -65,6 +66,8 @@ def build(_):
     book = load("numbers.json")
     ready = len(carousel) >= CFG["min_new_roles"]
     pick.number(jobs, carousel if ready else [], book)
+    if ready:
+        pick.paint(carousel, COLORS, book)
     now = {"ts": ts, "tz": tz, "label": f"{t:%a, %b} {t.day}", "all_new": carousel}
     print(f"{len(raw)} postings read, {len(jobs)} robotics roles open, {len(carousel)} new to post, "
           f"{len(failed)} sources failed")

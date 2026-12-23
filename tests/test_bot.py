@@ -134,6 +134,28 @@ class Pick(unittest.TestCase):
         pick.number([renamed], [renamed], book)
         self.assertEqual((renamed["n"], book["next"]), (1, 3))
 
+    def test_company_colors(self):
+        colors = {"companies": {"Waymo": "#00E89D"}, "palette": ["#00E090", "#1F5FD6", "#E85D1F"]}
+        book = {"next": 1, "numbers": {}}  # a book saved before colors existed
+        jobs = self.ready(*[job("Robotics Intern", c) for c in ("Waymo", "Acme", "Beta")])
+        pick.paint(jobs, colors, book)
+        got = {j["company"]: j["color"] for j in jobs}
+        self.assertEqual(got["Waymo"], "#00E89D")
+        self.assertEqual(len(set(got.values())), 3)
+        self.assertNotIn("#00E090", got.values())  # too close to Waymo's
+        later = self.ready(job("Another Robotics Intern", "Beta"))
+        pick.paint(later, colors, book)
+        self.assertEqual(later[0]["color"], got["Beta"])
+
+    def test_every_color_is_readable(self):
+        import yaml
+        from bot import render
+        c = yaml.safe_load((Path(pick.__file__).parent.parent / "colors.yml").read_text())
+        for h in [*c["companies"].values(), *c["palette"]]:
+            bg = pick.rgb(h)
+            a, b = sorted((render.light(bg), render.light(render.on(bg))))
+            self.assertGreaterEqual((b + 0.05) / (a + 0.05), 4.2, h)
+
     def test_carousel_starts_with_reel_order(self):
         m = self.ready(*[job(f"Robotics Intern {c}", "Big") for c in "ABCD"], job("Robotics Intern", "Small"))
         reel, car = pick.choose(m, {}, self.cfg, 1000)

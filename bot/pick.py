@@ -84,3 +84,29 @@ def number(jobs, chosen, book):
             book["numbers"].setdefault(k, n)
     for j in [*jobs, *chosen]:
         j["n"] = known(j)
+
+
+def rgb(hex_color):
+    return tuple(int(hex_color.lstrip("#")[i:i + 2], 16) for i in (0, 2, 4))
+
+
+def paint(chosen, colors, book):
+    """Give each chosen role its company's color: listed, already assigned, or newly assigned.
+
+    New assignments avoid the colors already in today's post, then the most used ones.
+    """
+    listed = {norm(c): h for c, h in colors["companies"].items()}
+    saved = book.setdefault("colors", {})
+    names = list(dict.fromkeys(norm(j["company"]) for j in chosen))
+    today = [listed.get(n) or saved.get(n) for n in names]
+    today = [h for h in today if h]
+    gap = lambda h: min((sum((a - b) ** 2 for a, b in zip(rgb(h), rgb(t))) ** 0.5 for t in today),
+                        default=999)
+    for n in names:
+        if n not in listed and n not in saved:
+            used = list(saved.values())
+            saved[n] = min(colors["palette"], key=lambda h: (gap(h) < 70, used.count(h), -gap(h)))
+            today.append(saved[n])
+    for j in chosen:
+        n = norm(j["company"])
+        j["color"] = listed.get(n) or saved[n]

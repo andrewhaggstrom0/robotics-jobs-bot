@@ -75,6 +75,7 @@ Intern". Without it those are left out. This is paid API usage.
 | File | Job |
 |---|---|
 | `config.yml` | Name, handle, limits, hashtags |
+| `colors.yml` | Each company's background color |
 | `companies.yml` | Which boards to read |
 | `bot/sources.py` | Reads Greenhouse, Lever, Ashby and SimplifyJobs |
 | `bot/classify.py` | Is it robotics, technical, and early career? |

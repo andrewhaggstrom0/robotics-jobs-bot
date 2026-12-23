@@ -1,0 +1,40 @@
+# Background color for each company's jobs. Anything not listed gets a color from the
+# palette the first time it is posted, and keeps it for good (saved in data/numbers.json).
+# To change one, add or edit a line here. Text switches between black and white by itself.
+companies:
+  7-Eleven: "#008061"
+  ABB: "#FF000F"
+  Amazon: "#FF9900"
+  Anduril: "#1A1A1A"
+  Blue River Technology: "#367C2B"
+  Bosch Home Comfort: "#ED0007"
+  Caterpillar: "#FFCD11"
+  Figure: "#1A1A1A"
+  General Motors: "#0170CE"
+  Hitachi: "#E60027"
+  Honda: "#E40521"
+  Huawei: "#CF0A2C"
+  Hyundai Motor Company: "#002C5F"
+  Johns Hopkins Applied Physics Laboratory: "#002D72"
+  Keysight Technologies: "#E90029"
+  Komatsu: "#140A9A"
+  Lilly USA: "#D52B1E"
+  Meta: "#0866FF"
+  Nissan Global: "#C3002F"
+  NVIDIA: "#76B900"
+  Qualcomm: "#3253DC"
+  Rivian: "#FFAC00"
+  Samsung Research America: "#1428A0"
+  Shield AI: "#1A1A1A"
+  Siemens: "#009999"
+  SpaceX: "#005288"
+  Stryker: "#FFB500"
+  Tesla: "#E31937"
+  Texas Instruments: "#CC0000"
+  The Toro Company: "#C8102E"
+  Toyota Research Institute: "#EB0A1E"
+  University of Texas at Austin: "#BF5700"
+  Waymo: "#00E89D"
+
+palette: ["#E85D1F", "#1F5FD6", "#0B7A5B", "#7A3FC9", "#D6336C", "#0B6E82", "#8A5A2B", "#5BB318",
+          "#B91C3C", "#3B4CC0", "#F08CA0", "#7FD1E8", "#B8A1F0", "#9BD48A", "#2F4858", "#F2A65A"]
