@@ -32,9 +32,9 @@ def save(name, data):
     tmp.replace(path)
 
 
-def caption(jobs, now, total):
+def caption(jobs, now, recent):
     head = f"{render.mix(jobs)} in robotics, {now['label']}.\n\nTo apply, tap the link in our bio and search the role's number.\n"
-    tail = (f"\n{total} open roles on the full list.\nConfirm details on the company's posting.\n\n"
+    tail = (f"\n{recent} open roles from the last 30 days are on the full list.\nConfirm details on the company's posting.\n\n"
             + " ".join(CFG["hashtags"]))
     lines = []
     for i, j in enumerate(jobs):
@@ -72,7 +72,8 @@ def build(_):
     if ready:
         pick.paint(carousel, COLORS, book)
     now = {"ts": ts, "tz": tz, "label": f"{t:%a, %b} {t.day}", "all_new": carousel}
-    print(f"{len(raw)} postings read, {len(jobs)} robotics roles open, {len(carousel)} new to post, "
+    recent = sum(ts - j["posted"] <= 30 * 86400 for j in jobs)
+    print(f"{len(raw)} postings read, {len(jobs)} robotics roles open ({recent} from the last 30 days), {len(carousel)} new to post, "
           f"{len(failed)} sources failed")
 
     shutil.rmtree(SITE, ignore_errors=True)
@@ -83,10 +84,10 @@ def build(_):
          "reel_caption": "", "carousel_caption": "", "reel_keys": [], "all_keys": []}
     if ready:
         if CFG["post_reel"]:
-            render.reel(reel, len(jobs), CFG, now, out)
+            render.reel(reel, recent, CFG, now, out)
             m["reel"] = True
         if CFG["post_carousel"]:
-            names = render.slides(carousel, len(jobs), CFG, now, out)
+            names = render.slides(carousel, recent, CFG, now, out)
             per = render.PER_SLIDE
             for i, n in enumerate(names):
                 part = carousel[(i - 1) * per:i * per] if 0 < i < len(names) - 1 else []
@@ -95,8 +96,8 @@ def build(_):
                            else "Apply links are in the bio"))
                 m["slides"].append({"file": n, "alt": alt[:900]})
         keys = lambda js: sorted({k for j in js for k in [j["id"], *j["keys"]]})
-        m.update(reel_caption=caption(reel, now, len(jobs)), reel_keys=keys(reel),
-                 carousel_caption=caption(carousel, now, len(jobs)), all_keys=keys(carousel))
+        m.update(reel_caption=caption(reel, now, recent), reel_keys=keys(reel),
+                 carousel_caption=caption(carousel, now, recent), all_keys=keys(carousel))
         page.write_preview(m, SITE)
         book["latest"] = {"label": now["label"], "numbers": [j["n"] for j in carousel]}
     page.write_index(jobs, CFG, now, SITE, book["latest"])  # keeps the last post on quiet days

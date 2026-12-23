@@ -175,23 +175,24 @@ def mix(jobs):
     return " + ".join(parts)
 
 
-def intro_card(jobs, now):
+def intro_card(jobs, recent, now):
     im, d = tabbed(INK)
     x = 56
-    d.text((x, TAB_H + 96), now["label"], font=font(56, "SemiBold"), fill=WHITE, anchor="ls")
-    n = str(len(jobs))
-    d.text((x - 10, TAB_H + 486), n, font=font(520), fill=YELLOW, anchor="ls")
-    put(d, (x, TAB_H + 616), ["new robotics", "roles"] if len(jobs) != 1 else ["new robotics", "role"],
-        font(130), WHITE, 0.92)
-    d.text((x, TAB_H + CARD_H - 44), mix(jobs), font=font(54, "SemiBold"), fill=YELLOW, anchor="ls")
+    d.text((x, TAB_H + 90), now["label"], font=font(56, "SemiBold"), fill=WHITE, anchor="ls")
+    d.text((x - 10, TAB_H + 448), str(len(jobs)), font=font(470), fill=YELLOW, anchor="ls")
+    put(d, (x, TAB_H + 570), ["new robotics", "roles" if len(jobs) != 1 else "role"],
+        font(122), WHITE, 0.92)
+    d.text((x, TAB_H + CARD_H - 112), mix(jobs), font=font(54, "SemiBold"), fill=YELLOW, anchor="ls")
+    d.text((x, TAB_H + CARD_H - 44), f"{recent} open from the last 30 days", font=font(54, "SemiBold"),
+           fill=WHITE, anchor="ls")
     return im
 
 
-def outro_card(total, cfg):
+def outro_card(recent, cfg):
     im, d = tabbed(INK)
     x = 56
     put(d, (x, TAB_H + 200), ["Apply links", "are in the bio"], font(140), YELLOW, 0.95)
-    f, lines = fit(f"Search a role's number there. {total} open roles, updated daily.",
+    f, lines = fit(f"Search a role's number there. {recent} open roles from the last 30 days.",
                    CARD_W - 112, 3, (66,), "SemiBold")
     put(d, (x, TAB_H + 480), lines, f, WHITE, 1.1)
     f, lines = fit(cfg["handle"], CARD_W - 112, 1, (76, 64, 52, 40))
@@ -375,9 +376,9 @@ def soundtrack(path, total, starts):
         w.writeframes((np.repeat(out[:, None], 2, 1) * 32767).astype("<i2").tobytes())
 
 
-def reel(jobs, total_open, cfg, now, out):
-    cards = [np.array(im) for im in [intro_card(now["all_new"], now)]
-             + [job_card(j, now) for j in jobs] + [outro_card(total_open, cfg)]]
+def reel(jobs, recent, cfg, now, out):
+    cards = [np.array(im) for im in [intro_card(now["all_new"], recent, now)]
+             + [job_card(j, now) for j in jobs] + [outro_card(recent, cfg)]]
     starts = [0.0] + [INTRO + PER_JOB * k for k in range(len(jobs) + 1)]
     total = starts[-1] + OUTRO
     themes = [YELLOW] + [rgb(j["color"]) for j in jobs] + [YELLOW]
@@ -408,7 +409,7 @@ def reel(jobs, total_open, cfg, now, out):
 SW, SH, PER_SLIDE = 1080, 1350, 5
 
 
-def slides(jobs, total_open, cfg, now, out):
+def slides(jobs, recent, cfg, now, out):
     names = []
 
     def save(im):
@@ -462,7 +463,7 @@ def slides(jobs, total_open, cfg, now, out):
     im = Image.new("RGB", (SW, SH), INK)
     d = ImageDraw.Draw(im)
     put(d, (70, 420), ["Apply links", "are in the bio"], font(190), YELLOW, 0.95)
-    f, lines = fit(f"Search a role's number there. {total_open} open roles, updated daily.",
+    f, lines = fit(f"Search a role's number there. {recent} open roles from the last 30 days.",
                    SW - 140, 3, (76,), "SemiBold")
     put(d, (70, 780), lines, f, WHITE, 1.1)
     f, lines = fit(cfg["handle"], SW - 140, 1, (84, 70, 56, 44))
