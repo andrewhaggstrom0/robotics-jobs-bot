@@ -32,12 +32,13 @@ def save(name, data):
 
 
 def caption(jobs, now, total):
-    head = f"{render.mix(jobs)} in robotics, {now['label']}.\n\nApply links: tap the link in our bio.\n"
+    head = f"{render.mix(jobs)} in robotics, {now['label']}.\n\nTo apply, tap the link in our bio and search the role's number.\n"
     tail = (f"\n{total} open roles on the full list.\nConfirm details on the company's posting.\n\n"
             + " ".join(CFG["hashtags"]))
     lines = []
     for i, j in enumerate(jobs):
-        line = f"\n{j['company']}: {j['title']} ({render.places(j, 1)})"
+        # Brackets, not "#214": Instagram would treat that as a hashtag, and it caps those.
+        line = f"\n[{j['n']}] {j['company']}: {j['title']} ({render.places(j, 1)})"
         more = f"\n...and {len(jobs) - i} more"
         if len(head) + len("".join(lines)) + len(line) + len(more) + len(tail) > 2100:
             lines.append(more)
@@ -61,6 +62,9 @@ def build(_):
     yes += classify.second_opinion(unsure, CFG["llm_model"])
     jobs = pick.carry_over(pick.merge(yes), load("jobs.json"), set(failed))
     reel, carousel = pick.choose(jobs, load("posted.json")["jobs"], CFG, ts)
+    book = load("numbers.json")
+    ready = len(carousel) >= CFG["min_new_roles"]
+    pick.number(jobs, carousel if ready else [], book)
     now = {"ts": ts, "tz": tz, "label": f"{t:%a, %b} {t.day}", "all_new": carousel}
     print(f"{len(raw)} postings read, {len(jobs)} robotics roles open, {len(carousel)} new to post, "
           f"{len(failed)} sources failed")
@@ -69,7 +73,6 @@ def build(_):
     folder = f"media/{t:%Y-%m-%d-%H%M}"
     out = SITE / folder
     out.mkdir(parents=True)
-    ready = len(carousel) >= CFG["min_new_roles"]
     m = {"date": f"{t:%Y-%m-%d}", "dir": folder, "reel": False, "slides": [],
          "reel_caption": "", "carousel_caption": "", "reel_keys": [], "all_keys": []}
     if ready:
@@ -81,7 +84,7 @@ def build(_):
             per = render.PER_SLIDE
             for i, n in enumerate(names):
                 part = carousel[(i - 1) * per:i * per] if 0 < i < len(names) - 1 else []
-                alt = ("; ".join(f"{j['company']}, {j['title']}, {render.places(j)}" for j in part)
+                alt = ("; ".join(f"#{j['n']} {j['company']}, {j['title']}, {render.places(j)}" for j in part)
                        or (f"{len(carousel)} new robotics roles, {now['label']}" if i == 0
                            else "Apply links are in the bio"))
                 m["slides"].append({"file": n, "alt": alt[:900]})
@@ -89,16 +92,18 @@ def build(_):
         m.update(reel_caption=caption(reel, now, len(jobs)), reel_keys=keys(reel),
                  carousel_caption=caption(carousel, now, len(jobs)), all_keys=keys(carousel))
         page.write_preview(m, SITE)
-    page.write_index(jobs, CFG, now, SITE)
+        book["latest"] = {"label": now["label"], "numbers": [j["n"] for j in carousel]}
+    page.write_index(jobs, CFG, now, SITE, book["latest"])  # keeps the last post on quiet days
     (SITE / "manifest.json").write_text(json.dumps(m, indent=1), encoding="utf-8")
+    save("numbers.json", book)
     save("jobs.json", {j["id"]: j for j in jobs})
 
     github("GITHUB_OUTPUT", f"ready={'true' if ready else 'false'}\ndir={folder}")
     github("GITHUB_STEP_SUMMARY", f"## {now['label']}: {len(carousel)} new roles\n\n"
            + ("" if ready else f"Fewer than {CFG['min_new_roles']}, so nothing is posted today.\n\n")
-           + "| Company | Role | Where | Level |\n|---|---|---|---|\n"
+           + "| No. | Company | Role | Where | Level |\n|---|---|---|---|---|\n"
            + "\n".join("| " + " | ".join(x.replace("|", "/") for x in (
-               j["company"], f"[{j['title'].replace('[', '(').replace(']', ')')}]({j['url']})",
+               str(j["n"] or ""), j["company"], f"[{j['title'].replace('[', '(').replace(']', ')')}]({j['url']})",
                render.places(j), j["level"])) + " |" for j in carousel)
            + (f"\n\nSources that failed: {', '.join(sorted(failed))}" if failed else ""))
 

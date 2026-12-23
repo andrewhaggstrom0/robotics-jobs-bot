@@ -30,7 +30,7 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with: { path: site }
       - name: Save the open-roles list
-        run: bash .github/commit-data.sh data/jobs.json "Update open roles"
+        run: bash .github/commit-data.sh "Update open roles" data/jobs.json data/numbers.json
 
   deploy:
     needs: build
@@ -68,4 +68,4 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
       - name: Remember what was posted
         if: always()
-        run: bash .github/commit-data.sh data/posted.json "Record posted roles"
+        run: bash .github/commit-data.sh "Record posted roles" data/posted.json

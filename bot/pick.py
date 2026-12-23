@@ -62,4 +62,25 @@ def choose(jobs, posted, cfg, now):
     while reel:
         i = next((i for i, j in enumerate(reel) if not out or j["company"] != out[-1]["company"]), 0)
         out.append(reel.pop(i))
-    return out, carousel
+    # The carousel and the page open with the Reel's roles, in the Reel's order.
+    shown = {j["id"] for j in out}
+    return out, out + [j for j in carousel if j["id"] not in shown]
+
+
+def number(jobs, chosen, book):
+    """Give each chosen role a permanent number and attach known numbers to all roles.
+
+    `book` maps every id of a role to its number, so a number survives a changed title or
+    link. Numbers are never reused, even after a role closes.
+    """
+    known = lambda j: next((book["numbers"][k] for k in [j["id"], *j["keys"]]
+                            if k in book["numbers"]), None)
+    for j in chosen:
+        n = known(j)
+        if n is None:
+            n = book["next"]
+            book["next"] += 1
+        for k in [j["id"], *j["keys"]]:
+            book["numbers"].setdefault(k, n)
+    for j in [*jobs, *chosen]:
+        j["n"] = known(j)

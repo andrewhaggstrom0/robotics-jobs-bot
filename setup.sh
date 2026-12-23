@@ -6,6 +6,11 @@ cd "$(dirname "$0")"
 NAME="${1:-robotics-jobs-bot}"
 command -v gh >/dev/null || { echo "Install the GitHub CLI first: brew install gh"; exit 1; }
 gh auth status >/dev/null 2>&1 || gh auth login --scopes repo,workflow
+# Uploading workflow files needs the "workflow" permission, which a plain gh login lacks.
+if ! gh api -i user 2>/dev/null | grep -i '^x-oauth-scopes:' | grep -qw workflow; then
+  echo "GitHub needs one more permission (workflow). Follow the prompt to approve it."
+  gh auth refresh -h github.com -s repo,workflow
+fi
 ME=$(gh api user -q .login); ID=$(gh api user -q .id); REPO="$ME/$NAME"
 
 [ -d .git ] || git init -q -b main
@@ -21,7 +26,9 @@ git remote get-url origin >/dev/null 2>&1 || git remote add origin "https://gith
 gh api "repos/$REPO/pages" >/dev/null 2>&1 \
   || gh api -X POST "repos/$REPO/pages" -f build_type=workflow >/dev/null 2>&1 || PAGES_LATER=1
 gh auth setup-git
-git push -q -u origin main
+git fetch -q origin
+if git rev-parse -q --verify origin/main >/dev/null; then git pull -q --rebase origin main; fi
+git push -u origin main
 [ -z "${PAGES_LATER:-}" ] || gh api -X POST "repos/$REPO/pages" -f build_type=workflow >/dev/null
 
 gh api -X PUT "repos/$REPO/environments/instagram" --input - >/dev/null <<JSON

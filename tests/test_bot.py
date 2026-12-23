@@ -123,6 +123,22 @@ class Pick(unittest.TestCase):
         reel, car = pick.choose(m, {}, self.cfg, 1000)
         self.assertEqual((len(reel), len(car)), (3, 5))
 
+    def test_numbers_are_permanent(self):
+        book = {"next": 1, "numbers": {}, "latest": None}
+        a, b = self.ready(job("Robotics Intern A"), job("Robotics Intern B"))
+        pick.number([a, b], [a], book)
+        self.assertEqual((a["n"], b["n"]), (1, None))
+        pick.number([b], [b], book)  # A closed: its number is not reused
+        self.assertEqual((b["n"], book["next"]), (2, 3))
+        renamed = {**a, "id": "acme|new title", "n": None}
+        pick.number([renamed], [renamed], book)
+        self.assertEqual((renamed["n"], book["next"]), (1, 3))
+
+    def test_carousel_starts_with_reel_order(self):
+        m = self.ready(*[job(f"Robotics Intern {c}", "Big") for c in "ABCD"], job("Robotics Intern", "Small"))
+        reel, car = pick.choose(m, {}, self.cfg, 1000)
+        self.assertEqual([j["id"] for j in car[:3]], [j["id"] for j in reel])
+
     def test_carry_over(self):
         prev = {j["id"]: j for j in self.ready(job("Robotics Intern"))}
         self.assertEqual(len(pick.carry_over([], prev, {"ashby:x"})), 1)
@@ -214,7 +230,7 @@ class Page(unittest.TestCase):
             s = (Path(t) / "index.html").read_text()
         self.assertNotIn("<script>alert", s)
         self.assertNotIn("javascript:", s)
-        self.assertEqual(len(json.loads(re.search(r'id="d">(.*?)</script>', s)[1])), 1)
+        self.assertEqual(len(json.loads(re.search(r'id="d">(.*?)</script>', s)[1])["jobs"]), 1)
 
 
 if __name__ == "__main__":

@@ -114,6 +114,7 @@ def job_card(job, now):
         nx = chip(d, nx, top, job["discipline"].upper(), *CHIP[job["discipline"]])
     if job["phd"]:
         chip(d, nx, top, "PHD", RULE, INK)
+    d.text((right, top + 29), f"#{job['n']}", font=font(76), fill=INK, anchor="rm")
     f, lines = fit(job["company"], right - x, 1, (68, 60, 52, 46), "SemiBold")
     put(d, (x, top + 138), lines, f, MUTED)
     rows = [("WHERE", places(job))]
@@ -162,7 +163,7 @@ def outro_card(total, cfg):
     im, d = tabbed(INK)
     x = 56
     put(d, (x, TAB_H + 200), ["Apply links", "are in the bio"], font(140), YELLOW, 0.95)
-    f, lines = fit(f"{total} open robotics roles for interns and new grads, updated daily.",
+    f, lines = fit(f"Search a role's number there. {total} open roles, updated daily.",
                    CARD_W - 112, 3, (66,), "SemiBold")
     put(d, (x, TAB_H + 480), lines, f, WHITE, 1.1)
     f, lines = fit(cfg["handle"], CARD_W - 112, 1, (76, 64, 52, 40))
@@ -394,10 +395,13 @@ def slides(jobs, total_open, cfg, now, out):
             tag = (tag if j["discipline"] == "robotics" else f"{j['discipline']} {tag}").capitalize()
             tag += ", PhD" if j["phd"] else ""
             tw = font(38, "SemiBold").getlength(tag)
-            cf, cl = fit(j["company"], SW - 170 - tw, 1, (44,), "SemiBold")
+            no = f"#{j['n']}"
+            nw = font(48).getlength(no) + 18
+            cf, cl = fit(j["company"], SW - 170 - tw - nw, 1, (44,), "SemiBold")
             block = 44 + len(lines) * f.size + 50
             ty = y + (row - block) / 2 + 36
-            d.text((70, ty), cl[0], font=cf, fill=MUTED, anchor="ls")
+            d.text((70, ty), no, font=font(48), fill=INK, anchor="ls")
+            d.text((70 + nw, ty), cl[0], font=cf, fill=MUTED, anchor="ls")
             color = CHIP[j["discipline"]][0]
             d.text((SW - 70, ty), tag, font=font(38, "SemiBold"), fill=color, anchor="rs")
             ty = put(d, (70, ty + f.size), lines, f, INK, 1.0)
@@ -409,7 +413,7 @@ def slides(jobs, total_open, cfg, now, out):
     im = Image.new("RGB", (SW, SH), INK)
     d = ImageDraw.Draw(im)
     put(d, (70, 420), ["Apply links", "are in the bio"], font(190), YELLOW, 0.95)
-    f, lines = fit(f"{total_open} open robotics roles for interns and new grads, updated daily.",
+    f, lines = fit(f"Search a role's number there. {total_open} open roles, updated daily.",
                    SW - 140, 3, (76,), "SemiBold")
     put(d, (70, 780), lines, f, WHITE, 1.1)
     f, lines = fit(cfg["handle"], SW - 140, 1, (84, 70, 56, 44))

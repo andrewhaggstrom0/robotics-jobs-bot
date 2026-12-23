@@ -50,6 +50,12 @@ later. When this GitHub token expires, make a new one.
 
 **6. Put the Pages URL in your Instagram bio.**
 
+## Role numbers
+
+Each posted role gets a permanent number, shown in the video, slides and caption. Typing it into
+the search box on the jobs page finds that role and its apply link. Captions use `[214]` rather
+than `#214`, because Instagram treats the latter as a hashtag.
+
 ## Day to day
 
 - **Skip a day:** do not approve. The roles stay in line until they are 7 days old.
@@ -82,6 +88,7 @@ Intern". Without it those are left out. This is paid API usage.
 | `bot/render.py` | Draws the Reel and slides, makes the music |
 | `bot/page.py` | Jobs page and preview page |
 | `bot/publish.py` | Instagram API |
+| `data/numbers.json` | Permanent role numbers. Do not delete it, or numbers start over |
 | `data/posted.json` | What has been posted. Do not delete it, or roles repeat |
 
 ## Known limits
