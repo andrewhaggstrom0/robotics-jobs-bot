@@ -103,25 +103,11 @@
   "intern_flag": false,
   "key": "avav.wd1.myworkdayjobs.com/en-us/avav/job/moorpark-ca/summer-2027-autonomy---robotics-engineering-intern_8551",
   "keys": [
-   "avav.wd1.myworkdayjobs.com/en-us/avav/job/moorpark-ca/summer-2027-autonomy---robotics-engineering-intern_8551",
-   "avav.wd1.myworkdayjobs.com/en-us/avav/job/simi-valley-ca/summer-2027-autonomy---robotics-engineering-intern_8556"
+   "avav.wd1.myworkdayjobs.com/en-us/avav/job/moorpark-ca/summer-2027-autonomy---robotics-engineering-intern_8551"
   ],
   "level": "intern",
   "locations": [
-   "Moorpark, CA",
-   "Germantown, MD",
-   "Dayton, OH",
-   "Pottstown, PA",
-   "Albuquerque, NM",
-   "Sunrise, FL",
-   "Arlington County, Arlington, VA",
-   "Melbourne, FL",
-   "Petaluma, CA",
-   "Minneapolis, MN",
-   "Herndon, VA",
-   "Huntsville, AL",
-   "San Diego, CA",
-   "Simi Valley, CA"
+   "Moorpark, CA"
   ],
   "n": null,
   "pay": null,
@@ -1338,30 +1324,6 @@
   "source": "simplify:new_grad",
   "title": "Embedded Software Engineer 1 - Firmware",
   "url": "https://www.braincorp.com/open-positions?gh_jid=8879726002"
- },
- "bright machines|robotics engineering intern": {
-  "company": "Bright Machines",
-  "discipline": "robotics",
-  "feed": null,
-  "id": "bright machines|robotics engineering intern",
-  "intern_flag": true,
-  "key": "0e8e9262-0597-4068-ac9d-42d06664fff9",
-  "keys": [
-   "0e8e9262-0597-4068-ac9d-42d06664fff9"
-  ],
-  "level": "intern",
-  "locations": [
-   "Burlingame, CA"
-  ],
-  "n": null,
-  "pay": "$40 to $45/hr",
-  "phd": false,
-  "phd_only": false,
-  "posted": 1797373979,
-  "scope": "robotics",
-  "source": "lever:brightmachines",
-  "title": "Robotics Engineering Intern",
-  "url": "https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9"
  },
  "cambridge consultants|phd robotics engineering intern": {
   "company": "Cambridge Consultants",
@@ -3111,6 +3073,30 @@
   "source": "simplify:intern",
   "title": "Robotics Intern",
   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119"
+ },
+ "honda|mechatronics test engineer": {
+  "company": "Honda",
+  "discipline": "hardware",
+  "feed": "new_grad",
+  "id": "honda|mechatronics test engineer",
+  "intern_flag": false,
+  "key": "careers.honda.com/us/en/job/13419",
+  "keys": [
+   "careers.honda.com/us/en/job/13419"
+  ],
+  "level": "new_grad",
+  "locations": [
+   "Haw River, NC"
+  ],
+  "n": 29,
+  "pay": null,
+  "phd": false,
+  "phd_only": false,
+  "posted": 1798038080,
+  "scope": "title",
+  "source": "simplify:new_grad",
+  "title": "Mechatronics Test Engineer",
+  "url": "https://careers.honda.com/us/en/job/13419"
  },
  "huawei|embodied ai researcher intern embodied ai": {
   "company": "Huawei",
@@ -5082,30 +5068,6 @@
   "title": "Software Engineering Intern",
   "url": "https://ats.rippling.com/overland-ai/jobs/37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e"
  },
- "paccar|summer internship advanced controls automated vehicle diagnostics": {
-  "company": "Paccar",
-  "discipline": "software",
-  "feed": "intern",
-  "id": "paccar|summer internship advanced controls automated vehicle diagnostics",
-  "intern_flag": false,
-  "key": "jobs.paccar.com/job/mount-vernon-summer-internship-2027-advanced-controls-automated-vehicle-diagnostics-wa-98273-9671/1461903833",
-  "keys": [
-   "jobs.paccar.com/job/mount-vernon-summer-internship-2027-advanced-controls-automated-vehicle-diagnostics-wa-98273-9671/1461903833"
-  ],
-  "level": "intern",
-  "locations": [
-   "Mount Vernon, WA"
-  ],
-  "n": null,
-  "pay": null,
-  "phd": false,
-  "phd_only": false,
-  "posted": 1796080080,
-  "scope": "title",
-  "source": "simplify:intern",
-  "title": "Summer Internship - Advanced Controls - Automated Vehicle Diagnostics",
-  "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-WA-98273-9671/1461903833/?ats=successfactors"
- },
  "palona ai|phd research intern robotics physical ai": {
   "company": "Palona AI",
   "discipline": "research",
@@ -6526,6 +6488,30 @@
   "title": "Electrical Engineering - 2027 January Co-Op",
   "url": "https://jobs.ashbyhq.com/shield/7c6f4d6d-fac0-4d71-9d4e-7581db11dc33"
  },
+ "shield ai|engineer 1 new grad software perception": {
+  "company": "Shield AI",
+  "discipline": "software",
+  "feed": "new_grad",
+  "id": "shield ai|engineer 1 new grad software perception",
+  "intern_flag": false,
+  "key": "e4ac2482-6da7-4ab9-bab8-7bccbf3f6ae7",
+  "keys": [
+   "e4ac2482-6da7-4ab9-bab8-7bccbf3f6ae7"
+  ],
+  "level": "new_grad",
+  "locations": [
+   "Washington, DC"
+  ],
+  "n": null,
+  "pay": null,
+  "phd": false,
+  "phd_only": false,
+  "posted": 1794096000,
+  "scope": "robotics",
+  "source": "simplify:new_grad",
+  "title": "Engineer 1 New Grad - Software - Perception",
+  "url": "https://jobs.ashbyhq.com/shield/e4ac2482-6da7-4ab9-bab8-7bccbf3f6ae7/application?embed=true"
+ },
  "shield ai|engineer i mechanical r6302 new grad": {
   "company": "Shield AI",
   "discipline": "hardware",
@@ -6697,31 +6683,6 @@
   "source": "ashby:shield",
   "title": "Engineer I, Software - New Grad - 6531",
   "url": "https://jobs.ashbyhq.com/shield/7e0ae8a3-4872-431c-a04a-2f2b8988b527"
- },
- "shield ai|engineer i software perception new grad 6135": {
-  "company": "Shield AI",
-  "discipline": "software",
-  "feed": null,
-  "id": "shield ai|engineer i software perception new grad 6135",
-  "intern_flag": false,
-  "key": "e4ac2482-6da7-4ab9-bab8-7bccbf3f6ae7",
-  "keys": [
-   "e4ac2482-6da7-4ab9-bab8-7bccbf3f6ae7"
-  ],
-  "level": "new_grad",
-  "locations": [
-   "Arlington, VA",
-   "Washington, DC"
-  ],
-  "n": null,
-  "pay": null,
-  "phd": false,
-  "phd_only": false,
-  "posted": 1794439424,
-  "scope": "robotics",
-  "source": "ashby:shield",
-  "title": "Engineer I, Software - Perception - New Grad - 6135",
-  "url": "https://jobs.ashbyhq.com/shield/e4ac2482-6da7-4ab9-bab8-7bccbf3f6ae7"
  },
  "shield ai|engineer i software test and automation new grad 6218": {
   "company": "Shield AI",
@@ -7163,30 +7124,6 @@
   "source": "ashby:shield",
   "title": "Software Engineer I, Hardware Test - 6647",
   "url": "https://jobs.ashbyhq.com/shield/f4f24ca8-3345-4078-bdfb-f4da4dbd30cc"
- },
- "shield ai|structures design engineer i launch recovery 6751": {
-  "company": "Shield AI",
-  "discipline": "hardware",
-  "feed": null,
-  "id": "shield ai|structures design engineer i launch recovery 6751",
-  "intern_flag": false,
-  "key": "ad3adcde-7061-4503-af4d-e2c7de6c91a9",
-  "keys": [
-   "ad3adcde-7061-4503-af4d-e2c7de6c91a9"
-  ],
-  "level": "new_grad",
-  "locations": [
-   "Seattle, WA"
-  ],
-  "n": null,
-  "pay": "$98k to $147k/yr",
-  "phd": false,
-  "phd_only": false,
-  "posted": 1797370331,
-  "scope": "robotics",
-  "source": "ashby:shield",
-  "title": "Structures Design Engineer I, Launch & Recovery (6751)",
-  "url": "https://jobs.ashbyhq.com/shield/ad3adcde-7061-4503-af4d-e2c7de6c91a9"
  },
  "shield ai|structures mechanical test co op january 2027 co op": {
   "company": "Shield AI",
@@ -8373,15 +8310,15 @@
   "title": "Robotics Audio DSP Engineer Intern",
   "url": "https://www.tesla.com/careers/search/job/291227"
  },
- "tesla|robotics modeling simulation engineer intern": {
+ "tesla|robotics electronic design engineer intern": {
   "company": "Tesla",
-  "discipline": "software",
+  "discipline": "hardware",
   "feed": "intern",
-  "id": "tesla|robotics modeling simulation engineer intern",
+  "id": "tesla|robotics electronic design engineer intern",
   "intern_flag": false,
-  "key": "tesla.com/careers/search/job/284436",
+  "key": "tesla.com/careers/search/job/291226",
   "keys": [
-   "tesla.com/careers/search/job/284436"
+   "tesla.com/careers/search/job/291226"
   ],
   "level": "intern",
   "locations": [
@@ -8391,11 +8328,11 @@
   "pay": null,
   "phd": false,
   "phd_only": false,
-  "posted": 1790115058,
+  "posted": 1795592156,
   "scope": "title",
   "source": "simplify:intern",
-  "title": "Robotics Modeling & Simulation Engineer Intern",
-  "url": "https://www.tesla.com/careers/search/job/284436"
+  "title": "Robotics Electronic Design Engineer Intern",
+  "url": "https://www.tesla.com/careers/search/job/291226"
  },
  "tesla|software engineer intern robotaxi": {
   "company": "Tesla",
