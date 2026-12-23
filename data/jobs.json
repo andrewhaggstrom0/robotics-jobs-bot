@@ -6488,30 +6488,6 @@
   "title": "Electrical Engineering - 2027 January Co-Op",
   "url": "https://jobs.ashbyhq.com/shield/7c6f4d6d-fac0-4d71-9d4e-7581db11dc33"
  },
- "shield ai|engineer 1 new grad software perception": {
-  "company": "Shield AI",
-  "discipline": "software",
-  "feed": "new_grad",
-  "id": "shield ai|engineer 1 new grad software perception",
-  "intern_flag": false,
-  "key": "e4ac2482-6da7-4ab9-bab8-7bccbf3f6ae7",
-  "keys": [
-   "e4ac2482-6da7-4ab9-bab8-7bccbf3f6ae7"
-  ],
-  "level": "new_grad",
-  "locations": [
-   "Washington, DC"
-  ],
-  "n": null,
-  "pay": null,
-  "phd": false,
-  "phd_only": false,
-  "posted": 1794096000,
-  "scope": "robotics",
-  "source": "simplify:new_grad",
-  "title": "Engineer 1 New Grad - Software - Perception",
-  "url": "https://jobs.ashbyhq.com/shield/e4ac2482-6da7-4ab9-bab8-7bccbf3f6ae7/application?embed=true"
- },
  "shield ai|engineer i mechanical r6302 new grad": {
   "company": "Shield AI",
   "discipline": "hardware",
@@ -7197,30 +7173,6 @@
   "source": "ashby:shield",
   "title": "Summer 2027 - Electrical Engineering Intern",
   "url": "https://jobs.ashbyhq.com/shield/c546e532-4378-41d3-8ef3-4861cc3427e6"
- },
- "shield ai|summer 2027 flight test engineering intern 001": {
-  "company": "Shield AI",
-  "discipline": "hardware",
-  "feed": null,
-  "id": "shield ai|summer 2027 flight test engineering intern 001",
-  "intern_flag": false,
-  "key": "7fba650d-8b90-4a60-a4f1-13e09126d12f",
-  "keys": [
-   "7fba650d-8b90-4a60-a4f1-13e09126d12f"
-  ],
-  "level": "intern",
-  "locations": [
-   "Dallas, TX"
-  ],
-  "n": 20,
-  "pay": null,
-  "phd": false,
-  "phd_only": false,
-  "posted": 1797613372,
-  "scope": "robotics",
-  "source": "ashby:shield",
-  "title": "Summer 2027 - Flight Test Engineering Intern - 001",
-  "url": "https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f"
  },
  "shield ai|summer 2027 mechanical engineering intern": {
   "company": "Shield AI",
