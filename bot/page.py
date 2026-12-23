@@ -11,15 +11,16 @@ CSS = """
 @font-face{font-family:BC;font-weight:700;src:url(fonts/BarlowCondensed-Bold.ttf)}
 *{box-sizing:border-box}
 body{margin:0;background:#fff;color:#161512;font:500 1.25rem/1.35 BC,"Arial Narrow",sans-serif}
-header{background:#ffcd00;padding:2rem 1rem 1.25rem}
+header{background:#1848d6;color:#fff;padding:2rem 1rem 1.25rem}
 .in{max-width:46rem;margin:auto}
 h1{font-size:clamp(2.6rem,11vw,4.5rem);line-height:.92;margin:0 0 .6rem;text-wrap:balance}
 header p{margin:0 0 1.1rem;max-width:36rem}
-input,select{font:inherit;color:inherit;background:#fff;border:2px solid #161512;border-radius:8px;
+input,select{font:inherit;color:#161512;background:#fff;border:2px solid #161512;border-radius:8px;
  padding:.5rem .7rem;min-height:48px}
 form{display:flex;flex-wrap:wrap;gap:.6rem}
 input{flex:1 1 100%}select{flex:1 1 8rem}
 :focus-visible{outline:3px solid #1848d6;outline-offset:2px}
+header :focus-visible{outline-color:#fff}
 main{padding:0 1rem 4rem}main.in{box-sizing:content-box;max-width:min(46rem,calc(100% - 2rem))}
 h2{font-size:1.9rem;line-height:1.1;margin:1.6rem 0 .6rem}
 #new{border-bottom:2px solid #161512;padding-bottom:.4rem}
