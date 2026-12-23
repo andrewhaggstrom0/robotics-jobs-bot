@@ -1,0 +1,162 @@
+"""python -m bot build | publish --base-url URL | whoami | check-boards | refresh-token --out FILE"""
+import argparse
+import json
+import os
+import shutil
+import sys
+import time
+from datetime import datetime
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import requests
+import yaml
+
+from . import classify, page, pick, publish, render, sources
+
+ROOT = Path(__file__).resolve().parent.parent
+SITE = ROOT / "site"
+CFG = yaml.safe_load((ROOT / "config.yml").read_text(encoding="utf-8"))
+COMPANIES = yaml.safe_load((ROOT / "companies.yml").read_text(encoding="utf-8"))
+
+
+def load(name):
+    return json.loads((ROOT / "data" / name).read_text(encoding="utf-8"))
+
+
+def save(name, data):
+    path = ROOT / "data" / name
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(data, indent=1, sort_keys=True, ensure_ascii=False), encoding="utf-8")
+    tmp.replace(path)
+
+
+def caption(jobs, now, total):
+    head = f"{render.mix(jobs)} in robotics, {now['label']}.\n\nApply links: tap the link in our bio.\n"
+    tail = (f"\n{total} open roles on the full list.\nConfirm details on the company's posting.\n\n"
+            + " ".join(CFG["hashtags"]))
+    lines = []
+    for i, j in enumerate(jobs):
+        line = f"\n{j['company']}: {j['title']} ({render.places(j, 1)})"
+        more = f"\n...and {len(jobs) - i} more"
+        if len(head) + len("".join(lines)) + len(line) + len(more) + len(tail) > 2100:
+            lines.append(more)
+            break
+        lines.append(line)
+    return head + "".join(lines) + "\n" + tail
+
+
+def github(name, text):
+    if os.environ.get(name):
+        with open(os.environ[name], "a", encoding="utf-8") as f:
+            f.write(text + "\n")
+
+
+def build(_):
+    ts = sources.now_ts()
+    tz = ZoneInfo(CFG["timezone"])
+    t = datetime.fromtimestamp(ts, tz)
+    raw, failed = sources.collect(COMPANIES)
+    yes, unsure = classify.classify(raw)
+    yes += classify.second_opinion(unsure, CFG["llm_model"])
+    jobs = pick.carry_over(pick.merge(yes), load("jobs.json"), set(failed))
+    reel, carousel = pick.choose(jobs, load("posted.json")["jobs"], CFG, ts)
+    now = {"ts": ts, "tz": tz, "label": f"{t:%a, %b} {t.day}", "all_new": carousel}
+    print(f"{len(raw)} postings read, {len(jobs)} robotics roles open, {len(carousel)} new to post, "
+          f"{len(failed)} sources failed")
+
+    shutil.rmtree(SITE, ignore_errors=True)
+    folder = f"media/{t:%Y-%m-%d-%H%M}"
+    out = SITE / folder
+    out.mkdir(parents=True)
+    ready = len(carousel) >= CFG["min_new_roles"]
+    m = {"date": f"{t:%Y-%m-%d}", "dir": folder, "reel": False, "slides": [],
+         "reel_caption": "", "carousel_caption": "", "reel_keys": [], "all_keys": []}
+    if ready:
+        if CFG["post_reel"]:
+            render.reel(reel, len(jobs), CFG, now, out)
+            m["reel"] = True
+        if CFG["post_carousel"]:
+            names = render.slides(carousel, len(jobs), CFG, now, out)
+            per = render.PER_SLIDE
+            for i, n in enumerate(names):
+                part = carousel[(i - 1) * per:i * per] if 0 < i < len(names) - 1 else []
+                alt = ("; ".join(f"{j['company']}, {j['title']}, {render.places(j)}" for j in part)
+                       or (f"{len(carousel)} new robotics roles, {now['label']}" if i == 0
+                           else "Apply links are in the bio"))
+                m["slides"].append({"file": n, "alt": alt[:900]})
+        keys = lambda js: sorted({k for j in js for k in [j["id"], *j["keys"]]})
+        m.update(reel_caption=caption(reel, now, len(jobs)), reel_keys=keys(reel),
+                 carousel_caption=caption(carousel, now, len(jobs)), all_keys=keys(carousel))
+        page.write_preview(m, SITE)
+    page.write_index(jobs, CFG, now, SITE)
+    (SITE / "manifest.json").write_text(json.dumps(m, indent=1), encoding="utf-8")
+    save("jobs.json", {j["id"]: j for j in jobs})
+
+    github("GITHUB_OUTPUT", f"ready={'true' if ready else 'false'}\ndir={folder}")
+    github("GITHUB_STEP_SUMMARY", f"## {now['label']}: {len(carousel)} new roles\n\n"
+           + ("" if ready else f"Fewer than {CFG['min_new_roles']}, so nothing is posted today.\n\n")
+           + "| Company | Role | Where | Level |\n|---|---|---|---|\n"
+           + "\n".join("| " + " | ".join(x.replace("|", "/") for x in (
+               j["company"], f"[{j['title'].replace('[', '(').replace(']', ')')}]({j['url']})",
+               render.places(j), j["level"])) + " |" for j in carousel)
+           + (f"\n\nSources that failed: {', '.join(sorted(failed))}" if failed else ""))
+
+
+def do_publish(a):
+    base = a.base_url.rstrip("/")
+    for _ in range(30):
+        r = requests.get(f"{base}/manifest.json", params={"t": int(time.time())}, timeout=30)
+        if r.ok and (not a.dir or r.json()["dir"] == a.dir):
+            break
+        time.sleep(10)
+    else:
+        raise SystemExit("The live site does not hold this run's media. A newer run replaced it, so "
+                         "approve that one instead.")
+    publish.run(r.json(), base, CFG, load("posted.json"), lambda d: save("posted.json", d),
+                sources.now_ts(), a.dry_run)
+
+
+def whoami(_):
+    print(publish.Instagram(os.environ["IG_ACCESS_TOKEN"].strip(), CFG["graph_api"]).me())
+
+
+def check_boards(_):
+    bad = 0
+    for scope, boards in COMPANIES["boards"].items():
+        for company, ref in boards.items():
+            ats, board = ref.split(":", 1)
+            try:
+                found = sources.FETCH[ats](company, board, scope)
+                yes = pick.merge(classify.classify(found)[0])
+                print(f"ok    {ref:45} {len(found):4} open, {len(yes):3} match")
+            except Exception as e:
+                bad += 1
+                print(f"FAIL  {ref:45} {str(e)[:90]}")
+    sys.exit(1 if bad else 0)
+
+
+def refresh_token(a):
+    token, days = publish.refresh(os.environ["IG_ACCESS_TOKEN"].strip(), CFG["graph_api"])
+    fd = os.open(a.out, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+    with os.fdopen(fd, "w") as f:
+        f.write(token)
+    print(f"Token refreshed, valid for {days} days.")
+
+
+p = argparse.ArgumentParser(prog="python -m bot")
+s = p.add_subparsers(required=True)
+s.add_parser("build").set_defaults(f=build)
+q = s.add_parser("publish")
+q.add_argument("--base-url", required=True)
+q.add_argument("--dir", default="")
+q.add_argument("--dry-run", action="store_true")
+q.set_defaults(f=do_publish)
+s.add_parser("whoami").set_defaults(f=whoami)
+s.add_parser("check-boards").set_defaults(f=check_boards)
+q = s.add_parser("refresh-token")
+q.add_argument("--out", required=True)
+q.set_defaults(f=refresh_token)
+if __name__ == "__main__":
+    args = p.parse_args()
+    args.f(args)

@@ -1,0 +1,221 @@
+import json
+import re
+import sys
+import unittest
+from pathlib import Path
+from unittest import mock
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from bot import classify, page, pick, publish, sources  # noqa: E402
+
+
+def job(title, company="Acme", scope="title", feed=None, url=None, posted=1000, **kw):
+    return sources.record("simplify:x" if feed else "ashby:x", company, scope, title,
+                          url or f"https://x.com/{company}/{title}".replace(" ", "-"),
+                          posted, ["Austin, TX"], feed=feed, **kw)
+
+
+class Classify(unittest.TestCase):
+    def verdict(self, *a, **k):
+        yes, _ = classify.classify([job(*a, **k)])
+        return (yes[0]["level"], yes[0]["discipline"]) if yes else None
+
+    def test_accepts(self):
+        for title, scope, want in [
+            ("Robotics Engineer Intern", "title", ("intern", "robotics")),
+            ("Mechanical Engineer Intern", "robotics", ("intern", "hardware")),
+            ("Engineer 2 New Grad - Software - Autonomy", "title", ("new_grad", "software")),
+            ("Electrical Engineer - Early Career - Robotics", "title", ("new_grad", "hardware")),
+            ("SWE Intern, Platform", "robotics", ("intern", "software")),
+            ("Robotics Engineer / Lab Technician Intern", "title", ("intern", "robotics")),
+            ("Software Engineer I", "robotics", ("new_grad", "software")),
+            ("Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics", "title",
+             ("intern", "software")),
+            ("2027 Engineer Intern - Infrastructure, Data", "robotics", ("intern", "software")),
+        ]:
+            self.assertEqual(self.verdict(title, scope=scope), want, title)
+
+    def test_rejects(self):
+        for title, scope in [
+            ("Senior Robotics Engineer", "robotics"), ("Robotics Engineer", "robotics"),
+            ("Commercial Operations Intern", "robotics"), ("Robotic Process Automation Intern", "title"),
+            ("Software Engineer Intern", "title"), ("AI/ML Research Intern - Autonomous Agents", "title"),
+            ("Robotics Data Collection Operator", "title"), ("Accounting Intern", "robotics"),
+            ("Postdoctoral Researcher Intern - Robotics", "title"), ("Robotics Sales Intern", "title"),
+        ]:
+            self.assertIsNone(self.verdict(title, scope=scope), title)
+
+    def test_feed_trust_and_phd(self):
+        self.assertEqual(self.verdict("Robotics Software Engineer", feed="new_grad")[0], "new_grad")
+        self.assertIsNone(self.verdict("Mechatronics Engineer 2", feed="new_grad"))
+        phd = lambda t: classify.classify([job(t)])[0][0]["phd"]
+        self.assertTrue(phd("Robotics Research Intern - PhD"))
+        self.assertFalse(phd("Robotics Research Intern - MS/PhD"))
+
+
+class Sources(unittest.TestCase):
+    def test_same_posting_same_key(self):
+        u = "e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a"
+        self.assertEqual(sources.job_key(f"https://jobs.ashbyhq.com/cobot/{u}"),
+                         sources.job_key(f"https://jobs.ashbyhq.com/cobot/{u}/application?utm=1"))
+        self.assertEqual(sources.job_key("https://boards.greenhouse.io/apptronik/jobs/62?gh_jid=62"),
+                         sources.job_key("https://job-boards.greenhouse.io/apptronik/jobs/62"))
+
+    def test_pay_is_conservative(self):
+        p = sources.pay_from_text
+        self.assertEqual(p("The range is $20-$25/hr."), "$20 to $25/hr")
+        self.assertEqual(p("$45.50 \u2013 $62 per hour"), "$45.50 to $62/hr")
+        self.assertEqual(p("between $120,000 and $150,000 a year"), "$120k to $150k/yr")
+        self.assertEqual(p("$90k - $120k"), "$90k to $120k/yr")
+        for t in ("a $5,000 stipend", "", None, "a gift card worth $25 - $50",
+                  "Level 1: $100,000 - $120,000. Level 2: $130,000 - $160,000"):
+            self.assertIsNone(p(t), t)
+
+    def test_funding_is_not_pay(self):
+        self.assertIsNone(sources.pay_from_text("raising $20 to $50 million"))
+
+    def test_boards(self):
+        gh = {"jobs": [{"title": "Robotics Intern", "id": 1, "location": {"name": "Austin, Texas"},
+                        "absolute_url": "https://job-boards.greenhouse.io/a/jobs/1",
+                        "first_published": "2026-12-20T10:00:00-05:00", "content": "&lt;p&gt;x&lt;/p&gt;",
+                        "pay_input_ranges": [{"min_cents": 3000, "max_cents": 4500,
+                                              "currency_type": "USD", "title": "Pay"}]}]}
+        lv = [{"text": "Autonomy Intern", "createdAt": 1793719746402,
+               "hostedUrl": "https://jobs.lever.co/a/44812007-50a8-49e6-87ed-3fac9fa6b418",
+               "categories": {"commitment": "Intern", "location": "Los Altos, CA"}}]
+        ash = {"jobs": [{"title": "Platform Engineer", "employmentType": "Intern", "isListed": True,
+                         "location": "Santa Clara", "secondaryLocations": [{"location": "NYC"}],
+                         "address": {"postalAddress": {"addressRegion": "California",
+                                                       "addressLocality": "Santa Clara"}},
+                         "publishedAt": "2026-12-15T21:47:36.655+00:00", "compensation": None,
+                         "jobUrl": "https://jobs.ashbyhq.com/a/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a"},
+                        {"title": "Hidden", "isListed": False}]}
+        for fn, data, loc, pay in ((sources.greenhouse, gh, ["Austin, TX"], "$30 to $45/hr"),
+                                   (sources.lever, lv, ["Los Altos, CA"], None),
+                                   (sources.ashby, ash, ["Santa Clara, CA", "New York, NY"], None)):
+            with mock.patch.object(sources, "get_json", return_value=data):
+                got = fn("A", "a", "robotics")
+            self.assertEqual(len(got), 1)
+            self.assertEqual((got[0]["locations"], got[0]["pay"]), (loc, pay))
+            self.assertGreater(got[0]["posted"], 1.7e9)
+            self.assertEqual(classify.classify(got)[0][0]["level"], "intern")
+
+
+class Pick(unittest.TestCase):
+    cfg = dict(max_age_days=7, include_phd_only=True, carousel_roles=40, reel_roles=4,
+               max_per_company_in_reel=2)
+
+    def ready(self, *jobs):
+        return pick.merge(classify.classify(list(jobs))[0])
+
+    def test_merge_and_memory(self):
+        u = "https://jobs.lever.co/a/44812007-50a8-49e6-87ed-3fac9fa6b418"
+        a = job("Robotics Intern", url=u + "/apply", feed="intern")
+        b = job("Robotics Intern (Summer)", url=u, pay="$30 to $40/hr")
+        m = self.ready(a, b)
+        self.assertEqual((len(m), m[0]["url"], m[0]["pay"]), (1, u, "$30 to $40/hr"))
+        self.assertEqual(len(pick.choose(m, {}, self.cfg, 1000)[1]), 1)
+        self.assertEqual(pick.choose(m, {m[0]["keys"][0]: "d"}, self.cfg, 1000)[1], [])
+        self.assertEqual(pick.choose(m, {}, self.cfg, 1000 + 8 * 86400)[1], [])
+
+    def test_company_cap(self):
+        m = self.ready(*[job(f"Robotics Intern {c}", "Big") for c in "ABCD"], job("Robotics Intern", "Small"))
+        reel, car = pick.choose(m, {}, self.cfg, 1000)
+        self.assertEqual((len(reel), len(car)), (3, 5))
+
+    def test_carry_over(self):
+        prev = {j["id"]: j for j in self.ready(job("Robotics Intern"))}
+        self.assertEqual(len(pick.carry_over([], prev, {"ashby:x"})), 1)
+        self.assertEqual(len(pick.carry_over([], prev, set())), 0)
+
+
+class FakeReply:
+    def __init__(self, body, code=200):
+        self.body, self.status_code, self.ok = body, code, code < 400
+
+    def json(self):
+        return self.body
+
+
+class FakeMeta:
+    """Behaves like graph.instagram.com, and can lose the reply to a publish call."""
+
+    def __init__(self, lose_reply=False, fail_carousel=False):
+        self.n, self.published, self.calls = 0, [], []
+        self.lose, self.fail = lose_reply, fail_carousel
+
+    def request(self, method, url, timeout=None, params=None, data=None):
+        path, d = url.split("/v26.0/")[1], params or data
+        self.calls.append((method, path, d))
+        if path == "me":
+            return FakeReply({"user_id": "77", "username": "t"})
+        if path == "77/media":
+            if self.fail and d.get("media_type") == "CAROUSEL":
+                return FakeReply({"error": {"message": "bad children"}}, 400)
+            self.n += 1
+            return FakeReply({"id": f"c{self.n}"})
+        if path == "77/media_publish":
+            self.published.append(d["creation_id"])
+            if self.lose:
+                self.lose = False
+                raise publish.requests.ConnectionError("lost")
+            return FakeReply({"id": "m" + d["creation_id"]})
+        return FakeReply({"status_code": "PUBLISHED" if path in self.published else "FINISHED"})
+
+
+class Publish(unittest.TestCase):
+    m = dict(date="2026-12-22", dir="media/x", reel=True, reel_caption="r", carousel_caption="c",
+             slides=[{"file": "1.jpg", "alt": "a"}, {"file": "2.jpg", "alt": "b"}],
+             reel_keys=["a"], all_keys=["a", "b"])
+    cfg = dict(post_reel=True, post_carousel=True)
+
+    def go(self, meta, posted):
+        ig = publish.Instagram("SECRET", "https://graph.instagram.com/v26.0", sleep=lambda s: 0)
+        ig.http.request = meta.request
+        saves = []
+        with mock.patch.object(publish, "wait_until_live"):
+            publish.run(self.m, "https://p/", self.cfg, posted,
+                        lambda d: saves.append(json.loads(json.dumps(d))), 1766000000, client=ig)
+        return saves
+
+    def test_posts_once_per_day(self):
+        meta, posted = FakeMeta(), {"jobs": {}, "posts": {}}
+        self.go(meta, posted)
+        self.assertEqual(len(meta.published), 2)
+        self.assertEqual(set(posted["jobs"]), {"a", "b"})
+        self.go(meta, posted)
+        self.assertEqual(len(meta.published), 2)
+        reel = next(d for _, p, d in meta.calls if p == "77/media")
+        self.assertEqual((reel["media_type"], reel["video_url"]), ("REELS", "https://p/media/x/reel.mp4"))
+        self.assertNotIn("SECRET", json.dumps(meta.calls))
+
+    def test_lost_reply_does_not_double_post(self):
+        meta = FakeMeta(lose_reply=True)
+        self.go(meta, {"jobs": {}, "posts": {}})
+        self.assertEqual(len(meta.published), len(set(meta.published)))
+
+    def test_reel_is_remembered_when_carousel_fails(self):
+        posted = {"jobs": {}, "posts": {}}
+        with self.assertRaises(RuntimeError):
+            self.go(FakeMeta(fail_carousel=True), posted)
+        self.assertEqual((set(posted["jobs"]), list(posted["posts"]["2026-12-22"])), ({"a"}, ["reel"]))
+        meta = FakeMeta()
+        self.go(meta, posted)  # a rerun posts only the carousel
+        self.assertEqual(len(meta.published), 1)
+
+
+class Page(unittest.TestCase):
+    def test_hostile_title_and_link(self):
+        import tempfile
+        jobs = Pick().ready(job("</script><script>alert(1)</script> Robotics Intern"),
+                            job("Robotics Intern B", url="javascript:alert(1)"))
+        with tempfile.TemporaryDirectory() as t:
+            page.write_index(jobs, {"brand": "A & B"}, {"label": "x"}, Path(t))
+            s = (Path(t) / "index.html").read_text()
+        self.assertNotIn("<script>alert", s)
+        self.assertNotIn("javascript:", s)
+        self.assertEqual(len(json.loads(re.search(r'id="d">(.*?)</script>', s)[1])), 1)
+
+
+if __name__ == "__main__":
+    unittest.main()

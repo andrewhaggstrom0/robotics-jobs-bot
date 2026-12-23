@@ -1,0 +1,6 @@
+requests>=2.32
+PyYAML>=6
+Pillow>=11
+numpy>=2
+opencv-python-headless>=4.10
+imageio-ffmpeg>=0.5

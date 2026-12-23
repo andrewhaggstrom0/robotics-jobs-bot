@@ -1,0 +1,71 @@
+name: Daily post
+on:
+  schedule:
+    - cron: "17 14 * * *"     # 14:17 UTC = 9:17 am Eastern (10:17 am in summer)
+  workflow_dispatch:
+
+concurrency:
+  group: daily
+  cancel-in-progress: true    # a new day replaces a post still waiting for approval
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    outputs:
+      ready: ${{ steps.build.outputs.ready }}
+      dir: ${{ steps.build.outputs.dir }}
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: main }
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13", cache: pip }
+      - run: pip install -r requirements.txt
+      - id: build
+        run: python -m bot build
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - uses: actions/upload-pages-artifact@v5
+        with: { path: site }
+      - name: Save the open-roles list
+        run: bash .github/commit-data.sh data/jobs.json "Update open roles"
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}preview.html
+    outputs:
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v5
+
+  publish:
+    needs: [build, deploy]
+    if: needs.build.outputs.ready == 'true' && vars.PUBLISH_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    environment: instagram    # this environment waits for your approval
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: main }
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: python -m bot publish --base-url "$BASE" --dir "$DIR"
+        env:
+          BASE: ${{ needs.deploy.outputs.url }}
+          DIR: ${{ needs.build.outputs.dir }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      - name: Remember what was posted
+        if: always()
+        run: bash .github/commit-data.sh data/posted.json "Record posted roles"

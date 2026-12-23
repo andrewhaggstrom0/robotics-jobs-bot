@@ -1,0 +1,22 @@
+# Everything you are likely to change lives here.
+brand: "Robotics Roles Daily"
+handle: "@your_handle"          # shown in the video and captions
+
+timezone: "America/New_York"
+
+# Selection
+max_age_days: 7                 # never post a role older than this
+min_new_roles: 3                # fewer than this: skip the day, roles wait for tomorrow
+reel_roles: 8                   # roles shown in the Reel
+max_per_company_in_reel: 2
+carousel_roles: 40              # 5 per slide, 8 list slides max
+include_phd_only: true
+
+# Posting
+post_reel: true
+post_carousel: true
+hashtags: ["#robotics", "#roboticsjobs", "#internships", "#newgrad", "#engineeringjobs"]
+graph_api: "https://graph.instagram.com/v26.0"
+
+# Optional second opinion on ambiguous titles. Used only if ANTHROPIC_API_KEY is set.
+llm_model: "claude-haiku-5-5"

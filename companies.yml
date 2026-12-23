@@ -1,0 +1,125 @@
+# boards: read directly, every run. Format is <ats>:<board name>.
+#   scope robotics = every technical intern/new grad role counts
+#   scope title    = mixed company, the title itself must say robotics
+# To add one, open the company's careers page and copy the name from the URL:
+#   job-boards.greenhouse.io/NAME   jobs.lever.co/NAME   jobs.ashbyhq.com/NAME
+boards:
+  robotics:
+    1X: ashby:1x
+    Allen Control Systems: ashby:allen-control-systems
+    Ambi Robotics: lever:ambirobotics
+    Apptronik: greenhouse:apptronik
+    Aurora Innovation: ashby:aurora-operations-inc
+    Avride: greenhouse:avride
+    Bedrock Robotics: ashby:bedrock-robotics
+    Bot Auto: greenhouse:botauto
+    Bracket Bot: ashby:bracket-bot
+    Bright Machines: lever:brightmachines
+    CHIRP Robotics: lever:chirprobotics
+    Coco Robotics: ashby:cocodelivery
+    Collaborative Robotics: ashby:cobot
+    Contoro: ashby:contoro
+    Corvus Robotics: ashby:corvus-robotics
+    Droyd Robotics: ashby:droyd
+    Dyna Robotics: ashby:dyna-robotics
+    Field AI: lever:field-ai
+    Figure: greenhouse:figureai
+    Gecko Robotics: ashby:gecko-robotics
+    Genesis AI: ashby:genesis
+    Gradient Robotics: ashby:gradientrobotics
+    GrayMatter Robotics: ashby:graymatter-robotics
+    Gritt Robotics Inc: ashby:gritt
+    HavocAI: ashby:havocai
+    Humanoid: ashby:humanoid
+    Humble Robotics: lever:humble-robotics
+    Intrinsic: greenhouse:intrinsicrobotics
+    Ixian Robotics: ashby:ixianrobotics
+    Kodiak Robotics: greenhouse:kodiak
+    Ludo Robotics: greenhouse:ludorobotics
+    Machina Labs: lever:MachinaLabs
+    Matic: ashby:MaticRobots
+    May Mobility: greenhouse:maymobility
+    Medra: ashby:medraai
+    Mind Robotics: ashby:mindrobotics
+    Neros Technologies: greenhouse:nerostechnologies
+    Nimble Robotics: greenhouse:nimblerobotics
+    One Robot: ashby:onerobot
+    Path Robotics: greenhouse:pathrobotics
+    Persona AI: ashby:persona.ai
+    Physical Intelligence: ashby:physicalintelligence
+    Pivot Robotics: ashby:pivotrobotics
+    PlusAI: lever:plus-2
+    Promise Robotics: lever:promiserobotics
+    Reflex Robotics: ashby:reflexrobotics
+    Reliable Robotics: ashby:reliable-robotics
+    Revise Robotics: ashby:reviserobotics
+    RoboForce: greenhouse:roboforce
+    Robust.ai: lever:robust-ai
+    Rugged Robotics: greenhouse:ruggedrobotics
+    Saronic: ashby:saronic
+    Scout AI: ashby:scout-ai
+    Serve Robotics: ashby:serverobotics
+    Shield AI: ashby:shield
+    Simbe Robotics: lever:SimbeRobotics
+    Skild AI: greenhouse:skildai-careers
+    Skydio: ashby:skydio
+    StackAV: greenhouse:stackav
+    Sunday Robotics: ashby:sunday
+    Swarm Aero: ashby:swarmaero
+    The Robotics Company: ashby:the-robotics-company
+    Torc Robotics: greenhouse:torcrobotics
+    Trener Robotics: ashby:trener-robotics
+    Tutor Intelligence: ashby:tutor-intelligence
+    Verne Robotics: ashby:verne
+    Viam: greenhouse:viamrobotics
+    Waabi: lever:waabi
+    Wayve: ashby:wayve
+    Zoox: lever:zoox
+  title:
+    Anduril: greenhouse:andurilindustries
+    Applied Intuition: ashby:applied
+    Archer: greenhouse:archer56
+    Hadrian: ashby:hadrian-automation
+    Hermeus: lever:hermeus
+    Mach Industries: greenhouse:machindustries
+    Neuralink: greenhouse:neuralink
+    Rivian and Volkswagen Group Technologies: ashby:rivianvw.tech
+    SpaceX: greenhouse:spacex
+    Terranova: ashby:terranova
+    Toyota Research Institute: lever:tri
+    UntilLabs: lever:until
+
+# No public API, so these come from the SimplifyJobs lists. Every technical
+# intern/new grad role at them counts as robotics.
+robotics_companies:
+  - 4AG Robotics
+  - Agility Robotics
+  - Autostore
+  - Berkshire Grey
+  - Blue River Technology
+  - Blue Robotics
+  - Bonsai Robotics
+  - Boston Dynamics
+  - Brain Corp
+  - Carbon Robotics
+  - Flexion Robotics
+  - Forterra
+  - Geek+
+  - Intuitive Surgical
+  - Kraken Robotics
+  - Motional
+  - Mujin
+  - Mytra
+  - Nuro
+  - Overland AI
+  - Seasats
+  - Slip Robotics
+  - Sorting Robotics
+  - Symbotic
+  - Walden Robotics
+  - Waymo
+  - Zipline
+
+simplify_feeds:
+  intern: https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json
+  new_grad: https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json
