@@ -71,7 +71,10 @@ def build(_):
     reel, carousel = pick.choose(jobs, load("posted.json")["jobs"], CFG, ts)
     if not CFG["post_carousel"]:
         carousel = reel  # only roles that are shown get a number; the rest wait their turn
-    ready = len(carousel) >= CFG["min_new_roles"]
+    # A second run on a day that already posted refreshes the site but asks for no approval.
+    done = load("posted.json")["posts"].get(f"{t:%Y-%m-%d}", {})
+    posted_today = all(k in done for k in ("reel", "carousel") if CFG[f"post_{k}"])
+    ready = len(carousel) >= CFG["min_new_roles"] and not posted_today
     pick.number(jobs, carousel if ready else [], book)
     if ready:
         pick.paint(carousel, COLORS, book)
@@ -113,7 +116,8 @@ def build(_):
 
     github("GITHUB_OUTPUT", f"ready={'true' if ready else 'false'}\ndir={folder}")
     github("GITHUB_STEP_SUMMARY", f"## {now['label']}: {len(carousel)} new roles\n\n"
-           + ("" if ready else f"Fewer than {CFG['min_new_roles']}, so nothing is posted today.\n\n")
+           + ("" if ready else "Today's post is already out.\n\n" if posted_today else
+              f"Fewer than {CFG['min_new_roles']}, so nothing is posted today.\n\n")
            + "| No. | Company | Role | Where | Level |\n|---|---|---|---|---|\n"
            + "\n".join("| " + " | ".join(x.replace("|", "/") for x in (
                str(j["n"] or ""), j["company"], f"[{j['title'].replace('[', '(').replace(']', ')')}]({j['url']})",
