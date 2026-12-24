@@ -3444,9 +3444,8 @@
   "feed": "intern",
   "id": "intuitive surgical|ai research intern",
   "intern_flag": false,
-  "key": "jobs.smartrecruiters.com/intuitive/744000158312151",
+  "key": "jobs.smartrecruiters.com/intuitive/744000168821019",
   "keys": [
-   "jobs.smartrecruiters.com/intuitive/744000158312151",
    "jobs.smartrecruiters.com/intuitive/744000168821019"
   ],
   "level": "intern",
@@ -3457,11 +3456,11 @@
   "pay": null,
   "phd": false,
   "phd_only": false,
-  "posted": 1793198504,
+  "posted": 1798072445,
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "AI Research Intern",
-  "url": "https://jobs.smartrecruiters.com/Intuitive/744000158312151"
+  "url": "https://jobs.smartrecruiters.com/Intuitive/744000168821019"
  },
  "intuitive surgical|computer vision software engineer intern": {
   "company": "Intuitive Surgical",
@@ -4188,6 +4187,30 @@
   "source": "simplify:intern",
   "title": "Robotics Intern",
   "url": "https://www.metacareers.com/jobs/1019098644606906"
+ },
+ "microsoft|research intern robotics and control": {
+  "company": "Microsoft",
+  "discipline": "research",
+  "feed": "intern",
+  "id": "microsoft|research intern robotics and control",
+  "intern_flag": false,
+  "key": "apply.careers.microsoft.com/careers/job/1970393557158988",
+  "keys": [
+   "apply.careers.microsoft.com/careers/job/1970393557158988"
+  ],
+  "level": "intern",
+  "locations": [
+   "Cambridge, UK"
+  ],
+  "n": null,
+  "pay": null,
+  "phd": true,
+  "phd_only": true,
+  "posted": 1798127605,
+  "scope": "title",
+  "source": "simplify:intern",
+  "title": "Research Intern - Robotics and Control",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557158988"
  },
  "monarch quantum|robotics software engineer": {
   "company": "Monarch Quantum",
