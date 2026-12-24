@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 import requests
 import yaml
 
-from . import classify, page, pick, publish, render, sources
+from . import classify, hooks, page, pick, publish, render, sources
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
@@ -33,9 +33,11 @@ def save(name, data):
 
 
 def caption(jobs, now, recent):
-    head = f"{render.mix(jobs)} in robotics, {now['label']}.\n\nTo apply, tap the link in our bio and search the role's number.\n"
-    tail = (f"\n{recent} open roles from the last 30 days are on the full list.\nConfirm details on the company's posting.\n\n"
-            + " ".join(CFG["hashtags"]))
+    head = (f"{hooks.caption_title(jobs, COLORS['companies'], now['month'])}\n\n"
+            "Send this to a friend applying for robotics jobs.\n\n"
+            "To apply, tap the link in our bio and search the role's number.\n")
+    tail = (f"\n{recent} open roles from the last 30 days are on the full list.\n"
+            "Confirm details on the company's posting.\n\n" + " ".join(CFG["hashtags"]))
     lines = []
     for i, j in enumerate(jobs):
         # Brackets, not "#214": Instagram would treat that as a hashtag, and it caps those.
@@ -67,11 +69,15 @@ def build(_):
     jobs = pick.carry_over(pick.merge(yes), load("jobs.json"), set(failed))
     jobs = pick.drop_blocked(jobs, book)
     reel, carousel = pick.choose(jobs, load("posted.json")["jobs"], CFG, ts)
+    if not CFG["post_carousel"]:
+        carousel = reel  # only roles that are shown get a number; the rest wait their turn
     ready = len(carousel) >= CFG["min_new_roles"]
     pick.number(jobs, carousel if ready else [], book)
     if ready:
         pick.paint(carousel, COLORS, book)
-    now = {"ts": ts, "tz": tz, "label": f"{t:%a, %b} {t.day}", "all_new": carousel}
+    now = {"ts": ts, "tz": tz, "label": f"{t:%a, %b} {t.day}", "all_new": carousel, "month": f"{t:%B %Y}"}
+    if ready:
+        now["hook"] = hooks.opening(reel, COLORS["companies"], t.toordinal())
     recent = sum(ts - j["posted"] <= 30 * 86400 for j in jobs)
     print(f"{len(raw)} postings read, {len(jobs)} robotics roles open ({recent} from the last 30 days), {len(carousel)} new to post, "
           f"{len(failed)} sources failed")
@@ -96,8 +102,8 @@ def build(_):
                            else "Apply links are in the bio"))
                 m["slides"].append({"file": n, "alt": alt[:900]})
         keys = lambda js: sorted({k for j in js for k in [j["id"], *j["keys"]]})
-        m.update(reel_caption=caption(reel, now, recent), reel_keys=keys(reel),
-                 carousel_caption=caption(carousel, now, recent), all_keys=keys(carousel))
+        m.update(reel_caption=caption(reel, now, recent), reel_keys=keys(reel), all_keys=keys(carousel),
+                 carousel_caption=caption(carousel, now, recent) if CFG["post_carousel"] else "")
         page.write_preview(m, SITE)
         book["latest"] = {"label": now["label"], "numbers": [j["n"] for j in carousel]}
     page.write_index(jobs, CFG, now, SITE, book["latest"])  # keeps the last post on quiet days

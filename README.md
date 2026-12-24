@@ -1,7 +1,7 @@
 # Robotics jobs bot
 
-Every morning it finds new robotics internships and new grad roles, renders a Reel and a
-carousel, updates a link-in-bio jobs page, waits for your approval, then posts to Instagram.
+Every morning it finds new robotics internships and new grad roles, renders a Reel,
+updates a link-in-bio jobs page, waits for your approval, then posts to Instagram.
 
     company boards + SimplifyJobs lists -> filter -> dedupe -> video, slides, page
       -> GitHub Pages (hosts the media) -> you approve -> Instagram
@@ -83,6 +83,7 @@ Intern". Without it those are left out. This is paid API usage.
 | `bot/sources.py` | Reads Greenhouse, Lever, Ashby and SimplifyJobs |
 | `bot/classify.py` | Is it robotics, technical, and early career? |
 | `bot/pick.py` | Merges duplicates and picks today's roles |
+| `bot/hooks.py` | Opening line of the Reel and first line of the caption |
 | `bot/render.py` | Draws the Reel and slides, makes the music |
 | `bot/page.py` | Jobs page and preview page |
 | `bot/publish.py` | Instagram API |

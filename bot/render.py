@@ -25,7 +25,7 @@ W, H, FPS = 1080, 1920, 30
 CARD_W, CARD_H = 900, 880
 CARD_X, CARD_Y = (W - CARD_W) // 2, 470
 TAB_W, TAB_H = 180, 34
-INTRO, PER_JOB, OUTRO = 2.6, 2.8, 2.8
+INTRO, PER_JOB, OUTRO = 2.6, 2.8, 3.6
 
 
 def light(c):
@@ -179,10 +179,9 @@ def intro_card(jobs, recent, now):
     im, d = tabbed(INK)
     x = 56
     d.text((x, TAB_H + 90), now["label"], font=font(56, "SemiBold"), fill=WHITE, anchor="ls")
-    d.text((x - 10, TAB_H + 448), str(len(jobs)), font=font(470), fill=YELLOW, anchor="ls")
-    put(d, (x, TAB_H + 570), ["new robotics", "roles" if len(jobs) != 1 else "role"],
-        font(122), WHITE, 0.92)
-    d.text((x, TAB_H + CARD_H - 112), mix(jobs), font=font(54, "SemiBold"), fill=YELLOW, anchor="ls")
+    f, lines = fit(now["hook"], CARD_W - 112, 5, (170, 156, 142, 130, 118, 106, 94, 84), height=570)
+    put(d, (x, TAB_H + 118 + f.size), lines, f, YELLOW, 1.0)
+    d.text((x, TAB_H + CARD_H - 112), mix(jobs), font=font(54, "SemiBold"), fill=WHITE, anchor="ls")
     d.text((x, TAB_H + CARD_H - 44), f"{recent} open from the last 30 days", font=font(54, "SemiBold"),
            fill=WHITE, anchor="ls")
     return im
@@ -191,12 +190,13 @@ def intro_card(jobs, recent, now):
 def outro_card(recent, cfg):
     im, d = tabbed(INK)
     x = 56
-    put(d, (x, TAB_H + 200), ["Apply links", "are in the bio"], font(140), YELLOW, 0.95)
-    f, lines = fit(f"Search a role's number there. {recent} open roles from the last 30 days.",
-                   CARD_W - 112, 3, (66,), "SemiBold")
-    put(d, (x, TAB_H + 480), lines, f, WHITE, 1.1)
+    f, lines = fit("Send this to a friend who wants a robotics job", CARD_W - 112, 3, (150, 136, 124, 112))
+    y = put(d, (x, TAB_H + 60 + f.size), lines, f, YELLOW, 0.95)
+    f = font(60, "SemiBold")
+    put(d, (x, y + 10), ["Apply links are in the bio.", "Search the number on the card.",
+                         f"{recent} open from the last 30 days."], f, WHITE, 1.16)
     f, lines = fit(cfg["handle"], CARD_W - 112, 1, (76, 64, 52, 40))
-    d.text((x, TAB_H + CARD_H - 56), lines[0], font=f, fill=WHITE, anchor="ls")
+    d.text((x, TAB_H + CARD_H - 50), lines[0], font=f, fill=WHITE, anchor="ls")
     return im
 
 
@@ -377,7 +377,7 @@ def soundtrack(path, total, starts):
 
 
 def reel(jobs, recent, cfg, now, out):
-    cards = [np.array(im) for im in [intro_card(now["all_new"], recent, now)]
+    cards = [np.array(im) for im in [intro_card(jobs, recent, now)]
              + [job_card(j, now) for j in jobs] + [outro_card(recent, cfg)]]
     starts = [0.0] + [INTRO + PER_JOB * k for k in range(len(jobs) + 1)]
     total = starts[-1] + OUTRO

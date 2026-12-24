@@ -148,6 +148,21 @@ class Pick(unittest.TestCase):
         pick.update_blocked(book, "", "1")
         self.assertEqual(len(pick.drop_blocked([a, b], book)), 2)
 
+    def test_opening_lines_are_true(self):
+        from bot import hooks
+        known = ["Tesla", "Figure"]
+        jobs = self.ready(job("Robotics Intern", "Figure", pay="$40 to $45/hr"),
+                          job("Robotics Intern", "Tesla"), job("Robotics Intern", "Tiny Co"))
+        lines = {hooks.opening(jobs, known, d) for d in range(6)}
+        self.assertEqual(lines, {"Figure and Tesla are hiring for robotics",
+                                 "Robotics internships paying up to $45/hr",
+                                 "3 robotics internships to apply to before everyone else"})
+        small = self.ready(job("Robotics Engineer New Grad", "Tiny Co", pay="$90k to $120k/yr"))
+        self.assertEqual({hooks.opening(small, known, d) for d in range(6)},
+                         {"1 robotics new grad jobs to apply to before everyone else"})
+        title = hooks.caption_title(jobs, known, "December 2026")
+        self.assertEqual(title, "Robotics internships hiring now (December 2026): Figure, Tesla, Tiny Co")
+
     def test_company_colors(self):
         colors = {"companies": {"Waymo": "#00E89D"}, "palette": ["#00E090", "#1F5FD6", "#E85D1F"]}
         book = {"next": 1, "numbers": {}}  # a book saved before colors existed

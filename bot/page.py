@@ -103,4 +103,5 @@ def write_preview(manifest, out):
         '<style>body{font:16px system-ui;margin:16px}img,video{margin:4px;max-width:100%}'
         f'pre{{white-space:pre-wrap}}</style><h1>{m["date"]}</h1>{video}<div>{imgs}</div>'
         f'<h2>Reel caption</h2><pre>{html.escape(m["reel_caption"])}</pre>'
-        f'<h2>Carousel caption</h2><pre>{html.escape(m["carousel_caption"])}</pre>', encoding="utf-8")
+        + (f'<h2>Carousel caption</h2><pre>{html.escape(m["carousel_caption"])}</pre>' if m["slides"] else ""),
+        encoding="utf-8")

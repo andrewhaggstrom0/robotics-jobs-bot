@@ -9,12 +9,12 @@ max_age_days: 7                 # never post a role older than this
 min_new_roles: 3                # fewer than this: skip the day, roles wait for tomorrow
 reel_roles: 8                   # roles shown in the Reel
 max_per_company_in_reel: 2
-carousel_roles: 40              # 5 per slide, 8 list slides max
+carousel_roles: 40              # only if post_carousel is on: 5 per slide
 include_phd_only: true
 
 # Posting
 post_reel: true
-post_carousel: true
+post_carousel: false           # true also posts a multi-slide list
 hashtags: ["#robotics", "#roboticsjobs", "#internships", "#newgrad", "#engineeringjobs"]
 graph_api: "https://graph.facebook.com/v26.0"
 
