@@ -3446,7 +3446,8 @@
   "intern_flag": false,
   "key": "jobs.smartrecruiters.com/intuitive/744000158312151",
   "keys": [
-   "jobs.smartrecruiters.com/intuitive/744000158312151"
+   "jobs.smartrecruiters.com/intuitive/744000158312151",
+   "jobs.smartrecruiters.com/intuitive/744000168821019"
   ],
   "level": "intern",
   "locations": [
@@ -4530,6 +4531,30 @@
   "source": "greenhouse:neuralink",
   "title": "Software Engineer Intern, Robotics",
   "url": "https://boards.greenhouse.io/neuralink/jobs/5469305003?gh_jid=5469305003"
+ },
+ "nimble robotics|forward deployed robotics engineer": {
+  "company": "Nimble Robotics",
+  "discipline": "robotics",
+  "feed": "new_grad",
+  "id": "nimble robotics|forward deployed robotics engineer",
+  "intern_flag": false,
+  "key": "gh-4453394009",
+  "keys": [
+   "gh-4453394009"
+  ],
+  "level": "new_grad",
+  "locations": [
+   "Cypress, TX"
+  ],
+  "n": null,
+  "pay": null,
+  "phd": false,
+  "phd_only": false,
+  "posted": 1792101854,
+  "scope": "robotics",
+  "source": "simplify:new_grad",
+  "title": "Forward Deployed Robotics Engineer",
+  "url": "https://nimble.ai/careers?gh_jid=4453394009"
  },
  "nimble robotics|robotics field engineer": {
   "company": "Nimble Robotics",
@@ -6622,8 +6647,7 @@
   ],
   "level": "new_grad",
   "locations": [
-   "San Diego, CA",
-   "Washington, DC"
+   "San Diego, CA"
   ],
   "n": null,
   "pay": "$108k to $163k/yr",
@@ -6648,7 +6672,7 @@
   "level": "new_grad",
   "locations": [
    "Arlington, VA",
-   "Arlington County, Arlington, VA"
+   "Washington, DC"
   ],
   "n": null,
   "pay": null,
@@ -9723,7 +9747,7 @@
   ],
   "level": "intern",
   "locations": [
-   "Vancouver, Canada",
+   "Office - Sunnyvale USA",
    "Sunnyvale, California USA",
    "Sunnyvale, CA",
    "Vancouver, BC, Canada"
