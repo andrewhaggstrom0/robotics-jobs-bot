@@ -3439,7 +3439,6 @@
   "url": "https://job-boards.greenhouse.io/integratedbiosciencesinc/jobs/4507787009"
  },
  "intuitive surgical|ai research intern": {
-  "color": "#B8A1F0",
   "company": "Intuitive Surgical",
   "discipline": "research",
   "feed": "intern",
@@ -4190,7 +4189,6 @@
   "url": "https://www.metacareers.com/jobs/1019098644606906"
  },
  "microsoft|research intern robotics and control": {
-  "color": "#1F5FD6",
   "company": "Microsoft",
   "discipline": "research",
   "feed": "intern",
@@ -5264,7 +5262,6 @@
   "url": "https://jobs.lever.co/pivotal/092eb283-16ac-4f68-a6e9-b6a0a9564067/apply"
  },
  "primordiant|robot software intern": {
-  "color": "#E85D1F",
   "company": "Primordiant",
   "discipline": "software",
   "feed": "intern",
@@ -6274,6 +6271,30 @@
   "title": "Software Engineer, Core Systems (New Grad, 2027)",
   "url": "https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897"
  },
+ "securitas technology|application engineer robotics": {
+  "company": "Securitas Technology",
+  "discipline": "robotics",
+  "feed": "new_grad",
+  "id": "securitas technology|application engineer robotics",
+  "intern_flag": false,
+  "key": "dc06b8e7-58c0-4a04-bed7-f7fc807d3866",
+  "keys": [
+   "dc06b8e7-58c0-4a04-bed7-f7fc807d3866"
+  ],
+  "level": "new_grad",
+  "locations": [
+   "Uniontown, OH"
+  ],
+  "n": null,
+  "pay": null,
+  "phd": false,
+  "phd_only": false,
+  "posted": 1798226027,
+  "scope": "title",
+  "source": "simplify:new_grad",
+  "title": "Application Engineer - Robotics",
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=dc06b8e7-58c0-4a04-bed7-f7fc807d3866&jobId=9201260679474_605&requisitionId=9201260679474_605"
+ },
  "shield ai|2027 june co op electrical engineering hardware test 6382": {
   "company": "Shield AI",
   "discipline": "hardware",
@@ -6564,7 +6585,6 @@
   "url": "https://jobs.ashbyhq.com/shield/7c6f4d6d-fac0-4d71-9d4e-7581db11dc33"
  },
  "shield ai|engineer i flight test new grad 6219": {
-  "color": "#1A1A1A",
   "company": "Shield AI",
   "discipline": "robotics",
   "feed": null,
