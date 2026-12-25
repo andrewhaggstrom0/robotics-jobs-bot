@@ -3439,6 +3439,7 @@
   "url": "https://job-boards.greenhouse.io/integratedbiosciencesinc/jobs/4507787009"
  },
  "intuitive surgical|ai research intern": {
+  "color": "#B8A1F0",
   "company": "Intuitive Surgical",
   "discipline": "research",
   "feed": "intern",
@@ -3452,7 +3453,7 @@
   "locations": [
    "Sunnyvale, CA"
   ],
-  "n": null,
+  "n": 31,
   "pay": null,
   "phd": false,
   "phd_only": false,
@@ -4189,6 +4190,7 @@
   "url": "https://www.metacareers.com/jobs/1019098644606906"
  },
  "microsoft|research intern robotics and control": {
+  "color": "#1F5FD6",
   "company": "Microsoft",
   "discipline": "research",
   "feed": "intern",
@@ -4202,7 +4204,7 @@
   "locations": [
    "Cambridge, UK"
   ],
-  "n": null,
+  "n": 33,
   "pay": null,
   "phd": true,
   "phd_only": true,
@@ -5260,6 +5262,31 @@
   "source": "simplify:intern",
   "title": "Autonomy Intern - Autonomy - Path Planning",
   "url": "https://jobs.lever.co/pivotal/092eb283-16ac-4f68-a6e9-b6a0a9564067/apply"
+ },
+ "primordiant|robot software intern": {
+  "color": "#E85D1F",
+  "company": "Primordiant",
+  "discipline": "software",
+  "feed": "intern",
+  "id": "primordiant|robot software intern",
+  "intern_flag": false,
+  "key": "947178f1-64d1-461c-a494-92557c7e3538",
+  "keys": [
+   "947178f1-64d1-461c-a494-92557c7e3538"
+  ],
+  "level": "intern",
+  "locations": [
+   "Menlo Park, CA"
+  ],
+  "n": 32,
+  "pay": null,
+  "phd": false,
+  "phd_only": false,
+  "posted": 1797984000,
+  "scope": "title",
+  "source": "simplify:intern",
+  "title": "Robot Software Intern",
+  "url": "https://jobs.ashbyhq.com/primordiant/947178f1-64d1-461c-a494-92557c7e3538/application?embed=true"
  },
  "qualcomm|deep learning research intern embodied ai interim engineering intern systems": {
   "company": "Qualcomm",
@@ -6535,6 +6562,31 @@
   "source": "ashby:shield",
   "title": "Electrical Engineering - 2027 January Co-Op",
   "url": "https://jobs.ashbyhq.com/shield/7c6f4d6d-fac0-4d71-9d4e-7581db11dc33"
+ },
+ "shield ai|engineer i flight test new grad 6219": {
+  "color": "#1A1A1A",
+  "company": "Shield AI",
+  "discipline": "robotics",
+  "feed": null,
+  "id": "shield ai|engineer i flight test new grad 6219",
+  "intern_flag": false,
+  "key": "be1430ea-f612-4271-ae5b-29e653b043b6",
+  "keys": [
+   "be1430ea-f612-4271-ae5b-29e653b043b6"
+  ],
+  "level": "new_grad",
+  "locations": [
+   "San Diego, CA"
+  ],
+  "n": 30,
+  "pay": "$77k to $115k/yr",
+  "phd": false,
+  "phd_only": false,
+  "posted": 1798154691,
+  "scope": "robotics",
+  "source": "ashby:shield",
+  "title": "Engineer I, Flight Test - New Grad - 6219",
+  "url": "https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6"
  },
  "shield ai|engineer i mechanical r6302 new grad": {
   "company": "Shield AI",
