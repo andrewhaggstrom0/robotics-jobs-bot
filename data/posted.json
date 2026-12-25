@@ -2,12 +2,15 @@
  "jobs": {
   "463966b6-fd51-47ef-b9b1-cb53c47cc275": "2026-12-23",
   "7fba650d-8b90-4a60-a4f1-13e09126d12f": "2026-12-23",
+  "947178f1-64d1-461c-a494-92557c7e3538": "2026-12-25",
   "976ac0eb-06e7-498d-aa19-065ae4b6225d": "2026-12-23",
   "aerovironment|software engineering intern underwater robotics": "2026-12-23",
   "amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027": "2026-12-23",
   "amazon|software development engineer early career robotics": "2026-12-23",
+  "apply.careers.microsoft.com/careers/job/1970393557158988": "2026-12-25",
   "aurora innovation|systems test engineer i": "2026-12-23",
   "avav.wd1.myworkdayjobs.com/en-us/avav/job/pottstown-pa/software-engineering-intern---underwater-robotics_8626": "2026-12-23",
+  "be1430ea-f612-4271-ae5b-29e653b043b6": "2026-12-25",
   "boston dynamics|software engineer intern multiple teams": "2026-12-23",
   "boston dynamics|software intern multiple teams": "2026-12-23",
   "bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/waltham-office-post/software-intern--ai-ml---logistics-robotics--atlas-team_r3546-1": "2026-12-23",
@@ -38,19 +41,24 @@
   "hitachi.wd1.myworkdayjobs.com/hitachi/job/novi-michigan-united-states/robotics-intern_r0156119": "2026-12-23",
   "hitachi|robotics intern": "2026-12-23",
   "honda|mechatronics test engineer": "2026-12-23",
+  "intuitive surgical|ai research intern": "2026-12-25",
   "intuitive surgical|computer vision software engineer intern": "2026-12-23",
   "jobs.smartrecruiters.com/intuitive/744000168572679": "2026-12-23",
+  "jobs.smartrecruiters.com/intuitive/744000168821019": "2026-12-25",
   "kodiak robotics|hardware internships general application": "2026-12-23",
   "kodiak robotics|software internships general application": "2026-12-23",
   "metacareers.com/jobs/1019098644606906": "2026-12-23",
   "meta|robotics intern": "2026-12-23",
+  "microsoft|research intern robotics and control": "2026-12-25",
   "motional|2027 engineer intern infrastructure onboard operating system": "2026-12-23",
   "motional|engineer intern infrastructure data foundry": "2026-12-23",
   "motional|research engineer intern infrastructure ml evaluation": "2026-12-23",
   "motional|research engineer intern phd infrastructure": "2026-12-23",
   "motional|research engineering intern actions motion planning": "2026-12-23",
   "motional|research engineering intern behaviors": "2026-12-23",
+  "primordiant|robot software intern": "2026-12-25",
   "shield ai|2027 summer intern supplier development engineer 6463": "2026-12-23",
+  "shield ai|engineer i flight test new grad 6219": "2026-12-25",
   "shield ai|engineer i software test and automation new grad 6218": "2026-12-23",
   "shield ai|summer 2027 flight test engineering intern 001": "2026-12-23",
   "tesla.com/careers/search/job/293427": "2026-12-23",
@@ -65,6 +73,9 @@
   "2026-12-23": {
    "carousel": "18001702923054833",
    "reel": "18032832245871145"
+  },
+  "2026-12-25": {
+   "reel": "18104257157408690"
   }
  }
 }
