@@ -4287,6 +4287,152 @@
   "title": "Tactical Autonomy Co-op - Group",
   "url": "https://careers.ll.mit.edu/job/Lexington-Tactical-Autonomy-Co-Op-(Spring-2027)-Group-10-03-MA-02420/1452276600/?ats=successfactors"
  },
+ "mitsubishi electric research laboratories|embodied ai humanoid robotics intern": {
+  "color": "#7A3FC9",
+  "company": "Mitsubishi Electric Research Laboratories",
+  "discipline": "software",
+  "feed": "intern",
+  "id": "mitsubishi electric research laboratories|embodied ai humanoid robotics intern",
+  "intern_flag": false,
+  "key": "e620640e-7cf0-5449-b4b3-b5b90dbadbd9",
+  "keys": [
+   "e620640e-7cf0-5449-b4b3-b5b90dbadbd9"
+  ],
+  "level": "intern",
+  "locations": [
+   "Cambridge, MA"
+  ],
+  "n": 39,
+  "pay": null,
+  "phd": false,
+  "phd_only": false,
+  "posted": 1798298264,
+  "scope": "title",
+  "source": "simplify:intern",
+  "title": "Embodied AI & Humanoid Robotics Intern",
+  "url": "https://merl.clearcompany.com/careers/jobs/e620640e-7cf0-5449-b4b3-b5b90dbadbd9/apply"
+ },
+ "mitsubishi electric research laboratories|multimodal embodied ai intern": {
+  "company": "Mitsubishi Electric Research Laboratories",
+  "discipline": "software",
+  "feed": "intern",
+  "id": "mitsubishi electric research laboratories|multimodal embodied ai intern",
+  "intern_flag": false,
+  "key": "4a823b25-a8e4-e763-b6c1-6d364b132f24",
+  "keys": [
+   "4a823b25-a8e4-e763-b6c1-6d364b132f24"
+  ],
+  "level": "intern",
+  "locations": [
+   "Cambridge, MA"
+  ],
+  "n": null,
+  "pay": null,
+  "phd": true,
+  "phd_only": true,
+  "posted": 1798298265,
+  "scope": "title",
+  "source": "simplify:intern",
+  "title": "Multimodal Embodied AI Intern",
+  "url": "https://merl.clearcompany.com/careers/jobs/4a823b25-a8e4-e763-b6c1-6d364b132f24/apply"
+ },
+ "mitsubishi electric research laboratories|physical ai for dexterous contact rich humanoid manipulation intern": {
+  "company": "Mitsubishi Electric Research Laboratories",
+  "discipline": "software",
+  "feed": "intern",
+  "id": "mitsubishi electric research laboratories|physical ai for dexterous contact rich humanoid manipulation intern",
+  "intern_flag": false,
+  "key": "3772111d-be87-1494-0baf-8035fef8d0f9",
+  "keys": [
+   "3772111d-be87-1494-0baf-8035fef8d0f9"
+  ],
+  "level": "intern",
+  "locations": [
+   "Cambridge, MA"
+  ],
+  "n": null,
+  "pay": null,
+  "phd": true,
+  "phd_only": true,
+  "posted": 1798298263,
+  "scope": "title",
+  "source": "simplify:intern",
+  "title": "Physical AI for Dexterous, Contact-Rich Humanoid Manipulation Intern",
+  "url": "https://merl.clearcompany.com/careers/jobs/3772111d-be87-1494-0baf-8035fef8d0f9/apply"
+ },
+ "mitsubishi electric research laboratories|physical ai reasoning intern": {
+  "company": "Mitsubishi Electric Research Laboratories",
+  "discipline": "software",
+  "feed": "intern",
+  "id": "mitsubishi electric research laboratories|physical ai reasoning intern",
+  "intern_flag": false,
+  "key": "6318615a-25da-f43d-5231-0222d2f4a456",
+  "keys": [
+   "6318615a-25da-f43d-5231-0222d2f4a456"
+  ],
+  "level": "intern",
+  "locations": [
+   "Cambridge, MA"
+  ],
+  "n": null,
+  "pay": null,
+  "phd": true,
+  "phd_only": true,
+  "posted": 1798298263,
+  "scope": "title",
+  "source": "simplify:intern",
+  "title": "Physical AI Reasoning Intern",
+  "url": "https://merl.clearcompany.com/careers/jobs/6318615a-25da-f43d-5231-0222d2f4a456/apply"
+ },
+ "mitsubishi electric research laboratories|robot learning research intern human guided robot learning and collaborative interactions": {
+  "color": "#7A3FC9",
+  "company": "Mitsubishi Electric Research Laboratories",
+  "discipline": "research",
+  "feed": "intern",
+  "id": "mitsubishi electric research laboratories|robot learning research intern human guided robot learning and collaborative interactions",
+  "intern_flag": false,
+  "key": "f6dd2a52-d147-50e0-c8ba-a94763926d7c",
+  "keys": [
+   "f6dd2a52-d147-50e0-c8ba-a94763926d7c"
+  ],
+  "level": "intern",
+  "locations": [
+   "Cambridge, MA"
+  ],
+  "n": 40,
+  "pay": null,
+  "phd": true,
+  "phd_only": true,
+  "posted": 1798298263,
+  "scope": "title",
+  "source": "simplify:intern",
+  "title": "Robot Learning Research Intern - Human-Guided Robot Learning and Collaborative Interactions",
+  "url": "https://merl.clearcompany.com/careers/jobs/f6dd2a52-d147-50e0-c8ba-a94763926d7c/apply"
+ },
+ "mitsubishi electric research laboratories|robotic manipulation and control of deformable objects intern": {
+  "company": "Mitsubishi Electric Research Laboratories",
+  "discipline": "software",
+  "feed": "intern",
+  "id": "mitsubishi electric research laboratories|robotic manipulation and control of deformable objects intern",
+  "intern_flag": false,
+  "key": "3a2b21a9-a921-0ff4-8473-3c4eac1615d4",
+  "keys": [
+   "3a2b21a9-a921-0ff4-8473-3c4eac1615d4"
+  ],
+  "level": "intern",
+  "locations": [
+   "Cambridge, MA"
+  ],
+  "n": null,
+  "pay": null,
+  "phd": true,
+  "phd_only": true,
+  "posted": 1798298263,
+  "scope": "title",
+  "source": "simplify:intern",
+  "title": "Robotic Manipulation and Control of Deformable Objects Intern",
+  "url": "https://merl.clearcompany.com/careers/jobs/3a2b21a9-a921-0ff4-8473-3c4eac1615d4/apply"
+ },
  "monarch quantum|robotics software engineer": {
   "company": "Monarch Quantum",
   "discipline": "software",
@@ -5408,6 +5554,30 @@
   "source": "simplify:intern",
   "title": "Deep Learning Research Intern - Embodied AI - Interim Engineering Intern - Systems",
   "url": "https://qualcomm.eightfold.ai/careers/job/446721858024"
+ },
+ "red cat holdings|junior autonomy and applied ai software engineer": {
+  "company": "Red Cat Holdings",
+  "discipline": "software",
+  "feed": "new_grad",
+  "id": "red cat holdings|junior autonomy and applied ai software engineer",
+  "intern_flag": false,
+  "key": "paycomonline.net/v4/ats/web.php/portal/df82f4fec533913ce59d380dc7829351/jobs/441464",
+  "keys": [
+   "paycomonline.net/v4/ats/web.php/portal/df82f4fec533913ce59d380dc7829351/jobs/441464"
+  ],
+  "level": "new_grad",
+  "locations": [
+   "Fort Pierce, FL"
+  ],
+  "n": null,
+  "pay": null,
+  "phd": false,
+  "phd_only": false,
+  "posted": 1797379200,
+  "scope": "title",
+  "source": "simplify:new_grad",
+  "title": "Junior Autonomy and Applied AI Software Engineer",
+  "url": "https://www.paycomonline.net/v4/ats/web.php/portal/df82f4fec533913ce59d380dc7829351/jobs/441464"
  },
  "red rabbit robotics|mechatronics engineer intern": {
   "company": "Red Rabbit Robotics",
@@ -9130,6 +9300,31 @@
   "source": "simplify:intern",
   "title": "Robotics Engineer Intern - Hardware & Software",
   "url": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
+ },
+ "trench group|ai robotics intern": {
+  "color": "#7FD1E8",
+  "company": "Trench Group",
+  "discipline": "software",
+  "feed": "intern",
+  "id": "trench group|ai robotics intern",
+  "intern_flag": false,
+  "key": "trench.csod.com/ux/ats/careersite/1/requisition/1722/application",
+  "keys": [
+   "trench.csod.com/ux/ats/careersite/1/requisition/1722/application"
+  ],
+  "level": "intern",
+  "locations": [
+   "Scarborough, ON, Canada"
+  ],
+  "n": 38,
+  "pay": null,
+  "phd": false,
+  "phd_only": false,
+  "posted": 1798300003,
+  "scope": "title",
+  "source": "simplify:intern",
+  "title": "AI & Robotics Intern",
+  "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench"
  },
  "trener robotics|robotics engineer lab technician intern": {
   "company": "Trener Robotics",
