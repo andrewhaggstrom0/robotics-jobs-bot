@@ -3,18 +3,21 @@
  "colors": {
   "intuitive surgical": "#B8A1F0",
   "microsoft": "#1F5FD6",
-  "primordiant": "#E85D1F"
+  "mit lincoln laboratory": "#0B7A5B",
+  "oceaneering": "#F08CA0",
+  "primordiant": "#E85D1F",
+  "securitas technology": "#B91C3C"
  },
  "latest": {
-  "label": "Fri, Dec 25",
+  "label": "Sat, Dec 26",
   "numbers": [
-   30,
-   31,
-   32,
-   33
+   34,
+   35,
+   36,
+   37
   ]
  },
- "next": 34,
+ "next": 38,
  "numbers": {
   "463966b6-fd51-47ef-b9b1-cb53c47cc275": 19,
   "7fba650d-8b90-4a60-a4f1-13e09126d12f": 20,
@@ -35,10 +38,15 @@
   "bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/waltham-office-post/software-intern--general-software---logistics-robotics--stretch-team_r3548": 25,
   "c21e036b-8e48-4882-8951-92c19122d39f": 12,
   "careers.honda.com/us/en/job/13419": 29,
+  "careers.ll.mit.edu/job/lexington-summer-research-program-intern-2027,-tactical-autonomy-(group-10-03)-ma-02420/1439585400": 34,
+  "careers.ll.mit.edu/job/lexington-summer-research-program-intern-2027,-tactical-autonomy-(group-10-03)-ma-02420/1456506000": 34,
+  "careers.ll.mit.edu/job/lexington-tactical-autonomy-co-op-(spring-2027)-group-10-03-ma-02420/1452276600": 36,
   "ce897be6-e6e5-417f-990f-1021f2e534e1": 3,
   "cf799e53-ad85-46df-b1cd-8ff47b3b0bfa": 1,
   "collaborative robotics|robotics integration engineering intern": 1,
+  "dc06b8e7-58c0-4a04-bed7-f7fc807d3866": 37,
   "e735c679-a9da-4b3b-acf1-59e92e30a6d8": 5,
+  "ebfr.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/jobs/job/11713": 35,
   "figure|developer productivity intern summer 2027": 23,
   "figure|embedded software engineering intern summer 2027": 21,
   "figure|middleware intern summer 2027": 22,
@@ -66,13 +74,17 @@
   "metacareers.com/jobs/1019098644606906": 28,
   "meta|robotics intern": 28,
   "microsoft|research intern robotics and control": 33,
+  "mit lincoln laboratory|summer research program intern tactical autonomy group": 34,
+  "mit lincoln laboratory|tactical autonomy co op group": 36,
   "motional|2027 engineer intern infrastructure onboard operating system": 9,
   "motional|engineer intern infrastructure data foundry": 10,
   "motional|research engineer intern infrastructure ml evaluation": 13,
   "motional|research engineer intern phd infrastructure": 14,
   "motional|research engineering intern actions motion planning": 15,
   "motional|research engineering intern behaviors": 16,
+  "oceaneering|c robotics algorithm developer intern": 35,
   "primordiant|robot software intern": 32,
+  "securitas technology|application engineer robotics": 37,
   "shield ai|2027 summer intern supplier development engineer 6463": 19,
   "shield ai|engineer i flight test new grad 6219": 30,
   "shield ai|engineer i software test and automation new grad 6218": 2,

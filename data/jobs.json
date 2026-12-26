@@ -2264,6 +2264,30 @@
   "title": "Systems Integration Engineer Intern [Winter 2027]",
   "url": "https://job-boards.greenhouse.io/figureai/jobs/4736285006"
  },
+ "forterra|engineering technician": {
+  "company": "Forterra",
+  "discipline": "robotics",
+  "feed": "new_grad",
+  "id": "forterra|engineering technician",
+  "intern_flag": false,
+  "key": "a3027b40-503e-4d33-86a8-6de66e0405f4",
+  "keys": [
+   "a3027b40-503e-4d33-86a8-6de66e0405f4"
+  ],
+  "level": "new_grad",
+  "locations": [
+   "Clarksburg, MD"
+  ],
+  "n": null,
+  "pay": null,
+  "phd": false,
+  "phd_only": false,
+  "posted": 1783991455,
+  "scope": "robotics",
+  "source": "simplify:new_grad",
+  "title": "Engineering Technician",
+  "url": "https://ats.rippling.com/forterra/jobs/a3027b40-503e-4d33-86a8-6de66e0405f4"
+ },
  "forterra|software engineer intern": {
   "company": "Forterra",
   "discipline": "software",
@@ -4212,6 +4236,57 @@
   "title": "Research Intern - Robotics and Control",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393557158988"
  },
+ "mit lincoln laboratory|summer research program intern tactical autonomy group": {
+  "color": "#0B7A5B",
+  "company": "MIT Lincoln Laboratory",
+  "discipline": "research",
+  "feed": "intern",
+  "id": "mit lincoln laboratory|summer research program intern tactical autonomy group",
+  "intern_flag": false,
+  "key": "careers.ll.mit.edu/job/lexington-summer-research-program-intern-2027,-tactical-autonomy-(group-10-03)-ma-02420/1456506000",
+  "keys": [
+   "careers.ll.mit.edu/job/lexington-summer-research-program-intern-2027,-tactical-autonomy-(group-10-03)-ma-02420/1456506000",
+   "careers.ll.mit.edu/job/lexington-summer-research-program-intern-2027,-tactical-autonomy-(group-10-03)-ma-02420/1439585400"
+  ],
+  "level": "intern",
+  "locations": [
+   "Lexington, MA"
+  ],
+  "n": 34,
+  "pay": null,
+  "phd": false,
+  "phd_only": false,
+  "posted": 1798280607,
+  "scope": "title",
+  "source": "simplify:intern",
+  "title": "Summer Research Program Intern - Tactical Autonomy Group",
+  "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Tactical-Autonomy-(Group-10-03)-MA-02420/1456506000/?ats=successfactors"
+ },
+ "mit lincoln laboratory|tactical autonomy co op group": {
+  "color": "#0B7A5B",
+  "company": "MIT Lincoln Laboratory",
+  "discipline": "software",
+  "feed": "intern",
+  "id": "mit lincoln laboratory|tactical autonomy co op group",
+  "intern_flag": false,
+  "key": "careers.ll.mit.edu/job/lexington-tactical-autonomy-co-op-(spring-2027)-group-10-03-ma-02420/1452276600",
+  "keys": [
+   "careers.ll.mit.edu/job/lexington-tactical-autonomy-co-op-(spring-2027)-group-10-03-ma-02420/1452276600"
+  ],
+  "level": "intern",
+  "locations": [
+   "Lexington, MA"
+  ],
+  "n": 36,
+  "pay": null,
+  "phd": false,
+  "phd_only": false,
+  "posted": 1798280606,
+  "scope": "title",
+  "source": "simplify:intern",
+  "title": "Tactical Autonomy Co-op - Group",
+  "url": "https://careers.ll.mit.edu/job/Lexington-Tactical-Autonomy-Co-Op-(Spring-2027)-Group-10-03-MA-02420/1452276600/?ats=successfactors"
+ },
  "monarch quantum|robotics software engineer": {
   "company": "Monarch Quantum",
   "discipline": "software",
@@ -4995,6 +5070,31 @@
   "source": "simplify:new_grad",
   "title": "Research Scientist - Robotics Research",
   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792"
+ },
+ "oceaneering|c robotics algorithm developer intern": {
+  "color": "#F08CA0",
+  "company": "Oceaneering",
+  "discipline": "software",
+  "feed": "intern",
+  "id": "oceaneering|c robotics algorithm developer intern",
+  "intern_flag": false,
+  "key": "ebfr.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/jobs/job/11713",
+  "keys": [
+   "ebfr.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/jobs/job/11713"
+  ],
+  "level": "intern",
+  "locations": [
+   "Austin, TX"
+  ],
+  "n": 35,
+  "pay": null,
+  "phd": false,
+  "phd_only": false,
+  "posted": 1798228338,
+  "scope": "title",
+  "source": "simplify:intern",
+  "title": "C++ Robotics Algorithm Developer Intern",
+  "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11713"
  },
  "odys aviation|robotics embedded systems intern": {
   "company": "Odys Aviation",
@@ -6272,6 +6372,7 @@
   "url": "https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897"
  },
  "securitas technology|application engineer robotics": {
+  "color": "#B91C3C",
   "company": "Securitas Technology",
   "discipline": "robotics",
   "feed": "new_grad",
@@ -6285,7 +6386,7 @@
   "locations": [
    "Uniontown, OH"
   ],
-  "n": null,
+  "n": 37,
   "pay": null,
   "phd": false,
   "phd_only": false,
