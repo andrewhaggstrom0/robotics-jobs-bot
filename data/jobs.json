@@ -3462,30 +3462,6 @@
   "title": "Software Engineer - Robotics",
   "url": "https://job-boards.greenhouse.io/integratedbiosciencesinc/jobs/4507787009"
  },
- "intuitive surgical|ai research intern": {
-  "company": "Intuitive Surgical",
-  "discipline": "research",
-  "feed": "intern",
-  "id": "intuitive surgical|ai research intern",
-  "intern_flag": false,
-  "key": "jobs.smartrecruiters.com/intuitive/744000168821019",
-  "keys": [
-   "jobs.smartrecruiters.com/intuitive/744000168821019"
-  ],
-  "level": "intern",
-  "locations": [
-   "Sunnyvale, CA"
-  ],
-  "n": 31,
-  "pay": null,
-  "phd": false,
-  "phd_only": false,
-  "posted": 1798072445,
-  "scope": "robotics",
-  "source": "simplify:intern",
-  "title": "AI Research Intern",
-  "url": "https://jobs.smartrecruiters.com/Intuitive/744000168821019"
- },
  "intuitive surgical|computer vision software engineer intern": {
   "company": "Intuitive Surgical",
   "discipline": "software",
@@ -3533,6 +3509,31 @@
   "source": "simplify:intern",
   "title": "Manufacturing Software Engineer Intern",
   "url": "https://jobs.smartrecruiters.com/Intuitive/744000167342199"
+ },
+ "intuitive surgical|reinforcement learning engineer intern": {
+  "color": "#B8A1F0",
+  "company": "Intuitive Surgical",
+  "discipline": "robotics",
+  "feed": "intern",
+  "id": "intuitive surgical|reinforcement learning engineer intern",
+  "intern_flag": false,
+  "key": "jobs.smartrecruiters.com/intuitive/744000169163197",
+  "keys": [
+   "jobs.smartrecruiters.com/intuitive/744000169163197"
+  ],
+  "level": "intern",
+  "locations": [
+   "Sunnyvale, CA"
+  ],
+  "n": 43,
+  "pay": null,
+  "phd": true,
+  "phd_only": true,
+  "posted": 1798486860,
+  "scope": "robotics",
+  "source": "simplify:intern",
+  "title": "Reinforcement Learning Engineer Intern",
+  "url": "https://jobs.smartrecruiters.com/Intuitive/744000169163197"
  },
  "johns hopkins applied physics laboratory|artificial intelligence engineer new grad intelligent autonomous systems": {
   "company": "Johns Hopkins Applied Physics Laboratory",
@@ -4310,6 +4311,7 @@
   "url": "https://merl.clearcompany.com/careers/jobs/e620640e-7cf0-5449-b4b3-b5b90dbadbd9/apply"
  },
  "mitsubishi electric research laboratories|multimodal embodied ai intern": {
+  "color": "#7A3FC9",
   "company": "Mitsubishi Electric Research Laboratories",
   "discipline": "software",
   "feed": "intern",
@@ -4323,7 +4325,7 @@
   "locations": [
    "Cambridge, MA"
   ],
-  "n": null,
+  "n": 45,
   "pay": null,
   "phd": true,
   "phd_only": true,
@@ -4406,6 +4408,7 @@
   "url": "https://merl.clearcompany.com/careers/jobs/f6dd2a52-d147-50e0-c8ba-a94763926d7c/apply"
  },
  "mitsubishi electric research laboratories|robotic manipulation and control of deformable objects intern": {
+  "color": "#7A3FC9",
   "company": "Mitsubishi Electric Research Laboratories",
   "discipline": "software",
   "feed": "intern",
@@ -4419,7 +4422,7 @@
   "locations": [
    "Cambridge, MA"
   ],
-  "n": null,
+  "n": 44,
   "pay": null,
   "phd": true,
   "phd_only": true,
@@ -4428,6 +4431,31 @@
   "source": "simplify:intern",
   "title": "Robotic Manipulation and Control of Deformable Objects Intern",
   "url": "https://merl.clearcompany.com/careers/jobs/3a2b21a9-a921-0ff4-8473-3c4eac1615d4/apply"
+ },
+ "mobius logic|computational research autonomous systems intern": {
+  "color": "#5BB318",
+  "company": "Mobius Logic",
+  "discipline": "research",
+  "feed": "intern",
+  "id": "mobius logic|computational research autonomous systems intern",
+  "intern_flag": false,
+  "key": "recruiting.paylocity.com/recruiting/jobs/details/4755845",
+  "keys": [
+   "recruiting.paylocity.com/recruiting/jobs/details/4755845"
+  ],
+  "level": "intern",
+  "locations": [
+   "Remote in USA"
+  ],
+  "n": 41,
+  "pay": null,
+  "phd": false,
+  "phd_only": false,
+  "posted": 1798499017,
+  "scope": "title",
+  "source": "simplify:intern",
+  "title": "Computational Research & Autonomous Systems Intern",
+  "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845"
  },
  "monarch quantum|robotics software engineer": {
   "company": "Monarch Quantum",
@@ -5213,6 +5241,31 @@
   "title": "Research Scientist - Robotics Research",
   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792"
  },
+ "oak ridge national laboratory|r d associate robotics and navigation": {
+  "color": "#F2A65A",
+  "company": "Oak Ridge National Laboratory",
+  "discipline": "robotics",
+  "feed": "new_grad",
+  "id": "oak ridge national laboratory|r d associate robotics and navigation",
+  "intern_flag": false,
+  "key": "jobs.ornl.gov/job/oak-ridge-r&d-associate-robotics-and-navigation-tn-37830/1448572100",
+  "keys": [
+   "jobs.ornl.gov/job/oak-ridge-r&d-associate-robotics-and-navigation-tn-37830/1448572100"
+  ],
+  "level": "new_grad",
+  "locations": [
+   "Oak Ridge, TN"
+  ],
+  "n": 42,
+  "pay": null,
+  "phd": true,
+  "phd_only": true,
+  "posted": 1798488366,
+  "scope": "title",
+  "source": "simplify:new_grad",
+  "title": "R&D Associate - Robotics and Navigation",
+  "url": "https://jobs.ornl.gov/job/Oak-Ridge-R&D-Associate-Robotics-and-Navigation-TN-37830/1448572100/?ats=successfactors"
+ },
  "oceaneering|c robotics algorithm developer intern": {
   "company": "Oceaneering",
   "discipline": "software",
@@ -5669,30 +5722,6 @@
   "source": "ashby:reliable-robotics",
   "title": "Flight Control Law Intern (Summer 2027)",
   "url": "https://jobs.ashbyhq.com/reliable-robotics/5f247482-543f-4b65-8b22-7b4f3a31776c"
- },
- "reliable robotics|flight simulation engineering intern summer 2027": {
-  "company": "Reliable Robotics",
-  "discipline": "software",
-  "feed": null,
-  "id": "reliable robotics|flight simulation engineering intern summer 2027",
-  "intern_flag": true,
-  "key": "0cd44e07-169f-4664-bf31-cded94b93deb",
-  "keys": [
-   "0cd44e07-169f-4664-bf31-cded94b93deb"
-  ],
-  "level": "intern",
-  "locations": [
-   "Mountain View, CA"
-  ],
-  "n": null,
-  "pay": null,
-  "phd": false,
-  "phd_only": false,
-  "posted": 1794594790,
-  "scope": "robotics",
-  "source": "ashby:reliable-robotics",
-  "title": "Flight Simulation Engineering Intern (Summer 2027)",
-  "url": "https://jobs.ashbyhq.com/reliable-robotics/0cd44e07-169f-4664-bf31-cded94b93deb"
  },
  "reliable robotics|flight software engineer intern summer 2027": {
   "company": "Reliable Robotics",
@@ -7092,6 +7121,30 @@
   "source": "ashby:shield",
   "title": "Engineer I, Structural Analysis (R5164)",
   "url": "https://jobs.ashbyhq.com/shield/c2302c64-26bc-4646-bd9b-2168995bf2fc"
+ },
+ "shield ai|engineer ii integration new grad 6202": {
+  "company": "Shield AI",
+  "discipline": "hardware",
+  "feed": null,
+  "id": "shield ai|engineer ii integration new grad 6202",
+  "intern_flag": false,
+  "key": "1ecb2a62-28a4-405b-86cd-7a889996e989",
+  "keys": [
+   "1ecb2a62-28a4-405b-86cd-7a889996e989"
+  ],
+  "level": "new_grad",
+  "locations": [
+   "Arlington, VA"
+  ],
+  "n": null,
+  "pay": "$77k to $144k/yr",
+  "phd": false,
+  "phd_only": false,
+  "posted": 1794382409,
+  "scope": "robotics",
+  "source": "ashby:shield",
+  "title": "Engineer II, Integration - New Grad - 6202",
+  "url": "https://jobs.ashbyhq.com/shield/1ecb2a62-28a4-405b-86cd-7a889996e989"
  },
  "shield ai|engineer ii software autonomous pilot integration new grad 6127": {
   "company": "Shield AI",
@@ -8526,6 +8579,30 @@
   "title": "Hardware Engineer Intern - Hardware Engineering",
   "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R8101"
  },
+ "symbotic|robot perception": {
+  "company": "Symbotic",
+  "discipline": "software",
+  "feed": "intern",
+  "id": "symbotic|robot perception",
+  "intern_flag": false,
+  "key": "symbotic.wd504.myworkdayjobs.com/symbotic/job/usa-wilmington--ma---hq/robot-perception_r7964",
+  "keys": [
+   "symbotic.wd504.myworkdayjobs.com/symbotic/job/usa-wilmington--ma---hq/robot-perception_r7964"
+  ],
+  "level": "intern",
+  "locations": [
+   "Wilmington, MA"
+  ],
+  "n": null,
+  "pay": null,
+  "phd": false,
+  "phd_only": false,
+  "posted": 1789948800,
+  "scope": "robotics",
+  "source": "simplify:intern",
+  "title": "Robot Perception",
+  "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robot-Perception_R7964"
+ },
  "symbotic|software engineer": {
   "company": "Symbotic",
   "discipline": "software",
@@ -8718,30 +8795,6 @@
   "title": "Software Engineer Intern - Robotaxi Experience",
   "url": "https://www.tesla.com/careers/search/job/293427"
  },
- "texas instruments|systems engineer intern robotics and ai": {
-  "company": "Texas Instruments",
-  "discipline": "software",
-  "feed": "intern",
-  "id": "texas instruments|systems engineer intern robotics and ai",
-  "intern_flag": false,
-  "key": "edbz.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx/job/25016336",
-  "keys": [
-   "edbz.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx/job/25016336"
-  ],
-  "level": "intern",
-  "locations": [
-   "Dallas, TX"
-  ],
-  "n": null,
-  "pay": null,
-  "phd": true,
-  "phd_only": true,
-  "posted": 1795129640,
-  "scope": "title",
-  "source": "simplify:intern",
-  "title": "Systems Engineer Intern - Robotics and AI",
-  "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016336"
- },
  "the allen institute for ai|research intern robotics": {
   "company": "The Allen Institute for AI",
   "discipline": "research",
@@ -8765,30 +8818,6 @@
   "source": "simplify:intern",
   "title": "Research Intern - Robotics",
   "url": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8293641"
- },
- "the toro company|mechatronics engineering co op": {
-  "company": "The Toro Company",
-  "discipline": "hardware",
-  "feed": "intern",
-  "id": "the toro company|mechatronics engineering co op",
-  "intern_flag": false,
-  "key": "ttc.wd1.myworkdayjobs.com/toro_external_careers/job/bloomington-mn/mechatronics-engineering-co-op_jr17153",
-  "keys": [
-   "ttc.wd1.myworkdayjobs.com/toro_external_careers/job/bloomington-mn/mechatronics-engineering-co-op_jr17153"
-  ],
-  "level": "intern",
-  "locations": [
-   "Bloomington, MN"
-  ],
-  "n": null,
-  "pay": null,
-  "phd": false,
-  "phd_only": false,
-  "posted": 1790899200,
-  "scope": "title",
-  "source": "simplify:intern",
-  "title": "Mechatronics Engineering Co-op",
-  "url": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Mechatronics-Engineering-Co-Op_JR17153"
  },
  "torc robotics|application integration engineer 1": {
   "company": "Torc Robotics",
@@ -9902,30 +9931,6 @@
   "source": "simplify:intern",
   "title": "Sensor Performance Engineer Intern",
   "url": "https://careers.withwaymo.com/jobs?gh_jid=8319171"
- },
- "waymo|software engineer intern": {
-  "company": "Waymo",
-  "discipline": "software",
-  "feed": "intern",
-  "id": "waymo|software engineer intern",
-  "intern_flag": false,
-  "key": "gh-8350832",
-  "keys": [
-   "gh-8350832"
-  ],
-  "level": "intern",
-  "locations": [
-   "San Francisco, CA"
-  ],
-  "n": null,
-  "pay": null,
-  "phd": false,
-  "phd_only": false,
-  "posted": 1793974883,
-  "scope": "robotics",
-  "source": "simplify:intern",
-  "title": "Software Engineer Intern",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832"
  },
  "waymo|software engineer intern bs ms": {
   "company": "Waymo",
