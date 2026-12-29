@@ -3511,7 +3511,6 @@
   "url": "https://jobs.smartrecruiters.com/Intuitive/744000167342199"
  },
  "intuitive surgical|reinforcement learning engineer intern": {
-  "color": "#B8A1F0",
   "company": "Intuitive Surgical",
   "discipline": "robotics",
   "feed": "intern",
@@ -4311,7 +4310,6 @@
   "url": "https://merl.clearcompany.com/careers/jobs/e620640e-7cf0-5449-b4b3-b5b90dbadbd9/apply"
  },
  "mitsubishi electric research laboratories|multimodal embodied ai intern": {
-  "color": "#7A3FC9",
   "company": "Mitsubishi Electric Research Laboratories",
   "discipline": "software",
   "feed": "intern",
@@ -4408,7 +4406,6 @@
   "url": "https://merl.clearcompany.com/careers/jobs/f6dd2a52-d147-50e0-c8ba-a94763926d7c/apply"
  },
  "mitsubishi electric research laboratories|robotic manipulation and control of deformable objects intern": {
-  "color": "#7A3FC9",
   "company": "Mitsubishi Electric Research Laboratories",
   "discipline": "software",
   "feed": "intern",
@@ -4433,7 +4430,6 @@
   "url": "https://merl.clearcompany.com/careers/jobs/3a2b21a9-a921-0ff4-8473-3c4eac1615d4/apply"
  },
  "mobius logic|computational research autonomous systems intern": {
-  "color": "#5BB318",
   "company": "Mobius Logic",
   "discipline": "research",
   "feed": "intern",
@@ -5240,31 +5236,6 @@
   "source": "simplify:new_grad",
   "title": "Research Scientist - Robotics Research",
   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792"
- },
- "oak ridge national laboratory|r d associate robotics and navigation": {
-  "color": "#F2A65A",
-  "company": "Oak Ridge National Laboratory",
-  "discipline": "robotics",
-  "feed": "new_grad",
-  "id": "oak ridge national laboratory|r d associate robotics and navigation",
-  "intern_flag": false,
-  "key": "jobs.ornl.gov/job/oak-ridge-r&d-associate-robotics-and-navigation-tn-37830/1448572100",
-  "keys": [
-   "jobs.ornl.gov/job/oak-ridge-r&d-associate-robotics-and-navigation-tn-37830/1448572100"
-  ],
-  "level": "new_grad",
-  "locations": [
-   "Oak Ridge, TN"
-  ],
-  "n": 42,
-  "pay": null,
-  "phd": true,
-  "phd_only": true,
-  "posted": 1798488366,
-  "scope": "title",
-  "source": "simplify:new_grad",
-  "title": "R&D Associate - Robotics and Navigation",
-  "url": "https://jobs.ornl.gov/job/Oak-Ridge-R&D-Associate-Robotics-and-Navigation-TN-37830/1448572100/?ats=successfactors"
  },
  "oceaneering|c robotics algorithm developer intern": {
   "company": "Oceaneering",
@@ -6469,30 +6440,6 @@
   "title": "AI Engineer (New Grad, 2027)",
   "url": "https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed"
  },
- "scout ai|embedded software engineer intern summer 2027": {
-  "company": "Scout AI",
-  "discipline": "hardware",
-  "feed": null,
-  "id": "scout ai|embedded software engineer intern summer 2027",
-  "intern_flag": true,
-  "key": "58cb9e6d-c026-4318-8f0f-4f34ca159292",
-  "keys": [
-   "58cb9e6d-c026-4318-8f0f-4f34ca159292"
-  ],
-  "level": "intern",
-  "locations": [
-   "Sunnyvale, CA"
-  ],
-  "n": null,
-  "pay": null,
-  "phd": false,
-  "phd_only": false,
-  "posted": 1796770145,
-  "scope": "robotics",
-  "source": "ashby:scout-ai",
-  "title": "Embedded Software Engineer Intern (Summer 2027)",
-  "url": "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292"
- },
  "scout ai|research engineer simulation": {
   "company": "Scout AI",
   "discipline": "research",
@@ -7687,11 +7634,11 @@
   "title": "Computer Vision / Applied AI Intern - Summer 2027",
   "url": "https://jobs.lever.co/SimbeRobotics/d8e862ca-212d-4a88-af74-de400b0c6bf8"
  },
- "simbe robotics|data analytics data science intern spring summer 2027": {
+ "simbe robotics|data analytics data science intern summer 2027": {
   "company": "Simbe Robotics",
   "discipline": "software",
   "feed": null,
-  "id": "simbe robotics|data analytics data science intern spring summer 2027",
+  "id": "simbe robotics|data analytics data science intern summer 2027",
   "intern_flag": true,
   "key": "96ee45fb-f094-4751-a43d-3e376f32667f",
   "keys": [
@@ -7709,14 +7656,14 @@
   "posted": 1791942320,
   "scope": "robotics",
   "source": "lever:SimbeRobotics",
-  "title": "Data Analytics & Data Science Intern - Spring & Summer 2027",
+  "title": "Data Analytics & Data Science Intern - Summer 2027",
   "url": "https://jobs.lever.co/SimbeRobotics/96ee45fb-f094-4751-a43d-3e376f32667f"
  },
- "simbe robotics|hardware mechanical engineering intern spring summer 2027": {
+ "simbe robotics|hardware mechanical engineering intern summer 2027": {
   "company": "Simbe Robotics",
   "discipline": "hardware",
   "feed": null,
-  "id": "simbe robotics|hardware mechanical engineering intern spring summer 2027",
+  "id": "simbe robotics|hardware mechanical engineering intern summer 2027",
   "intern_flag": true,
   "key": "715377a7-1dc0-41b9-8146-ac2d2d752ca3",
   "keys": [
@@ -7733,14 +7680,14 @@
   "posted": 1791944911,
   "scope": "robotics",
   "source": "lever:SimbeRobotics",
-  "title": "Hardware / Mechanical Engineering Intern - Spring & Summer 2027",
+  "title": "Hardware / Mechanical Engineering Intern - Summer 2027",
   "url": "https://jobs.lever.co/SimbeRobotics/715377a7-1dc0-41b9-8146-ac2d2d752ca3"
  },
- "simbe robotics|robot software engineer intern spring summer 2027": {
+ "simbe robotics|robot software engineer intern summer 2027": {
   "company": "Simbe Robotics",
   "discipline": "software",
   "feed": null,
-  "id": "simbe robotics|robot software engineer intern spring summer 2027",
+  "id": "simbe robotics|robot software engineer intern summer 2027",
   "intern_flag": true,
   "key": "d91f42b9-50b8-4b5f-8daf-00281d7dd61c",
   "keys": [
@@ -7758,7 +7705,7 @@
   "posted": 1791928714,
   "scope": "robotics",
   "source": "lever:SimbeRobotics",
-  "title": "Robot Software Engineer Intern - Spring & Summer 2027",
+  "title": "Robot Software Engineer Intern - Summer 2027",
   "url": "https://jobs.lever.co/SimbeRobotics/d91f42b9-50b8-4b5f-8daf-00281d7dd61c"
  },
  "skild ai|junior it support engineer": {
@@ -8483,30 +8430,6 @@
   "title": "Applied Scientist - Routing",
   "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/PhD-Applied-Scientist--Routing_R7966"
  },
- "symbotic|bot controls intern": {
-  "company": "Symbotic",
-  "discipline": "software",
-  "feed": "intern",
-  "id": "symbotic|bot controls intern",
-  "intern_flag": false,
-  "key": "symbotic.wd504.myworkdayjobs.com/symbotic/job/usa-wilmington--ma---hq/bot-controls_r7965",
-  "keys": [
-   "symbotic.wd504.myworkdayjobs.com/symbotic/job/usa-wilmington--ma---hq/bot-controls_r7965"
-  ],
-  "level": "intern",
-  "locations": [
-   "Wilmington, MA"
-  ],
-  "n": null,
-  "pay": null,
-  "phd": false,
-  "phd_only": false,
-  "posted": 1789948800,
-  "scope": "robotics",
-  "source": "simplify:intern",
-  "title": "Bot Controls Intern",
-  "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Bot-Controls_R7965"
- },
  "symbotic|data engineer": {
   "company": "Symbotic",
   "discipline": "software",
@@ -8603,6 +8526,30 @@
   "title": "Robot Perception",
   "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robot-Perception_R7964"
  },
+ "symbotic|robotics controls engineer new grad": {
+  "company": "Symbotic",
+  "discipline": "software",
+  "feed": "new_grad",
+  "id": "symbotic|robotics controls engineer new grad",
+  "intern_flag": false,
+  "key": "symbotic.wd504.myworkdayjobs.com/symbotic/job/usa-wilmington--ma---hq/robotics-controls-engineer_r8807",
+  "keys": [
+   "symbotic.wd504.myworkdayjobs.com/symbotic/job/usa-wilmington--ma---hq/robotics-controls-engineer_r8807"
+  ],
+  "level": "new_grad",
+  "locations": [
+   "Wilmington, MA"
+  ],
+  "n": null,
+  "pay": null,
+  "phd": false,
+  "phd_only": false,
+  "posted": 1797724800,
+  "scope": "robotics",
+  "source": "simplify:new_grad",
+  "title": "Robotics Controls Engineer New Grad",
+  "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807"
+ },
  "symbotic|software engineer": {
   "company": "Symbotic",
   "discipline": "software",
@@ -8626,6 +8573,30 @@
   "source": "simplify:intern",
   "title": "Software Engineer",
   "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963"
+ },
+ "symbotic|software engineer new grad platform": {
+  "company": "Symbotic",
+  "discipline": "software",
+  "feed": "new_grad",
+  "id": "symbotic|software engineer new grad platform",
+  "intern_flag": false,
+  "key": "symbotic.wd504.myworkdayjobs.com/symbotic/job/usa-wilmington--ma---hq/software-engineer---platform_r8826",
+  "keys": [
+   "symbotic.wd504.myworkdayjobs.com/symbotic/job/usa-wilmington--ma---hq/software-engineer---platform_r8826"
+  ],
+  "level": "new_grad",
+  "locations": [
+   "Wilmington, MA"
+  ],
+  "n": null,
+  "pay": null,
+  "phd": false,
+  "phd_only": false,
+  "posted": 1797811200,
+  "scope": "robotics",
+  "source": "simplify:new_grad",
+  "title": "Software Engineer New Grad - Platform",
+  "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826"
  },
  "terranova|controls robotics intern": {
   "company": "Terranova",
