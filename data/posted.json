@@ -1,9 +1,12 @@
 {
  "jobs": {
+  "3772111d-be87-1494-0baf-8035fef8d0f9": "2026-12-30",
   "3a2b21a9-a921-0ff4-8473-3c4eac1615d4": "2026-12-28",
   "463966b6-fd51-47ef-b9b1-cb53c47cc275": "2026-12-23",
   "4a823b25-a8e4-e763-b6c1-6d364b132f24": "2026-12-28",
+  "6318615a-25da-f43d-5231-0222d2f4a456": "2026-12-30",
   "7fba650d-8b90-4a60-a4f1-13e09126d12f": "2026-12-23",
+  "8994767e-fd53-4ca2-b0ef-fe0923c1e260": "2026-12-30",
   "947178f1-64d1-461c-a494-92557c7e3538": "2026-12-25",
   "976ac0eb-06e7-498d-aa19-065ae4b6225d": "2026-12-23",
   "aerovironment|software engineering intern underwater robotics": "2026-12-23",
@@ -28,6 +31,7 @@
   "cf799e53-ad85-46df-b1cd-8ff47b3b0bfa": "2026-12-23",
   "collaborative robotics|robotics integration engineering intern": "2026-12-23",
   "dc06b8e7-58c0-4a04-bed7-f7fc807d3866": "2026-12-26",
+  "e058b36d-43a2-4a80-8df1-5034e40b53bb": "2026-12-30",
   "e620640e-7cf0-5449-b4b3-b5b90dbadbd9": "2026-12-26",
   "e735c679-a9da-4b3b-acf1-59e92e30a6d8": "2026-12-23",
   "ebfr.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/jobs/job/11713": "2026-12-26",
@@ -66,6 +70,8 @@
   "mit lincoln laboratory|tactical autonomy co op group": "2026-12-26",
   "mitsubishi electric research laboratories|embodied ai humanoid robotics intern": "2026-12-26",
   "mitsubishi electric research laboratories|multimodal embodied ai intern": "2026-12-28",
+  "mitsubishi electric research laboratories|physical ai for dexterous contact rich humanoid manipulation intern": "2026-12-30",
+  "mitsubishi electric research laboratories|physical ai reasoning intern": "2026-12-30",
   "mitsubishi electric research laboratories|robot learning research intern human guided robot learning and collaborative interactions": "2026-12-26",
   "mitsubishi electric research laboratories|robotic manipulation and control of deformable objects intern": "2026-12-28",
   "mobius logic|computational research autonomous systems intern": "2026-12-28",
@@ -82,8 +88,10 @@
   "securitas technology|application engineer robotics": "2026-12-26",
   "shield ai|2027 summer intern supplier development engineer 6463": "2026-12-23",
   "shield ai|engineer i flight test new grad 6219": "2026-12-25",
+  "shield ai|engineer i mechanical": "2026-12-30",
   "shield ai|engineer i software test and automation new grad 6218": "2026-12-23",
   "shield ai|summer 2027 flight test engineering intern 001": "2026-12-23",
+  "skydio|embedded software engineer intern fall 2027": "2026-12-30",
   "tesla.com/careers/search/job/293427": "2026-12-23",
   "tesla.com/careers/search/job/293527": "2026-12-23",
   "tesla|data engineer intern fleet data self driving": "2026-12-23",
@@ -107,6 +115,9 @@
   },
   "2026-12-28": {
    "reel": "18136194274828102"
+  },
+  "2026-12-30": {
+   "reel": "18121772699024990"
   }
  }
 }
