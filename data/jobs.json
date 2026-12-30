@@ -167,30 +167,6 @@
   "title": "Autonomous Vehicle Testing and Integration Specialist",
   "url": "https://apply.workable.com/ageo/j/E8CED5E689/apply"
  },
- "allen control systems|computer vision machine learning intern 2027": {
-  "company": "Allen Control Systems",
-  "discipline": "software",
-  "feed": null,
-  "id": "allen control systems|computer vision machine learning intern 2027",
-  "intern_flag": true,
-  "key": "a7831fef-7125-4c03-b828-5f0472989037",
-  "keys": [
-   "a7831fef-7125-4c03-b828-5f0472989037"
-  ],
-  "level": "intern",
-  "locations": [
-   "Austin, TX"
-  ],
-  "n": null,
-  "pay": null,
-  "phd": false,
-  "phd_only": false,
-  "posted": 1788902507,
-  "scope": "robotics",
-  "source": "ashby:allen-control-systems",
-  "title": "Computer Vision/Machine Learning Intern, 2027",
-  "url": "https://jobs.ashbyhq.com/allen-control-systems/a7831fef-7125-4c03-b828-5f0472989037"
- },
  "allen control systems|systems engineering intern 2027": {
   "company": "Allen Control Systems",
   "discipline": "robotics",
@@ -7267,30 +7243,6 @@
   "title": "June 2027 Co-Op - Electrical Engineering Inter",
   "url": "https://jobs.ashbyhq.com/shield/e7d4bfb2-db9c-47ae-a5d0-8c9ce6a702d0"
  },
- "shield ai|june 2027 co op software engineer hardware test 6381": {
-  "company": "Shield AI",
-  "discipline": "hardware",
-  "feed": null,
-  "id": "shield ai|june 2027 co op software engineer hardware test 6381",
-  "intern_flag": true,
-  "key": "489116f1-7611-4c12-949e-b03bfc36b333",
-  "keys": [
-   "489116f1-7611-4c12-949e-b03bfc36b333"
-  ],
-  "level": "intern",
-  "locations": [
-   "Seattle, WA"
-  ],
-  "n": null,
-  "pay": null,
-  "phd": false,
-  "phd_only": false,
-  "posted": 1797354475,
-  "scope": "robotics",
-  "source": "ashby:shield",
-  "title": "June 2027 Co-Op Software Engineer - Hardware Test - 6381",
-  "url": "https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333"
- },
  "shield ai|june 2027 co op software engineer intern": {
   "company": "Shield AI",
   "discipline": "software",
@@ -10145,30 +10097,6 @@
   "source": "simplify:intern",
   "title": "Research Intern - Robotics Data - Real-to-Sim",
   "url": "https://jobs.ashbyhq.com/worldengine/ba22a6ae-9b75-4078-83c4-d908a29ccdd9/application?embed=true"
- },
- "zipline|failure analysis engineer": {
-  "company": "Zipline",
-  "discipline": "robotics",
-  "feed": "new_grad",
-  "id": "zipline|failure analysis engineer",
-  "intern_flag": false,
-  "key": "gh-7817824003",
-  "keys": [
-   "gh-7817824003"
-  ],
-  "level": "new_grad",
-  "locations": [
-   "San Bruno, CA"
-  ],
-  "n": null,
-  "pay": null,
-  "phd": false,
-  "phd_only": false,
-  "posted": 1785190517,
-  "scope": "robotics",
-  "source": "simplify:new_grad",
-  "title": "Failure Analysis Engineer",
-  "url": "https://www.zipline.com/open-roles?gh_jid=7817824003"
  },
  "zipline|firmware engineer intern": {
   "company": "Zipline",
