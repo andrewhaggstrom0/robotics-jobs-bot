@@ -4310,6 +4310,7 @@
   "url": "https://merl.clearcompany.com/careers/jobs/4a823b25-a8e4-e763-b6c1-6d364b132f24/apply"
  },
  "mitsubishi electric research laboratories|physical ai for dexterous contact rich humanoid manipulation intern": {
+  "color": "#7A3FC9",
   "company": "Mitsubishi Electric Research Laboratories",
   "discipline": "software",
   "feed": "intern",
@@ -4323,7 +4324,7 @@
   "locations": [
    "Cambridge, MA"
   ],
-  "n": null,
+  "n": 48,
   "pay": null,
   "phd": true,
   "phd_only": true,
@@ -4334,6 +4335,7 @@
   "url": "https://merl.clearcompany.com/careers/jobs/3772111d-be87-1494-0baf-8035fef8d0f9/apply"
  },
  "mitsubishi electric research laboratories|physical ai reasoning intern": {
+  "color": "#7A3FC9",
   "company": "Mitsubishi Electric Research Laboratories",
   "discipline": "software",
   "feed": "intern",
@@ -4347,7 +4349,7 @@
   "locations": [
    "Cambridge, MA"
   ],
-  "n": null,
+  "n": 49,
   "pay": null,
   "phd": true,
   "phd_only": true,
@@ -6825,6 +6827,31 @@
   "title": "Engineer I, Flight Test - New Grad - 6219",
   "url": "https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6"
  },
+ "shield ai|engineer i mechanical": {
+  "color": "#1A1A1A",
+  "company": "Shield AI",
+  "discipline": "hardware",
+  "feed": null,
+  "id": "shield ai|engineer i mechanical",
+  "intern_flag": false,
+  "key": "e058b36d-43a2-4a80-8df1-5034e40b53bb",
+  "keys": [
+   "e058b36d-43a2-4a80-8df1-5034e40b53bb"
+  ],
+  "level": "new_grad",
+  "locations": [
+   "Dallas, TX"
+  ],
+  "n": 46,
+  "pay": "$82k to $123k/yr",
+  "phd": false,
+  "phd_only": false,
+  "posted": 1798656927,
+  "scope": "robotics",
+  "source": "ashby:shield",
+  "title": "Engineer I, Mechanical",
+  "url": "https://jobs.ashbyhq.com/shield/e058b36d-43a2-4a80-8df1-5034e40b53bb"
+ },
  "shield ai|engineer i mechanical r6302 new grad": {
   "company": "Shield AI",
   "discipline": "hardware",
@@ -7852,6 +7879,31 @@
   "title": "Electrical Engineer Intern",
   "url": "https://jobs.ashbyhq.com/skydio/57336f0f-a8ed-4ede-b6da-d399e5335fe4"
  },
+ "skydio|embedded software engineer intern fall 2027": {
+  "color": "#9BD48A",
+  "company": "Skydio",
+  "discipline": "hardware",
+  "feed": null,
+  "id": "skydio|embedded software engineer intern fall 2027",
+  "intern_flag": true,
+  "key": "8994767e-fd53-4ca2-b0ef-fe0923c1e260",
+  "keys": [
+   "8994767e-fd53-4ca2-b0ef-fe0923c1e260"
+  ],
+  "level": "intern",
+  "locations": [
+   "San Mateo, CA"
+  ],
+  "n": 47,
+  "pay": null,
+  "phd": false,
+  "phd_only": false,
+  "posted": 1798658003,
+  "scope": "robotics",
+  "source": "ashby:skydio",
+  "title": "Embedded Software Engineer Intern - Fall 2027",
+  "url": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260"
+ },
  "skydio|frontend software engineer intern": {
   "company": "Skydio",
   "discipline": "software",
@@ -8382,30 +8434,6 @@
   "title": "Applied Scientist - Routing",
   "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/PhD-Applied-Scientist--Routing_R7966"
  },
- "symbotic|data engineer": {
-  "company": "Symbotic",
-  "discipline": "software",
-  "feed": "intern",
-  "id": "symbotic|data engineer",
-  "intern_flag": false,
-  "key": "symbotic.wd504.myworkdayjobs.com/symbotic/job/usa-wilmington--ma---hq/data-engineer_r7967",
-  "keys": [
-   "symbotic.wd504.myworkdayjobs.com/symbotic/job/usa-wilmington--ma---hq/data-engineer_r7967"
-  ],
-  "level": "intern",
-  "locations": [
-   "Wilmington, MA"
-  ],
-  "n": null,
-  "pay": null,
-  "phd": false,
-  "phd_only": false,
-  "posted": 1789948800,
-  "scope": "robotics",
-  "source": "simplify:intern",
-  "title": "Data Engineer",
-  "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Data-Engineer_R7967"
- },
  "symbotic|hardware engineer": {
   "company": "Symbotic",
   "discipline": "hardware",
@@ -8501,54 +8529,6 @@
   "source": "simplify:new_grad",
   "title": "Robotics Controls Engineer New Grad",
   "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807"
- },
- "symbotic|software engineer": {
-  "company": "Symbotic",
-  "discipline": "software",
-  "feed": "intern",
-  "id": "symbotic|software engineer",
-  "intern_flag": false,
-  "key": "symbotic.wd504.myworkdayjobs.com/symbotic/job/usa-wilmington--ma---hq/software-engineer_r7963",
-  "keys": [
-   "symbotic.wd504.myworkdayjobs.com/symbotic/job/usa-wilmington--ma---hq/software-engineer_r7963"
-  ],
-  "level": "intern",
-  "locations": [
-   "Wilmington, MA"
-  ],
-  "n": null,
-  "pay": null,
-  "phd": false,
-  "phd_only": false,
-  "posted": 1789948800,
-  "scope": "robotics",
-  "source": "simplify:intern",
-  "title": "Software Engineer",
-  "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963"
- },
- "symbotic|software engineer new grad platform": {
-  "company": "Symbotic",
-  "discipline": "software",
-  "feed": "new_grad",
-  "id": "symbotic|software engineer new grad platform",
-  "intern_flag": false,
-  "key": "symbotic.wd504.myworkdayjobs.com/symbotic/job/usa-wilmington--ma---hq/software-engineer---platform_r8826",
-  "keys": [
-   "symbotic.wd504.myworkdayjobs.com/symbotic/job/usa-wilmington--ma---hq/software-engineer---platform_r8826"
-  ],
-  "level": "new_grad",
-  "locations": [
-   "Wilmington, MA"
-  ],
-  "n": null,
-  "pay": null,
-  "phd": false,
-  "phd_only": false,
-  "posted": 1797811200,
-  "scope": "robotics",
-  "source": "simplify:new_grad",
-  "title": "Software Engineer New Grad - Platform",
-  "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826"
  },
  "terranova|controls robotics intern": {
   "company": "Terranova",
