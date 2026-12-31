@@ -21,7 +21,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "AI Residency Intern",
-  "url": "https://jobs.ashbyhq.com/1x/5b2b4c73-13b5-46ca-8467-8024741a4b57/application"
+  "url": "https://jobs.ashbyhq.com/1x/5b2b4c73-13b5-46ca-8467-8024741a4b57/application",
+  "visa": null,
+  "visa_read": false
  },
  "4ag robotics|robotics software co op": {
   "company": "4AG Robotics",
@@ -45,7 +47,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Robotics Software Co-op",
-  "url": "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077"
+  "url": "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077",
+  "visa": null,
+  "visa_read": false
  },
  "7 eleven|robotics engineer intern": {
   "company": "7-Eleven",
@@ -69,7 +73,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robotics Engineer Intern",
-  "url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977"
+  "url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977",
+  "visa": null,
+  "visa_read": true
  },
  "aerovect|autonomy intern": {
   "company": "AeroVect",
@@ -93,7 +99,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Autonomy Intern",
-  "url": "https://jobs.smartrecruiters.com/AeroVect/743999725988642"
+  "url": "https://jobs.smartrecruiters.com/AeroVect/743999725988642",
+  "visa": null,
+  "visa_read": false
  },
  "aerovironment|autonomy robotics engineer intern": {
   "company": "AeroVironment",
@@ -117,7 +125,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Autonomy & Robotics Engineer Intern",
-  "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Summer-2027-Autonomy---Robotics-Engineering-Intern_8551"
+  "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Summer-2027-Autonomy---Robotics-Engineering-Intern_8551",
+  "visa": null,
+  "visa_read": false
  },
  "aerovironment|software engineering intern underwater robotics": {
   "company": "AeroVironment",
@@ -141,7 +151,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Software Engineering Intern - Underwater Robotics",
-  "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626"
+  "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626",
+  "visa": "citizen",
+  "visa_read": true
  },
  "ageo autonomy|autonomous vehicle testing and integration specialist": {
   "company": "AGEO Autonomy",
@@ -165,7 +177,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Autonomous Vehicle Testing and Integration Specialist",
-  "url": "https://apply.workable.com/ageo/j/E8CED5E689/apply"
+  "url": "https://apply.workable.com/ageo/j/E8CED5E689/apply",
+  "visa": null,
+  "visa_read": false
  },
  "allen control systems|systems engineering intern 2027": {
   "company": "Allen Control Systems",
@@ -189,7 +203,9 @@
   "scope": "robotics",
   "source": "ashby:allen-control-systems",
   "title": "Systems Engineering Intern, 2027",
-  "url": "https://jobs.ashbyhq.com/allen-control-systems/9945f76d-6d03-45f0-b431-fc69d31f5476"
+  "url": "https://jobs.ashbyhq.com/allen-control-systems/9945f76d-6d03-45f0-b431-fc69d31f5476",
+  "visa": null,
+  "visa_read": true
  },
  "amazon|applied science intern frontier ai robotics": {
   "company": "Amazon",
@@ -214,7 +230,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Applied Science Intern - Frontier AI & Robotics",
-  "url": "https://amazon.jobs/en/jobs/10564600/2027-applied-science-internship-united-states-phd-student-science-recruiting-frontier-ai-robotics-frontier-ai-robotics"
+  "url": "https://amazon.jobs/en/jobs/10564600/2027-applied-science-internship-united-states-phd-student-science-recruiting-frontier-ai-robotics-frontier-ai-robotics",
+  "visa": null,
+  "visa_read": false
  },
  "amazon|frontier ai robotics intern undergraduate": {
   "company": "Amazon",
@@ -238,7 +256,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Frontier AI & Robotics Intern - Undergraduate",
-  "url": "https://amazon.jobs/en/jobs/10564599/2027-frontier-ai-robotics-internship-undergraduate-united-states-frontier-ai-robotics-frontier-ai-robotics"
+  "url": "https://amazon.jobs/en/jobs/10564599/2027-frontier-ai-robotics-internship-undergraduate-united-states-frontier-ai-robotics-frontier-ai-robotics",
+  "visa": null,
+  "visa_read": false
  },
  "amazon|hardware development engineer intern co op robotics": {
   "company": "Amazon",
@@ -263,7 +283,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Hardware Development Engineer Intern Co-op - Robotics",
-  "url": "https://amazon.jobs/en/jobs/10535282/hardware-development-engineer-intern-co-op-robotics-2027"
+  "url": "https://amazon.jobs/en/jobs/10535282/hardware-development-engineer-intern-co-op-robotics-2027",
+  "visa": null,
+  "visa_read": false
  },
  "amazon|robotics applied scientist 2 intern robotics": {
   "company": "Amazon",
@@ -292,7 +314,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robotics Applied Scientist 2 Intern - Robotics",
-  "url": "https://amazon.jobs/en/jobs/10604778/2027-applied-science-internship-robotics-united-states"
+  "url": "https://amazon.jobs/en/jobs/10604778/2027-applied-science-internship-robotics-united-states",
+  "visa": null,
+  "visa_read": false
  },
  "amazon|robotics embedded software development engineer": {
   "company": "Amazon",
@@ -317,7 +341,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Robotics Embedded Software Development Engineer",
-  "url": "https://amazon.jobs/en/jobs/10522935/robotics-embedded-software-development-engineer"
+  "url": "https://amazon.jobs/en/jobs/10522935/robotics-embedded-software-development-engineer",
+  "visa": null,
+  "visa_read": false
  },
  "amazon|robotics hardware development engineer": {
   "company": "Amazon",
@@ -342,7 +368,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Robotics - Hardware Development Engineer",
-  "url": "https://amazon.jobs/en/jobs/10607546/robotics-hardware-development-engineer"
+  "url": "https://amazon.jobs/en/jobs/10607546/robotics-hardware-development-engineer",
+  "visa": null,
+  "visa_read": false
  },
  "amazon|robotics system development engineer": {
   "company": "Amazon",
@@ -366,7 +394,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Robotics System Development Engineer",
-  "url": "https://amazon.jobs/en/jobs/10523031/robotics-system-development-engineer"
+  "url": "https://amazon.jobs/en/jobs/10523031/robotics-system-development-engineer",
+  "visa": null,
+  "visa_read": false
  },
  "amazon|software development engineer early career robotics": {
   "company": "Amazon",
@@ -390,7 +420,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Software Development Engineer - Early Career - Robotics",
-  "url": "https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027"
+  "url": "https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027",
+  "visa": null,
+  "visa_read": true
  },
  "amazon|software development engineer intern robotics": {
   "company": "Amazon",
@@ -420,7 +452,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Software Development Engineer Intern - Robotics",
-  "url": "https://amazon.jobs/en/jobs/10529525/software-development-engineer-intern-robotics-2027"
+  "url": "https://amazon.jobs/en/jobs/10529525/software-development-engineer-intern-robotics-2027",
+  "visa": null,
+  "visa_read": false
  },
  "amazon|software development engineer robotics": {
   "company": "Amazon",
@@ -451,7 +485,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Software Development Engineer - Robotics",
-  "url": "https://amazon.jobs/en/jobs/10567489/software-development-engineer-robotics-early-career-2027"
+  "url": "https://amazon.jobs/en/jobs/10567489/software-development-engineer-robotics-early-career-2027",
+  "visa": null,
+  "visa_read": false
  },
  "amazon|software development engineer robotics manipulation and automation": {
   "company": "Amazon",
@@ -477,7 +513,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Software Development Engineer - Robotics Manipulation and Automation",
-  "url": "https://amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027"
+  "url": "https://amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027",
+  "visa": null,
+  "visa_read": true
  },
  "analog devices|robot learning engineer intern": {
   "company": "Analog Devices",
@@ -502,7 +540,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robot Learning Engineer Intern",
-  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Robot-Learning-Engineer-Intern_R269543"
+  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Robot-Learning-Engineer-Intern_R269543",
+  "visa": null,
+  "visa_read": false
  },
  "apptronik|firmware engineer hands": {
   "company": "Apptronik",
@@ -526,7 +566,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Firmware Engineer - Hands",
-  "url": "https://boards.greenhouse.io/apptronik/jobs/6216205004"
+  "url": "https://boards.greenhouse.io/apptronik/jobs/6216205004",
+  "visa": null,
+  "visa_read": false
  },
  "asm international|systems engineer 1 software robotics semiconductor automation": {
   "company": "ASM International",
@@ -550,7 +592,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Systems Engineer 1 - Software, Robotics & Semiconductor Automation",
-  "url": "https://www.asm.com/open-vacancies/?gh_jid=4948195101"
+  "url": "https://www.asm.com/open-vacancies/?gh_jid=4948195101",
+  "visa": null,
+  "visa_read": false
  },
  "astera|robotics systems intern wheeled platforms lifting systems": {
   "company": "Astera",
@@ -574,7 +618,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robotics Systems Intern - Wheeled Platforms & Lifting Systems",
-  "url": "https://jobs.ashbyhq.com/astera/59578b73-571f-462d-a3d2-5f19b1ee6ed8/application?embed=true"
+  "url": "https://jobs.ashbyhq.com/astera/59578b73-571f-462d-a3d2-5f19b1ee6ed8/application?embed=true",
+  "visa": null,
+  "visa_read": false
  },
  "atoms|robotics software engineer intern": {
   "company": "Atoms",
@@ -599,7 +645,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robotics Software Engineer Intern",
-  "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8695475002"
+  "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8695475002",
+  "visa": null,
+  "visa_read": false
  },
  "aurora innovation|safety systems engineering intern": {
   "company": "Aurora Innovation",
@@ -624,7 +672,9 @@
   "scope": "robotics",
   "source": "ashby:aurora-operations-inc",
   "title": "Safety & Systems Engineering Intern",
-  "url": "https://jobs.ashbyhq.com/aurora-operations-inc/058e3b3a-dd13-4736-84a8-b19d5de2c9f5"
+  "url": "https://jobs.ashbyhq.com/aurora-operations-inc/058e3b3a-dd13-4736-84a8-b19d5de2c9f5",
+  "visa": null,
+  "visa_read": true
  },
  "aurora innovation|systems test engineer i": {
   "company": "Aurora Innovation",
@@ -648,7 +698,9 @@
   "scope": "robotics",
   "source": "ashby:aurora-operations-inc",
   "title": "Systems Test Engineer I",
-  "url": "https://jobs.ashbyhq.com/aurora-operations-inc/c21e036b-8e48-4882-8951-92c19122d39f"
+  "url": "https://jobs.ashbyhq.com/aurora-operations-inc/c21e036b-8e48-4882-8951-92c19122d39f",
+  "visa": null,
+  "visa_read": true
  },
  "avathon|associate ai engineer physical ai": {
   "company": "Avathon",
@@ -672,7 +724,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Associate AI Engineer - Physical AI",
-  "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4736834005"
+  "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4736834005",
+  "visa": null,
+  "visa_read": false
  },
  "bedrock robotics|2027 internship behavior machine learning engineer world models": {
   "company": "Bedrock Robotics",
@@ -696,7 +750,9 @@
   "scope": "robotics",
   "source": "ashby:bedrock-robotics",
   "title": "2027 Internship Behavior Machine Learning Engineer, World Models",
-  "url": "https://jobs.ashbyhq.com/bedrock-robotics/c51d682e-58ee-44de-886f-4cfacb56d2e1"
+  "url": "https://jobs.ashbyhq.com/bedrock-robotics/c51d682e-58ee-44de-886f-4cfacb56d2e1",
+  "visa": null,
+  "visa_read": true
  },
  "bedrock robotics|2027 internship behavior ml engineer learned manipulation policies": {
   "company": "Bedrock Robotics",
@@ -720,7 +776,9 @@
   "scope": "robotics",
   "source": "ashby:bedrock-robotics",
   "title": "2027 Internship Behavior ML Engineer, Learned Manipulation Policies",
-  "url": "https://jobs.ashbyhq.com/bedrock-robotics/96a6423e-7439-4cb4-9109-117b14e47f7c"
+  "url": "https://jobs.ashbyhq.com/bedrock-robotics/96a6423e-7439-4cb4-9109-117b14e47f7c",
+  "visa": null,
+  "visa_read": true
  },
  "bedrock robotics|2027 internship hardware engineer": {
   "company": "Bedrock Robotics",
@@ -744,7 +802,9 @@
   "scope": "robotics",
   "source": "ashby:bedrock-robotics",
   "title": "2027 Internship Hardware Engineer",
-  "url": "https://jobs.ashbyhq.com/bedrock-robotics/949feb1b-c60f-43c5-94de-7dd9cd70ba4a"
+  "url": "https://jobs.ashbyhq.com/bedrock-robotics/949feb1b-c60f-43c5-94de-7dd9cd70ba4a",
+  "visa": null,
+  "visa_read": true
  },
  "bedrock robotics|2027 internship hardware engineer machine integration test": {
   "company": "Bedrock Robotics",
@@ -768,7 +828,9 @@
   "scope": "robotics",
   "source": "ashby:bedrock-robotics",
   "title": "2027 Internship Hardware Engineer, Machine Integration & Test",
-  "url": "https://jobs.ashbyhq.com/bedrock-robotics/c9c08251-6a42-4f9c-be4d-2621995cc8f9"
+  "url": "https://jobs.ashbyhq.com/bedrock-robotics/c9c08251-6a42-4f9c-be4d-2621995cc8f9",
+  "visa": null,
+  "visa_read": true
  },
  "bedrock robotics|2027 internship safety engineer agentic safety case assessment": {
   "company": "Bedrock Robotics",
@@ -792,7 +854,9 @@
   "scope": "robotics",
   "source": "ashby:bedrock-robotics",
   "title": "2027 Internship Safety Engineer, Agentic Safety Case Assessment",
-  "url": "https://jobs.ashbyhq.com/bedrock-robotics/cb06dc4f-3e78-4546-897d-b39ba12a9178"
+  "url": "https://jobs.ashbyhq.com/bedrock-robotics/cb06dc4f-3e78-4546-897d-b39ba12a9178",
+  "visa": null,
+  "visa_read": true
  },
  "bedrock robotics|2027 internship sensor hardware test engineer": {
   "company": "Bedrock Robotics",
@@ -816,7 +880,9 @@
   "scope": "robotics",
   "source": "ashby:bedrock-robotics",
   "title": "2027 Internship Sensor Hardware Test Engineer",
-  "url": "https://jobs.ashbyhq.com/bedrock-robotics/1f413f83-b897-4938-a19e-ab91bd326c51"
+  "url": "https://jobs.ashbyhq.com/bedrock-robotics/1f413f83-b897-4938-a19e-ab91bd326c51",
+  "visa": null,
+  "visa_read": true
  },
  "bedrock robotics|2027 internship sensor systems engineer": {
   "company": "Bedrock Robotics",
@@ -840,7 +906,9 @@
   "scope": "robotics",
   "source": "ashby:bedrock-robotics",
   "title": "2027 Internship Sensor Systems Engineer",
-  "url": "https://jobs.ashbyhq.com/bedrock-robotics/d7da851b-55c2-45d4-bf8b-aa879282f25c"
+  "url": "https://jobs.ashbyhq.com/bedrock-robotics/d7da851b-55c2-45d4-bf8b-aa879282f25c",
+  "visa": null,
+  "visa_read": true
  },
  "bedrock robotics|2027 internship simulation engineer neural rendering": {
   "company": "Bedrock Robotics",
@@ -864,7 +932,9 @@
   "scope": "robotics",
   "source": "ashby:bedrock-robotics",
   "title": "2027 Internship Simulation Engineer, Neural Rendering",
-  "url": "https://jobs.ashbyhq.com/bedrock-robotics/77759050-75f5-45ed-a3a8-35b665daaadc"
+  "url": "https://jobs.ashbyhq.com/bedrock-robotics/77759050-75f5-45ed-a3a8-35b665daaadc",
+  "visa": null,
+  "visa_read": true
  },
  "bedrock robotics|2027 internship software engineer fleet platform": {
   "company": "Bedrock Robotics",
@@ -888,7 +958,9 @@
   "scope": "robotics",
   "source": "ashby:bedrock-robotics",
   "title": "2027 Internship Software Engineer, Fleet Platform",
-  "url": "https://jobs.ashbyhq.com/bedrock-robotics/8927dd7e-a48d-49a2-92eb-09ec059432f4"
+  "url": "https://jobs.ashbyhq.com/bedrock-robotics/8927dd7e-a48d-49a2-92eb-09ec059432f4",
+  "visa": null,
+  "visa_read": true
  },
  "bedrock robotics|2027 internship test operations engineer": {
   "company": "Bedrock Robotics",
@@ -912,7 +984,9 @@
   "scope": "robotics",
   "source": "ashby:bedrock-robotics",
   "title": "2027 Internship Test Operations Engineer",
-  "url": "https://jobs.ashbyhq.com/bedrock-robotics/66deac22-a655-413e-8f46-3d956860619a"
+  "url": "https://jobs.ashbyhq.com/bedrock-robotics/66deac22-a655-413e-8f46-3d956860619a",
+  "visa": null,
+  "visa_read": true
  },
  "beta technologies|software controls autonomy intern": {
   "company": "Beta Technologies",
@@ -936,7 +1010,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Software - Controls & Autonomy Intern",
-  "url": "https://job-boards.greenhouse.io/summer2027/jobs/4399941009"
+  "url": "https://job-boards.greenhouse.io/summer2027/jobs/4399941009",
+  "visa": null,
+  "visa_read": false
  },
  "blue robotics|electronics design co op": {
   "company": "Blue Robotics",
@@ -960,7 +1036,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Electronics Design Co-op",
-  "url": "https://ats.rippling.com/blue-robotics/jobs/6662d2ac-7854-4ace-8a0a-0175d8042c9c"
+  "url": "https://ats.rippling.com/blue-robotics/jobs/6662d2ac-7854-4ace-8a0a-0175d8042c9c",
+  "visa": null,
+  "visa_read": false
  },
  "bosch home comfort|robot learning research intern": {
   "company": "Bosch Home Comfort",
@@ -984,7 +1062,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robot Learning Research Intern",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162212029"
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162212029",
+  "visa": null,
+  "visa_read": false
  },
  "bosch home comfort|robotics research intern": {
   "company": "Bosch Home Comfort",
@@ -1008,7 +1088,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robotics Research Intern",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154911489"
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154911489",
+  "visa": null,
+  "visa_read": false
  },
  "boston dynamics|compute electrical engineer co op": {
   "company": "Boston Dynamics",
@@ -1032,7 +1114,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Compute Electrical Engineer Co-op",
-  "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488"
+  "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488",
+  "visa": "no",
+  "visa_read": true
  },
  "boston dynamics|electrical engineer co op": {
   "company": "Boston Dynamics",
@@ -1056,7 +1140,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Electrical Engineer Co-op",
-  "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Electrical-Engineer-Co-Op_R3432"
+  "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Electrical-Engineer-Co-Op_R3432",
+  "visa": "no",
+  "visa_read": true
  },
  "boston dynamics|platform electrical engineer co op": {
   "company": "Boston Dynamics",
@@ -1080,7 +1166,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Platform Electrical Engineer Co-op",
-  "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465"
+  "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465",
+  "visa": "no",
+  "visa_read": true
  },
  "boston dynamics|software engineer intern multiple teams": {
   "company": "Boston Dynamics",
@@ -1106,7 +1194,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Software Engineer Intern - Multiple Teams",
-  "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549"
+  "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549",
+  "visa": null,
+  "visa_read": true
  },
  "boston dynamics|software intern multiple teams": {
   "company": "Boston Dynamics",
@@ -1130,7 +1220,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Software Intern - Multiple Teams",
-  "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1"
+  "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1",
+  "visa": null,
+  "visa_read": true
  },
  "boston dynamics|vla research intern": {
   "company": "Boston Dynamics",
@@ -1154,7 +1246,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "VLA Research Intern",
-  "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Atlas-VLA-Research-Intern_R3317"
+  "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Atlas-VLA-Research-Intern_R3317",
+  "visa": null,
+  "visa_read": false
  },
  "bot auto|algorithm engineer deep learning vision new grad": {
   "company": "Bot Auto",
@@ -1179,7 +1273,9 @@
   "scope": "robotics",
   "source": "greenhouse:botauto",
   "title": "Algorithm Engineer, Deep Learning & Vision (New Grad)",
-  "url": "https://job-boards.greenhouse.io/botauto/jobs/5371947008"
+  "url": "https://job-boards.greenhouse.io/botauto/jobs/5371947008",
+  "visa": null,
+  "visa_read": true
  },
  "bot auto|intern deep learning engineer": {
   "company": "Bot Auto",
@@ -1203,7 +1299,9 @@
   "scope": "robotics",
   "source": "greenhouse:botauto",
   "title": "Intern, Deep Learning Engineer",
-  "url": "https://job-boards.greenhouse.io/botauto/jobs/5289440008"
+  "url": "https://job-boards.greenhouse.io/botauto/jobs/5289440008",
+  "visa": null,
+  "visa_read": true
  },
  "bot auto|planning control engineer early career": {
   "company": "Bot Auto",
@@ -1227,7 +1325,9 @@
   "scope": "robotics",
   "source": "greenhouse:botauto",
   "title": "Planning & Control Engineer, Early Career",
-  "url": "https://job-boards.greenhouse.io/botauto/jobs/5441694008"
+  "url": "https://job-boards.greenhouse.io/botauto/jobs/5441694008",
+  "visa": null,
+  "visa_read": true
  },
  "bracket bot|advanced 3d printing mechanical engineering intern": {
   "company": "Bracket Bot",
@@ -1251,7 +1351,9 @@
   "scope": "robotics",
   "source": "ashby:bracket-bot",
   "title": "Advanced 3D Printing Mechanical Engineering Intern",
-  "url": "https://jobs.ashbyhq.com/bracket-bot/2746e028-bde6-4a32-a061-ffe7e881f4db"
+  "url": "https://jobs.ashbyhq.com/bracket-bot/2746e028-bde6-4a32-a061-ffe7e881f4db",
+  "visa": null,
+  "visa_read": true
  },
  "bracket bot|robotics engineering intern": {
   "company": "Bracket Bot",
@@ -1275,7 +1377,9 @@
   "scope": "robotics",
   "source": "ashby:bracket-bot",
   "title": "Robotics Engineering Intern",
-  "url": "https://jobs.ashbyhq.com/bracket-bot/aecb5cb3-a96b-4ba8-863d-a1ad45414086"
+  "url": "https://jobs.ashbyhq.com/bracket-bot/aecb5cb3-a96b-4ba8-863d-a1ad45414086",
+  "visa": null,
+  "visa_read": true
  },
  "brain corp|embedded software engineer 1 firmware": {
   "company": "Brain Corp",
@@ -1299,7 +1403,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Embedded Software Engineer 1 - Firmware",
-  "url": "https://www.braincorp.com/open-positions?gh_jid=8879726002"
+  "url": "https://www.braincorp.com/open-positions?gh_jid=8879726002",
+  "visa": null,
+  "visa_read": false
  },
  "cambridge consultants|phd robotics engineering intern": {
   "company": "Cambridge Consultants",
@@ -1323,7 +1429,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "PhD Robotics Engineering Intern",
-  "url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995823101"
+  "url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995823101",
+  "visa": null,
+  "visa_read": false
  },
  "coco robotics|ml engineer internship": {
   "company": "Coco Robotics",
@@ -1347,7 +1455,9 @@
   "scope": "robotics",
   "source": "ashby:cocodelivery",
   "title": "ML Engineer Internship",
-  "url": "https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a"
+  "url": "https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a",
+  "visa": null,
+  "visa_read": true
  },
  "coco robotics|system software engineer": {
   "company": "Coco Robotics",
@@ -1374,7 +1484,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "System Software Engineer",
-  "url": "https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64/application?embed=true"
+  "url": "https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64/application?embed=true",
+  "visa": null,
+  "visa_read": false
  },
  "collaborative robotics|ai research engineer intern": {
   "company": "Collaborative Robotics",
@@ -1398,7 +1510,9 @@
   "scope": "robotics",
   "source": "ashby:cobot",
   "title": "AI Research Engineer Intern",
-  "url": "https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27"
+  "url": "https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27",
+  "visa": "auth",
+  "visa_read": true
  },
  "collaborative robotics|mechanical engineer intern design validation": {
   "company": "Collaborative Robotics",
@@ -1422,7 +1536,9 @@
   "scope": "robotics",
   "source": "ashby:cobot",
   "title": "Mechanical Engineer Intern, Design & Validation",
-  "url": "https://jobs.ashbyhq.com/cobot/55e5c261-148e-4447-b1e9-b0cdb4f3df9a"
+  "url": "https://jobs.ashbyhq.com/cobot/55e5c261-148e-4447-b1e9-b0cdb4f3df9a",
+  "visa": "us_person",
+  "visa_read": true
  },
  "collaborative robotics|mechanical engineer intern rising freshmen sophomores juniors": {
   "company": "Collaborative Robotics",
@@ -1446,7 +1562,9 @@
   "scope": "robotics",
   "source": "ashby:cobot",
   "title": "Mechanical Engineer Intern - Rising Freshmen, Sophomores & Juniors",
-  "url": "https://jobs.ashbyhq.com/cobot/f4dc3335-555e-4b6e-9b47-5340cd8bafe1"
+  "url": "https://jobs.ashbyhq.com/cobot/f4dc3335-555e-4b6e-9b47-5340cd8bafe1",
+  "visa": null,
+  "visa_read": true
  },
  "collaborative robotics|mechanical engineer intern rising senior": {
   "company": "Collaborative Robotics",
@@ -1470,7 +1588,9 @@
   "scope": "robotics",
   "source": "ashby:cobot",
   "title": "Mechanical Engineer Intern - Rising Senior",
-  "url": "https://jobs.ashbyhq.com/cobot/bf3aded4-d792-4ad1-b3c8-af21f642a494"
+  "url": "https://jobs.ashbyhq.com/cobot/bf3aded4-d792-4ad1-b3c8-af21f642a494",
+  "visa": "auth",
+  "visa_read": true
  },
  "collaborative robotics|robotics integration engineering intern": {
   "company": "Collaborative Robotics",
@@ -1494,7 +1614,9 @@
   "scope": "robotics",
   "source": "ashby:cobot",
   "title": "Robotics Integration Engineering Intern",
-  "url": "https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa"
+  "url": "https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa",
+  "visa": "auth",
+  "visa_read": true
  },
  "collaborative robotics|swe intern agentic robotics graduate level": {
   "company": "Collaborative Robotics",
@@ -1518,7 +1640,9 @@
   "scope": "robotics",
   "source": "ashby:cobot",
   "title": "SWE Intern, Agentic Robotics - Graduate Level",
-  "url": "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5"
+  "url": "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5",
+  "visa": "auth",
+  "visa_read": true
  },
  "collaborative robotics|swe intern agentic robotics rising senior": {
   "company": "Collaborative Robotics",
@@ -1542,7 +1666,9 @@
   "scope": "robotics",
   "source": "ashby:cobot",
   "title": "SWE Intern, Agentic Robotics - Rising Senior",
-  "url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686"
+  "url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686",
+  "visa": "auth",
+  "visa_read": true
  },
  "collaborative robotics|swe intern autonomy rising freshmen sophomores juniors": {
   "company": "Collaborative Robotics",
@@ -1566,7 +1692,9 @@
   "scope": "robotics",
   "source": "ashby:cobot",
   "title": "SWE Intern, Autonomy - Rising Freshmen, Sophomores & Juniors",
-  "url": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56"
+  "url": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56",
+  "visa": "auth",
+  "visa_read": true
  },
  "collaborative robotics|swe intern autonomy rising senior": {
   "company": "Collaborative Robotics",
@@ -1590,7 +1718,9 @@
   "scope": "robotics",
   "source": "ashby:cobot",
   "title": "SWE Intern, Autonomy - Rising Senior",
-  "url": "https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0"
+  "url": "https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0",
+  "visa": "auth",
+  "visa_read": true
  },
  "collaborative robotics|swe intern platform": {
   "company": "Collaborative Robotics",
@@ -1614,7 +1744,9 @@
   "scope": "robotics",
   "source": "ashby:cobot",
   "title": "SWE Intern, Platform",
-  "url": "https://jobs.ashbyhq.com/cobot/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a"
+  "url": "https://jobs.ashbyhq.com/cobot/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a",
+  "visa": "auth",
+  "visa_read": true
  },
  "collaborative robotics|test engineering intern": {
   "company": "Collaborative Robotics",
@@ -1638,7 +1770,9 @@
   "scope": "robotics",
   "source": "ashby:cobot",
   "title": "Test Engineering Intern",
-  "url": "https://jobs.ashbyhq.com/cobot/588be72a-87f1-4c61-80df-19d8656113f7"
+  "url": "https://jobs.ashbyhq.com/cobot/588be72a-87f1-4c61-80df-19d8656113f7",
+  "visa": "auth",
+  "visa_read": true
  },
  "contoro|robotics engineer intern mechanical": {
   "company": "Contoro",
@@ -1662,7 +1796,9 @@
   "scope": "robotics",
   "source": "ashby:contoro",
   "title": "Robotics Engineer Intern, Mechanical",
-  "url": "https://jobs.ashbyhq.com/contoro/64b2ecb3-4136-47a1-af89-5a3b984d6645"
+  "url": "https://jobs.ashbyhq.com/contoro/64b2ecb3-4136-47a1-af89-5a3b984d6645",
+  "visa": null,
+  "visa_read": true
  },
  "contoro|robotics engineer intern test validation fall 2026": {
   "company": "Contoro",
@@ -1686,7 +1822,9 @@
   "scope": "robotics",
   "source": "ashby:contoro",
   "title": "Robotics Engineer Intern - Test & Validation (Fall 2026)",
-  "url": "https://jobs.ashbyhq.com/contoro/cf7c8043-8fbe-4c7e-b91f-ee6db2a616c5"
+  "url": "https://jobs.ashbyhq.com/contoro/cf7c8043-8fbe-4c7e-b91f-ee6db2a616c5",
+  "visa": null,
+  "visa_read": true
  },
  "contoro|robotics software engineer intern autonomy automation": {
   "company": "Contoro",
@@ -1710,7 +1848,9 @@
   "scope": "robotics",
   "source": "ashby:contoro",
   "title": "Robotics Software Engineer Intern, Autonomy [Automation]",
-  "url": "https://jobs.ashbyhq.com/contoro/6a1f0c10-3e5f-4899-ad86-38036a9cd434"
+  "url": "https://jobs.ashbyhq.com/contoro/6a1f0c10-3e5f-4899-ad86-38036a9cd434",
+  "visa": null,
+  "visa_read": true
  },
  "didi global|motion planning engineer intern phd": {
   "company": "DiDi Global",
@@ -1734,7 +1874,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Motion Planning Engineer Intern - PhD",
-  "url": "https://job-boards.greenhouse.io/didi/jobs/8198303"
+  "url": "https://job-boards.greenhouse.io/didi/jobs/8198303",
+  "visa": null,
+  "visa_read": false
  },
  "droyd robotics|machine learning intern": {
   "company": "Droyd Robotics",
@@ -1758,7 +1900,9 @@
   "scope": "robotics",
   "source": "ashby:droyd",
   "title": "Machine Learning Intern",
-  "url": "https://jobs.ashbyhq.com/droyd/fd533fd8-65a7-41eb-bdf0-e75f02e739e9"
+  "url": "https://jobs.ashbyhq.com/droyd/fd533fd8-65a7-41eb-bdf0-e75f02e739e9",
+  "visa": null,
+  "visa_read": true
  },
  "droyd robotics|mechanical engineer intern": {
   "company": "Droyd Robotics",
@@ -1782,7 +1926,9 @@
   "scope": "robotics",
   "source": "ashby:droyd",
   "title": "Mechanical Engineer Intern",
-  "url": "https://jobs.ashbyhq.com/droyd/d5a416f2-3d96-44d4-8b48-dc80dcea7f33"
+  "url": "https://jobs.ashbyhq.com/droyd/d5a416f2-3d96-44d4-8b48-dc80dcea7f33",
+  "visa": null,
+  "visa_read": true
  },
  "droyd robotics|software engineering intern": {
   "company": "Droyd Robotics",
@@ -1806,7 +1952,9 @@
   "scope": "robotics",
   "source": "ashby:droyd",
   "title": "Software Engineering Intern",
-  "url": "https://jobs.ashbyhq.com/droyd/8d46ed05-1b38-4c68-938e-f10b4c7d4694"
+  "url": "https://jobs.ashbyhq.com/droyd/8d46ed05-1b38-4c68-938e-f10b4c7d4694",
+  "visa": null,
+  "visa_read": true
  },
  "dyna robotics|research internship": {
   "company": "Dyna Robotics",
@@ -1830,7 +1978,9 @@
   "scope": "robotics",
   "source": "ashby:dyna-robotics",
   "title": "Research Internship",
-  "url": "https://jobs.ashbyhq.com/dyna-robotics/5a431519-ee6b-4cb7-8a3a-422727053a09"
+  "url": "https://jobs.ashbyhq.com/dyna-robotics/5a431519-ee6b-4cb7-8a3a-422727053a09",
+  "visa": null,
+  "visa_read": true
  },
  "exowatt|robotics physical ai intern": {
   "company": "Exowatt",
@@ -1854,7 +2004,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robotics & Physical AI Intern",
-  "url": "https://jobs.lever.co/exowatt/ec23e694-6716-450d-bfbb-276ca8da3d1c/apply"
+  "url": "https://jobs.lever.co/exowatt/ec23e694-6716-450d-bfbb-276ca8da3d1c/apply",
+  "visa": null,
+  "visa_read": false
  },
  "field ai|embedded systems engineer": {
   "company": "Field AI",
@@ -1878,7 +2030,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Embedded Systems Engineer",
-  "url": "https://jobs.lever.co/field-ai/5aa0a3ef-b693-4404-829a-63d8b9dad776/apply"
+  "url": "https://jobs.lever.co/field-ai/5aa0a3ef-b693-4404-829a-63d8b9dad776/apply",
+  "visa": null,
+  "visa_read": false
  },
  "field ai|humanoid engineer manipulation": {
   "company": "Field AI",
@@ -1902,7 +2056,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Humanoid Engineer - Manipulation",
-  "url": "https://jobs.lever.co/field-ai/0d9c37e2-47ae-45f9-8e5d-cc0eccd499f4/apply"
+  "url": "https://jobs.lever.co/field-ai/0d9c37e2-47ae-45f9-8e5d-cc0eccd499f4/apply",
+  "visa": null,
+  "visa_read": false
  },
  "field ai|robotics research embodied ai intern spring summer 2027": {
   "company": "Field AI",
@@ -1926,7 +2082,9 @@
   "scope": "robotics",
   "source": "lever:field-ai",
   "title": "Robotics Research, Embodied AI Intern (Spring & Summer 2027)",
-  "url": "https://jobs.lever.co/field-ai/ef35c537-b864-479f-9dbe-b30429ac7704"
+  "url": "https://jobs.lever.co/field-ai/ef35c537-b864-479f-9dbe-b30429ac7704",
+  "visa": null,
+  "visa_read": true
  },
  "field ai|robotics research humanoid manipulation intern spring 2027 phd": {
   "company": "Field AI",
@@ -1950,7 +2108,9 @@
   "scope": "robotics",
   "source": "lever:field-ai",
   "title": "Robotics Research, Humanoid Manipulation Intern (Spring 2027) | PhD",
-  "url": "https://jobs.lever.co/field-ai/40a22216-c73b-4ec1-bfc1-dc0e1938eaba"
+  "url": "https://jobs.lever.co/field-ai/40a22216-c73b-4ec1-bfc1-dc0e1938eaba",
+  "visa": null,
+  "visa_read": true
  },
  "field ai|robotics research humanoid manipulation intern summer 2027 phd": {
   "company": "Field AI",
@@ -1974,7 +2134,9 @@
   "scope": "robotics",
   "source": "lever:field-ai",
   "title": "Robotics Research, Humanoid Manipulation Intern (Summer 2027) | PhD",
-  "url": "https://jobs.lever.co/field-ai/ada8184d-153b-4172-8f55-2b0ae74c6820"
+  "url": "https://jobs.lever.co/field-ai/ada8184d-153b-4172-8f55-2b0ae74c6820",
+  "visa": null,
+  "visa_read": true
  },
  "field ai|robotics research humanoid whole body learning intern summer 2027 phd": {
   "company": "Field AI",
@@ -1998,7 +2160,9 @@
   "scope": "robotics",
   "source": "lever:field-ai",
   "title": "Robotics Research, Humanoid Whole Body Learning Intern (Summer 2027) PhD",
-  "url": "https://jobs.lever.co/field-ai/4d6e794b-1fcb-472f-babb-9b482eb02edf"
+  "url": "https://jobs.lever.co/field-ai/4d6e794b-1fcb-472f-babb-9b482eb02edf",
+  "visa": null,
+  "visa_read": true
  },
  "field ai|robotics research robot learning manipulation intern spring summer fall 2027": {
   "company": "Field AI",
@@ -2022,7 +2186,9 @@
   "scope": "robotics",
   "source": "lever:field-ai",
   "title": "Robotics Research, Robot Learning & Manipulation Intern (Spring, Summer, & Fall 2027)",
-  "url": "https://jobs.lever.co/field-ai/b37569c3-d07f-4968-82dc-44020f34e54e"
+  "url": "https://jobs.lever.co/field-ai/b37569c3-d07f-4968-82dc-44020f34e54e",
+  "visa": null,
+  "visa_read": true
  },
  "figure|data quality analyst": {
   "company": "Figure",
@@ -2046,7 +2212,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Data Quality Analyst",
-  "url": "https://job-boards.greenhouse.io/figureai/jobs/4590702006"
+  "url": "https://job-boards.greenhouse.io/figureai/jobs/4590702006",
+  "visa": null,
+  "visa_read": false
  },
  "figure|developer productivity intern summer 2027": {
   "company": "Figure",
@@ -2070,7 +2238,9 @@
   "scope": "robotics",
   "source": "greenhouse:figureai",
   "title": "Developer Productivity Intern [Summer 2027]",
-  "url": "https://job-boards.greenhouse.io/figureai/jobs/4736955006"
+  "url": "https://job-boards.greenhouse.io/figureai/jobs/4736955006",
+  "visa": null,
+  "visa_read": true
  },
  "figure|embedded software engineering intern summer 2027": {
   "company": "Figure",
@@ -2094,7 +2264,9 @@
   "scope": "robotics",
   "source": "greenhouse:figureai",
   "title": "Embedded Software Engineering Intern [Summer 2027]",
-  "url": "https://job-boards.greenhouse.io/figureai/jobs/4736969006"
+  "url": "https://job-boards.greenhouse.io/figureai/jobs/4736969006",
+  "visa": null,
+  "visa_read": true
  },
  "figure|firmware engineering intern winter 2027": {
   "company": "Figure",
@@ -2118,7 +2290,9 @@
   "scope": "robotics",
   "source": "greenhouse:figureai",
   "title": "Firmware Engineering Intern [Winter 2027]",
-  "url": "https://job-boards.greenhouse.io/figureai/jobs/4601309006"
+  "url": "https://job-boards.greenhouse.io/figureai/jobs/4601309006",
+  "visa": null,
+  "visa_read": true
  },
  "figure|integration test mechanical engineering intern winter 2027": {
   "company": "Figure",
@@ -2142,7 +2316,9 @@
   "scope": "robotics",
   "source": "greenhouse:figureai",
   "title": "Integration & Test - Mechanical Engineering Intern [Winter 2027]",
-  "url": "https://job-boards.greenhouse.io/figureai/jobs/4726631006"
+  "url": "https://job-boards.greenhouse.io/figureai/jobs/4726631006",
+  "visa": null,
+  "visa_read": true
  },
  "figure|mechanical engineer intern winter 2027": {
   "company": "Figure",
@@ -2166,7 +2342,9 @@
   "scope": "robotics",
   "source": "greenhouse:figureai",
   "title": "Mechanical Engineer Intern [Winter 2027]",
-  "url": "https://job-boards.greenhouse.io/figureai/jobs/4303098006"
+  "url": "https://job-boards.greenhouse.io/figureai/jobs/4303098006",
+  "visa": null,
+  "visa_read": true
  },
  "figure|middleware intern summer 2027": {
   "company": "Figure",
@@ -2190,7 +2368,9 @@
   "scope": "robotics",
   "source": "greenhouse:figureai",
   "title": "Middleware Intern [Summer 2027]",
-  "url": "https://job-boards.greenhouse.io/figureai/jobs/4736967006"
+  "url": "https://job-boards.greenhouse.io/figureai/jobs/4736967006",
+  "visa": null,
+  "visa_read": true
  },
  "figure|middleware intern winter 2027": {
   "company": "Figure",
@@ -2214,7 +2394,9 @@
   "scope": "robotics",
   "source": "greenhouse:figureai",
   "title": "Middleware Intern [Winter 2027]",
-  "url": "https://job-boards.greenhouse.io/figureai/jobs/4605724006"
+  "url": "https://job-boards.greenhouse.io/figureai/jobs/4605724006",
+  "visa": null,
+  "visa_read": true
  },
  "figure|systems integration engineer intern winter 2027": {
   "company": "Figure",
@@ -2238,7 +2420,9 @@
   "scope": "robotics",
   "source": "greenhouse:figureai",
   "title": "Systems Integration Engineer Intern [Winter 2027]",
-  "url": "https://job-boards.greenhouse.io/figureai/jobs/4736285006"
+  "url": "https://job-boards.greenhouse.io/figureai/jobs/4736285006",
+  "visa": null,
+  "visa_read": true
  },
  "forterra|engineering technician": {
   "company": "Forterra",
@@ -2262,7 +2446,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Engineering Technician",
-  "url": "https://ats.rippling.com/forterra/jobs/a3027b40-503e-4d33-86a8-6de66e0405f4"
+  "url": "https://ats.rippling.com/forterra/jobs/a3027b40-503e-4d33-86a8-6de66e0405f4",
+  "visa": null,
+  "visa_read": false
  },
  "forterra|software engineer intern": {
   "company": "Forterra",
@@ -2290,7 +2476,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Software Engineer Intern",
-  "url": "https://ats.rippling.com/forterra/jobs/988bc637-2b57-4e15-b594-b2bb4b545395"
+  "url": "https://ats.rippling.com/forterra/jobs/988bc637-2b57-4e15-b594-b2bb4b545395",
+  "visa": null,
+  "visa_read": false
  },
  "gecko robotics|ai machine learning engineering intern": {
   "company": "Gecko Robotics",
@@ -2315,7 +2503,9 @@
   "scope": "robotics",
   "source": "ashby:gecko-robotics",
   "title": "AI/Machine Learning Engineering Intern",
-  "url": "https://jobs.ashbyhq.com/gecko-robotics/c097505b-0a28-4a33-a917-268f463641e8"
+  "url": "https://jobs.ashbyhq.com/gecko-robotics/c097505b-0a28-4a33-a917-268f463641e8",
+  "visa": "auth",
+  "visa_read": true
  },
  "gecko robotics|full stack software engineering intern": {
   "company": "Gecko Robotics",
@@ -2340,7 +2530,9 @@
   "scope": "robotics",
   "source": "ashby:gecko-robotics",
   "title": "Full Stack Software Engineering Intern",
-  "url": "https://jobs.ashbyhq.com/gecko-robotics/01138338-ff3c-4982-8ba3-5401386bf082"
+  "url": "https://jobs.ashbyhq.com/gecko-robotics/01138338-ff3c-4982-8ba3-5401386bf082",
+  "visa": "auth",
+  "visa_read": true
  },
  "gecko robotics|software engineering intern": {
   "company": "Gecko Robotics",
@@ -2364,7 +2556,9 @@
   "scope": "robotics",
   "source": "ashby:gecko-robotics",
   "title": "Software Engineering Intern",
-  "url": "https://jobs.ashbyhq.com/gecko-robotics/24561868-f075-4edf-a991-59ff0174e92a"
+  "url": "https://jobs.ashbyhq.com/gecko-robotics/24561868-f075-4edf-a991-59ff0174e92a",
+  "visa": null,
+  "visa_read": true
  },
  "gecko robotics|test reliability engineering intern": {
   "company": "Gecko Robotics",
@@ -2388,7 +2582,9 @@
   "scope": "robotics",
   "source": "ashby:gecko-robotics",
   "title": "Test & Reliability Engineering Intern",
-  "url": "https://jobs.ashbyhq.com/gecko-robotics/07b4bc1b-500f-493c-ab28-383b543a3e85"
+  "url": "https://jobs.ashbyhq.com/gecko-robotics/07b4bc1b-500f-493c-ab28-383b543a3e85",
+  "visa": null,
+  "visa_read": true
  },
  "geek|application engineer robotics integration": {
   "company": "Geek+",
@@ -2412,7 +2608,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Application Engineer - Robotics Integration",
-  "url": "https://geekplus.bamboohr.com/careers/412/"
+  "url": "https://geekplus.bamboohr.com/careers/412/",
+  "visa": null,
+  "visa_read": false
  },
  "general motors|ai ml engineer intern autonomous vehicle ml infrastructure": {
   "company": "General Motors",
@@ -2436,7 +2634,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "AI/ML Engineer Intern - Autonomous Vehicle ML Infrastructure",
-  "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---AI-ML-Engineer--Autonomous-Vehicle-ML-Infrastructure_JR-202622410"
+  "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---AI-ML-Engineer--Autonomous-Vehicle-ML-Infrastructure_JR-202622410",
+  "visa": null,
+  "visa_read": false
  },
  "general motors|ai ml engineer intern autonomous vehicle simulation": {
   "company": "General Motors",
@@ -2460,7 +2660,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "AI/ML Engineer Intern - Autonomous Vehicle: Simulation",
-  "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer--Autonomous-Vehicle--Simulation_JR-202621508"
+  "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer--Autonomous-Vehicle--Simulation_JR-202621508",
+  "visa": null,
+  "visa_read": false
  },
  "general motors|ai ml engineer intern autonomous vehicles": {
   "company": "General Motors",
@@ -2485,7 +2687,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "AI/ML Engineer Intern - Autonomous Vehicles",
-  "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer---Autonomous-Vehicles_JR-202623439"
+  "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer---Autonomous-Vehicles_JR-202623439",
+  "visa": null,
+  "visa_read": false
  },
  "general motors|ai ml engineer intern autonomous vehicles simulation": {
   "company": "General Motors",
@@ -2509,7 +2713,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "AI/ML Engineer Intern - Autonomous Vehicles: Simulation",
-  "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer--Autonomous-Vehicles--Simulation--PhD-_JR-202621511"
+  "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer--Autonomous-Vehicles--Simulation--PhD-_JR-202621511",
+  "visa": null,
+  "visa_read": false
  },
  "general motors|ai research intern embodied ai": {
   "company": "General Motors",
@@ -2533,7 +2739,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "AI Research Intern - Embodied AI",
-  "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-Research--Embodied-AI_JR-202622146"
+  "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-Research--Embodied-AI_JR-202622146",
+  "visa": null,
+  "visa_read": false
  },
  "general motors|data scaling intern data scaling embodied ai": {
   "company": "General Motors",
@@ -2557,7 +2765,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Data Scaling Intern - Data Scaling - Embodied AI",
-  "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Data-Scaling--Embodied-AI_JR-202622132"
+  "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Data-Scaling--Embodied-AI_JR-202622132",
+  "visa": null,
+  "visa_read": false
  },
  "general motors|embodied ai data scaling intern data scaling embodied ai": {
   "company": "General Motors",
@@ -2581,7 +2791,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Embodied AI Data Scaling Intern - Data Scaling - Embodied AI",
-  "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Data-Scaling--Embodied-AI--Masters-_JR-202622540"
+  "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Data-Scaling--Embodied-AI--Masters-_JR-202622540",
+  "visa": null,
+  "visa_read": false
  },
  "general motors|embodied ai research intern": {
   "company": "General Motors",
@@ -2605,7 +2817,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Embodied AI Research Intern",
-  "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-Research--Embodied-AI--Masters-_JR-202622535"
+  "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-Research--Embodied-AI--Masters-_JR-202622535",
+  "visa": null,
+  "visa_read": false
  },
  "general motors|machine learning intern autonomous vehicles software validation": {
   "company": "General Motors",
@@ -2629,7 +2843,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Machine Learning Intern - Autonomous Vehicles - Software Validation",
-  "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--PhD-_JR-202621649"
+  "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--PhD-_JR-202621649",
+  "visa": null,
+  "visa_read": false
  },
  "general motors|onboard autonomy intern embodied ai": {
   "company": "General Motors",
@@ -2653,7 +2869,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Onboard Autonomy Intern - Embodied AI",
-  "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--Onboard-Autonomy--Embodied-AI--Masters-_JR-202622543"
+  "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--Onboard-Autonomy--Embodied-AI--Masters-_JR-202622543",
+  "visa": null,
+  "visa_read": false
  },
  "general motors|seam intern embodied ai": {
   "company": "General Motors",
@@ -2678,7 +2896,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Seam Intern - Embodied AI",
-  "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI_JR-202622143"
+  "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI_JR-202622143",
+  "visa": null,
+  "visa_read": false
  },
  "general motors|summer intern onboard autonomy embodied ai": {
   "company": "General Motors",
@@ -2702,7 +2922,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Summer Intern - Onboard Autonomy - Embodied AI",
-  "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--Onboard-Autonomy--Embodied-AI_JR-202622135"
+  "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--Onboard-Autonomy--Embodied-AI_JR-202622135",
+  "visa": null,
+  "visa_read": false
  },
  "georgian partners growth|physical ai and robotics intern": {
   "company": "Georgian Partners Growth",
@@ -2726,7 +2948,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Physical AI and Robotics Intern",
-  "url": "https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228/application?embed=true"
+  "url": "https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228/application?embed=true",
+  "visa": null,
+  "visa_read": false
  },
  "gradient robotics|electrical engineer": {
   "company": "Gradient Robotics",
@@ -2750,7 +2974,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Electrical Engineer",
-  "url": "https://jobs.ashbyhq.com/gradientrobotics/543e35d0-bca3-4b3f-bb09-1075355c9232/application?embed=true"
+  "url": "https://jobs.ashbyhq.com/gradientrobotics/543e35d0-bca3-4b3f-bb09-1075355c9232/application?embed=true",
+  "visa": null,
+  "visa_read": false
  },
  "gradient robotics|mechanical engineer intern winter 2027": {
   "company": "Gradient Robotics",
@@ -2774,7 +3000,9 @@
   "scope": "robotics",
   "source": "ashby:gradientrobotics",
   "title": "Mechanical Engineer Intern (Winter 2027)",
-  "url": "https://jobs.ashbyhq.com/gradientrobotics/477ee28b-2e05-4ac0-bf9e-d6bc2aa67de0"
+  "url": "https://jobs.ashbyhq.com/gradientrobotics/477ee28b-2e05-4ac0-bf9e-d6bc2aa67de0",
+  "visa": null,
+  "visa_read": true
  },
  "gradient robotics|software engineer": {
   "company": "Gradient Robotics",
@@ -2798,7 +3026,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Software Engineer",
-  "url": "https://jobs.ashbyhq.com/gradientrobotics/7c995dbf-5434-46e8-81b4-d845734029b6/application?embed=true"
+  "url": "https://jobs.ashbyhq.com/gradientrobotics/7c995dbf-5434-46e8-81b4-d845734029b6/application?embed=true",
+  "visa": null,
+  "visa_read": false
  },
  "graymatter robotics|ai research intern foundation models immediate start": {
   "company": "GrayMatter Robotics",
@@ -2824,7 +3054,9 @@
   "scope": "robotics",
   "source": "ashby:graymatter-robotics",
   "title": "AI Research Intern: Foundation Models - IMMEDIATE START",
-  "url": "https://jobs.ashbyhq.com/graymatter-robotics/dea0f08d-ebf5-4e55-b9cb-e6302014f429"
+  "url": "https://jobs.ashbyhq.com/graymatter-robotics/dea0f08d-ebf5-4e55-b9cb-e6302014f429",
+  "visa": "us_person",
+  "visa_read": true
  },
  "graymatter robotics|forward deployed engineer": {
   "company": "GrayMatter Robotics",
@@ -2848,7 +3080,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Forward Deployed Engineer",
-  "url": "https://jobs.ashbyhq.com/graymatter-robotics/7f806a1c-2874-4a0b-a64c-d8e8e87822bf/application?embed=true"
+  "url": "https://jobs.ashbyhq.com/graymatter-robotics/7f806a1c-2874-4a0b-a64c-d8e8e87822bf/application?embed=true",
+  "visa": null,
+  "visa_read": false
  },
  "graymatter robotics|robotics engineering intern systems applications winter 27 january start": {
   "company": "GrayMatter Robotics",
@@ -2873,7 +3107,9 @@
   "scope": "robotics",
   "source": "ashby:graymatter-robotics",
   "title": "Robotics Engineering Intern: Systems & Applications - Winter '27 - January Start",
-  "url": "https://jobs.ashbyhq.com/graymatter-robotics/347cbb66-c542-4c41-bdfc-3f9fa242b20b"
+  "url": "https://jobs.ashbyhq.com/graymatter-robotics/347cbb66-c542-4c41-bdfc-3f9fa242b20b",
+  "visa": "auth",
+  "visa_read": true
  },
  "gritt robotics inc|ml cloud infrastructure engineer intern": {
   "company": "Gritt Robotics Inc",
@@ -2897,7 +3133,9 @@
   "scope": "robotics",
   "source": "ashby:gritt",
   "title": "ML & Cloud Infrastructure Engineer Intern",
-  "url": "https://jobs.ashbyhq.com/gritt/46af6e69-40fc-4e53-940e-a99757137523"
+  "url": "https://jobs.ashbyhq.com/gritt/46af6e69-40fc-4e53-940e-a99757137523",
+  "visa": null,
+  "visa_read": true
  },
  "gritt robotics inc|robot learning engineer intern": {
   "company": "Gritt Robotics Inc",
@@ -2922,7 +3160,9 @@
   "scope": "robotics",
   "source": "ashby:gritt",
   "title": "Robot Learning Engineer Intern",
-  "url": "https://jobs.ashbyhq.com/gritt/5c4737ce-f546-453b-b30d-791a121fb9fd"
+  "url": "https://jobs.ashbyhq.com/gritt/5c4737ce-f546-453b-b30d-791a121fb9fd",
+  "visa": null,
+  "visa_read": true
  },
  "gritt robotics inc|robotics perception engineer intern": {
   "company": "Gritt Robotics Inc",
@@ -2947,7 +3187,9 @@
   "scope": "robotics",
   "source": "ashby:gritt",
   "title": "Robotics Perception Engineer Intern",
-  "url": "https://jobs.ashbyhq.com/gritt/26af4e71-339d-4aa3-9f22-91574c1166b9"
+  "url": "https://jobs.ashbyhq.com/gritt/26af4e71-339d-4aa3-9f22-91574c1166b9",
+  "visa": null,
+  "visa_read": true
  },
  "gritt robotics inc|robotics planning controls engineer intern": {
   "company": "Gritt Robotics Inc",
@@ -2972,7 +3214,9 @@
   "scope": "robotics",
   "source": "ashby:gritt",
   "title": "Robotics Planning & Controls Engineer Intern",
-  "url": "https://jobs.ashbyhq.com/gritt/df9254b5-e323-411a-a36f-57bd24a3de56"
+  "url": "https://jobs.ashbyhq.com/gritt/df9254b5-e323-411a-a36f-57bd24a3de56",
+  "visa": null,
+  "visa_read": true
  },
  "hadrian|robotics engineer intern": {
   "company": "Hadrian",
@@ -2998,7 +3242,9 @@
   "scope": "title",
   "source": "ashby:hadrian-automation",
   "title": "Robotics Engineer Intern",
-  "url": "https://jobs.ashbyhq.com/hadrian-automation/02e33109-08c5-4db7-8881-67294c172584"
+  "url": "https://jobs.ashbyhq.com/hadrian-automation/02e33109-08c5-4db7-8881-67294c172584",
+  "visa": "us_person",
+  "visa_read": true
  },
  "havocai|ground vehicle autonomy integration engineer": {
   "company": "HavocAI",
@@ -3022,7 +3268,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Ground Vehicle Autonomy Integration Engineer",
-  "url": "https://jobs.ashbyhq.com/havocai/2c0229a0-d1f8-4a81-8d8d-ca4c7d05e2c8/application?embed=true"
+  "url": "https://jobs.ashbyhq.com/havocai/2c0229a0-d1f8-4a81-8d8d-ca4c7d05e2c8/application?embed=true",
+  "visa": "clearance",
+  "visa_read": true
  },
  "havocai|vehicle autonomy integration engineer": {
   "company": "HavocAI",
@@ -3048,7 +3296,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Vehicle Autonomy Integration Engineer",
-  "url": "https://jobs.ashbyhq.com/havocai/a5644e94-3367-4040-9b36-62a76efcb8da/application?embed=true"
+  "url": "https://jobs.ashbyhq.com/havocai/a5644e94-3367-4040-9b36-62a76efcb8da/application?embed=true",
+  "visa": null,
+  "visa_read": false
  },
  "hitachi|robotics intern": {
   "company": "Hitachi",
@@ -3072,7 +3322,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robotics Intern",
-  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119"
+  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119",
+  "visa": null,
+  "visa_read": true
  },
  "honda|mechatronics test engineer": {
   "company": "Honda",
@@ -3096,7 +3348,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Mechatronics Test Engineer",
-  "url": "https://careers.honda.com/us/en/job/13419"
+  "url": "https://careers.honda.com/us/en/job/13419",
+  "visa": null,
+  "visa_read": true
  },
  "huawei|embodied ai researcher intern embodied ai": {
   "company": "Huawei",
@@ -3120,7 +3374,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Embodied AI Researcher Intern - Embodied AI",
-  "url": "https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-1"
+  "url": "https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-1",
+  "visa": null,
+  "visa_read": false
  },
  "huawei|physical ai researcher intern": {
   "company": "Huawei",
@@ -3144,7 +3400,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Physical AI Researcher Intern",
-  "url": "https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai"
+  "url": "https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai",
+  "visa": null,
+  "visa_read": false
  },
  "huawei|researcher co op physical ai": {
   "company": "Huawei",
@@ -3168,7 +3426,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Researcher Co-op - Physical AI",
-  "url": "https://huaweicanada.recruitee.com/o/co-op-researcher-physical-ai"
+  "url": "https://huaweicanada.recruitee.com/o/co-op-researcher-physical-ai",
+  "visa": null,
+  "visa_read": false
  },
  "huawei|researcher intern embodied ai": {
   "company": "Huawei",
@@ -3194,7 +3454,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Researcher Intern - Embodied AI",
-  "url": "https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-3"
+  "url": "https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-3",
+  "visa": null,
+  "visa_read": false
  },
  "huawei|researcher intern physical ai": {
   "company": "Huawei",
@@ -3218,7 +3480,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Researcher Intern - Physical AI",
-  "url": "https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai-1"
+  "url": "https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai-1",
+  "visa": null,
+  "visa_read": true
  },
  "humble robotics|autonomy engineer data": {
   "company": "Humble Robotics",
@@ -3242,7 +3506,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Autonomy Engineer - Data",
-  "url": "https://jobs.lever.co/humble-robotics/93ca2ae3-c549-402f-b6a6-ff0b84f554f9/apply"
+  "url": "https://jobs.lever.co/humble-robotics/93ca2ae3-c549-402f-b6a6-ff0b84f554f9/apply",
+  "visa": null,
+  "visa_read": false
  },
  "humble robotics|autonomy engineer data 2027 internship": {
   "company": "Humble Robotics",
@@ -3267,7 +3533,9 @@
   "scope": "robotics",
   "source": "lever:humble-robotics",
   "title": "Autonomy Engineer, Data - 2027 Internship",
-  "url": "https://jobs.lever.co/humble-robotics/01948ad0-47d3-48c0-9961-340c0d8e6aeb"
+  "url": "https://jobs.lever.co/humble-robotics/01948ad0-47d3-48c0-9961-340c0d8e6aeb",
+  "visa": null,
+  "visa_read": true
  },
  "humble robotics|electrical engineer": {
   "company": "Humble Robotics",
@@ -3291,7 +3559,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Electrical Engineer",
-  "url": "https://jobs.lever.co/humble-robotics/6f8240e8-fa00-4efa-9b22-7dd922d05cec/apply"
+  "url": "https://jobs.lever.co/humble-robotics/6f8240e8-fa00-4efa-9b22-7dd922d05cec/apply",
+  "visa": null,
+  "visa_read": false
  },
  "humble robotics|embedded software engineer 2027 internship": {
   "company": "Humble Robotics",
@@ -3316,7 +3586,9 @@
   "scope": "robotics",
   "source": "lever:humble-robotics",
   "title": "Embedded Software Engineer, 2027 Internship",
-  "url": "https://jobs.lever.co/humble-robotics/8d1fb5d7-9b07-4fac-8c39-e395dca7f2b3"
+  "url": "https://jobs.lever.co/humble-robotics/8d1fb5d7-9b07-4fac-8c39-e395dca7f2b3",
+  "visa": null,
+  "visa_read": true
  },
  "humble robotics|hardware integration engineer": {
   "company": "Humble Robotics",
@@ -3340,7 +3612,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Hardware Integration Engineer",
-  "url": "https://jobs.lever.co/humble-robotics/beaebb31-e332-4fe8-b29a-5c111e5adcc0/apply"
+  "url": "https://jobs.lever.co/humble-robotics/beaebb31-e332-4fe8-b29a-5c111e5adcc0/apply",
+  "visa": null,
+  "visa_read": false
  },
  "humble robotics|ml software engineer": {
   "company": "Humble Robotics",
@@ -3364,7 +3638,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "ML Software Engineer",
-  "url": "https://jobs.lever.co/humble-robotics/3aeb08a7-2164-464d-b3da-e84fa4463808/apply"
+  "url": "https://jobs.lever.co/humble-robotics/3aeb08a7-2164-464d-b3da-e84fa4463808/apply",
+  "visa": null,
+  "visa_read": false
  },
  "hyundai motor company|adas perception machine learning engineering intern": {
   "company": "Hyundai Motor Company",
@@ -3388,7 +3664,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "ADAS Perception & Machine Learning Engineering Intern",
-  "url": "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Perception-&-ML-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457639300/?ats=successfactors"
+  "url": "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Perception-&-ML-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457639300/?ats=successfactors",
+  "visa": "auth",
+  "visa_read": true
  },
  "hyundai motor company|adas software engineer intern": {
   "company": "Hyundai Motor Company",
@@ -3412,7 +3690,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "ADAS Software Engineer Intern",
-  "url": "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Software-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1455680500/?ats=successfactors"
+  "url": "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Software-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1455680500/?ats=successfactors",
+  "visa": "no",
+  "visa_read": true
  },
  "integrated biosciences|software engineer robotics": {
   "company": "Integrated Biosciences",
@@ -3436,7 +3716,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Software Engineer - Robotics",
-  "url": "https://job-boards.greenhouse.io/integratedbiosciencesinc/jobs/4507787009"
+  "url": "https://job-boards.greenhouse.io/integratedbiosciencesinc/jobs/4507787009",
+  "visa": null,
+  "visa_read": false
  },
  "intuitive surgical|computer vision software engineer intern": {
   "company": "Intuitive Surgical",
@@ -3460,7 +3742,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Computer Vision Software Engineer Intern",
-  "url": "https://jobs.smartrecruiters.com/Intuitive/744000168572679"
+  "url": "https://jobs.smartrecruiters.com/Intuitive/744000168572679",
+  "visa": "export",
+  "visa_read": true
  },
  "intuitive surgical|manufacturing software engineer intern": {
   "company": "Intuitive Surgical",
@@ -3484,7 +3768,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Manufacturing Software Engineer Intern",
-  "url": "https://jobs.smartrecruiters.com/Intuitive/744000167342199"
+  "url": "https://jobs.smartrecruiters.com/Intuitive/744000167342199",
+  "visa": "export",
+  "visa_read": true
  },
  "intuitive surgical|reinforcement learning engineer intern": {
   "company": "Intuitive Surgical",
@@ -3508,7 +3794,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Reinforcement Learning Engineer Intern",
-  "url": "https://jobs.smartrecruiters.com/Intuitive/744000169163197"
+  "url": "https://jobs.smartrecruiters.com/Intuitive/744000169163197",
+  "visa": "export",
+  "visa_read": true
  },
  "johns hopkins applied physics laboratory|artificial intelligence engineer new grad intelligent autonomous systems": {
   "company": "Johns Hopkins Applied Physics Laboratory",
@@ -3532,7 +3820,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Artificial Intelligence Engineer New Grad - Intelligent Autonomous Systems",
-  "url": "https://careers.jhuapl.edu/jobs/59848?icims=1"
+  "url": "https://careers.jhuapl.edu/jobs/59848?icims=1",
+  "visa": null,
+  "visa_read": false
  },
  "johns hopkins applied physics laboratory|robotics engineer research and exploratory development": {
   "company": "Johns Hopkins Applied Physics Laboratory",
@@ -3556,7 +3846,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Robotics Engineer - Research and Exploratory Development",
-  "url": "https://careers.jhuapl.edu/jobs/59458?icims=1"
+  "url": "https://careers.jhuapl.edu/jobs/59458?icims=1",
+  "visa": null,
+  "visa_read": false
  },
  "johns hopkins applied physics laboratory|robotics intern": {
   "company": "Johns Hopkins Applied Physics Laboratory",
@@ -3580,7 +3872,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robotics Intern",
-  "url": "https://careers.jhuapl.edu/jobs/61013?icims=1&lang=en-us"
+  "url": "https://careers.jhuapl.edu/jobs/61013?icims=1&lang=en-us",
+  "visa": null,
+  "visa_read": false
  },
  "johns hopkins applied physics laboratory|robotics researcher research and exploratory development department robotics group": {
   "company": "Johns Hopkins Applied Physics Laboratory",
@@ -3604,7 +3898,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Robotics Researcher - Research and Exploratory Development Department - Robotics Group",
-  "url": "https://careers.jhuapl.edu/jobs/59459?icims=1"
+  "url": "https://careers.jhuapl.edu/jobs/59459?icims=1",
+  "visa": null,
+  "visa_read": false
  },
  "johns hopkins applied physics laboratory|subsea robotics engineer": {
   "company": "Johns Hopkins Applied Physics Laboratory",
@@ -3628,7 +3924,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Subsea Robotics Engineer",
-  "url": "https://careers.jhuapl.edu/jobs/59822?icims=1"
+  "url": "https://careers.jhuapl.edu/jobs/59822?icims=1",
+  "visa": null,
+  "visa_read": false
  },
  "johns hopkins applied physics laboratory|subsea robotics engineer new grad": {
   "company": "Johns Hopkins Applied Physics Laboratory",
@@ -3652,7 +3950,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Subsea Robotics Engineer New Grad",
-  "url": "https://careers.jhuapl.edu/jobs/59364?icims=1"
+  "url": "https://careers.jhuapl.edu/jobs/59364?icims=1",
+  "visa": null,
+  "visa_read": false
  },
  "jumio|research engineer machine learning robotics": {
   "company": "Jumio",
@@ -3676,7 +3976,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Research Engineer - Machine Learning & Robotics",
-  "url": "https://job-boards.greenhouse.io/jumio/jobs/4709633005"
+  "url": "https://job-boards.greenhouse.io/jumio/jobs/4709633005",
+  "visa": null,
+  "visa_read": false
  },
  "keysight technologies|agentic ai phd intern autonomous ai agent": {
   "company": "Keysight Technologies",
@@ -3701,7 +4003,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Agentic AI PhD Intern - Autonomous AI Agent",
-  "url": "https://jobs.keysight.com/jobs/54741?icims=1&lang=en-us"
+  "url": "https://jobs.keysight.com/jobs/54741?icims=1&lang=en-us",
+  "visa": null,
+  "visa_read": false
  },
  "kla|engineering ai analytics for robotics intern": {
   "company": "KLA",
@@ -3725,7 +4029,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Engineering AI Analytics for Robotics Intern",
-  "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-AI-Analytics-for-Robotics-Intern_2643387"
+  "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-AI-Analytics-for-Robotics-Intern_2643387",
+  "visa": null,
+  "visa_read": false
  },
  "kodiak robotics|hardware internships general application": {
   "company": "Kodiak Robotics",
@@ -3749,7 +4055,9 @@
   "scope": "robotics",
   "source": "greenhouse:kodiak",
   "title": "Hardware Internships - General Application",
-  "url": "https://job-boards.greenhouse.io/kodiak/jobs/4562504009"
+  "url": "https://job-boards.greenhouse.io/kodiak/jobs/4562504009",
+  "visa": "export",
+  "visa_read": true
  },
  "kodiak robotics|software internships general application": {
   "company": "Kodiak Robotics",
@@ -3773,7 +4081,9 @@
   "scope": "robotics",
   "source": "greenhouse:kodiak",
   "title": "Software Internships - General Application",
-  "url": "https://job-boards.greenhouse.io/kodiak/jobs/4560162009"
+  "url": "https://job-boards.greenhouse.io/kodiak/jobs/4560162009",
+  "visa": "export",
+  "visa_read": true
  },
  "komatsu|robotics intern": {
   "company": "Komatsu",
@@ -3797,7 +4107,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robotics Intern",
-  "url": "https://komatsu.jobs/job/Warrendale-Robotics-Intern-PA-15086/1456400100/?ats=successfactors"
+  "url": "https://komatsu.jobs/job/Warrendale-Robotics-Intern-PA-15086/1456400100/?ats=successfactors",
+  "visa": null,
+  "visa_read": true
  },
  "lilly usa|embodied ai engineer intern advanced intelligence real world manufacturing": {
   "company": "Lilly USA",
@@ -3821,7 +4133,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Embodied AI Engineer Intern - Advanced Intelligence - Real-World Manufacturing",
-  "url": "https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/Advanced-Intelligence-PhD-Embodied-AI-for-Real-World-Manufacturing-Internship_R-116771"
+  "url": "https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/Advanced-Intelligence-PhD-Embodied-AI-for-Real-World-Manufacturing-Internship_R-116771",
+  "visa": null,
+  "visa_read": true
  },
  "lucid motors|adas systems integration intern": {
   "company": "Lucid Motors",
@@ -3845,7 +4159,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "ADAS Systems Integration Intern",
-  "url": "https://lucidmotors.com/careers/search/5290790007?gh_jid=5290790007"
+  "url": "https://lucidmotors.com/careers/search/5290790007?gh_jid=5290790007",
+  "visa": null,
+  "visa_read": false
  },
  "lunar outpost|robotics engineer intern": {
   "company": "Lunar Outpost",
@@ -3869,7 +4185,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robotics Engineer Intern",
-  "url": "https://lunaroutpost.bamboohr.com/careers/391/"
+  "url": "https://lunaroutpost.bamboohr.com/careers/391/",
+  "visa": null,
+  "visa_read": false
  },
  "matic|electrical design engineer intern": {
   "company": "Matic",
@@ -3893,7 +4211,9 @@
   "scope": "robotics",
   "source": "ashby:MaticRobots",
   "title": "Electrical Design Engineer Intern",
-  "url": "https://jobs.ashbyhq.com/MaticRobots/2f93fe19-0d71-4972-98da-8baf9d4ab05e"
+  "url": "https://jobs.ashbyhq.com/MaticRobots/2f93fe19-0d71-4972-98da-8baf9d4ab05e",
+  "visa": null,
+  "visa_read": true
  },
  "matic|manufacturing design engineer intern": {
   "company": "Matic",
@@ -3917,7 +4237,9 @@
   "scope": "robotics",
   "source": "ashby:MaticRobots",
   "title": "Manufacturing Design Engineer Intern",
-  "url": "https://jobs.ashbyhq.com/MaticRobots/92a24480-15df-4413-9736-91a4efd5058a"
+  "url": "https://jobs.ashbyhq.com/MaticRobots/92a24480-15df-4413-9736-91a4efd5058a",
+  "visa": null,
+  "visa_read": true
  },
  "matic|mechanical design engineer intern": {
   "company": "Matic",
@@ -3941,7 +4263,9 @@
   "scope": "robotics",
   "source": "ashby:MaticRobots",
   "title": "Mechanical Design Engineer Intern",
-  "url": "https://jobs.ashbyhq.com/MaticRobots/4b9f178f-5346-443d-899e-4d8a76372517"
+  "url": "https://jobs.ashbyhq.com/MaticRobots/4b9f178f-5346-443d-899e-4d8a76372517",
+  "visa": null,
+  "visa_read": true
  },
  "meta|research scientist intern 3d world modeling robotics and generative ai": {
   "company": "Meta",
@@ -3967,7 +4291,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Research Scientist Intern - 3D World Modeling - Robotics and Generative AI",
-  "url": "https://www.metacareers.com/jobs/1839680137188723"
+  "url": "https://www.metacareers.com/jobs/1839680137188723",
+  "visa": null,
+  "visa_read": false
  },
  "meta|research scientist intern machine learning for robotics phd": {
   "company": "Meta",
@@ -3991,7 +4317,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Research Scientist Intern - Machine Learning for Robotics - PhD",
-  "url": "https://www.metacareers.com/jobs/1766347491109788"
+  "url": "https://www.metacareers.com/jobs/1766347491109788",
+  "visa": null,
+  "visa_read": false
  },
  "meta|research scientist intern multimodal generative ai and robotics": {
   "company": "Meta",
@@ -4016,7 +4344,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Research Scientist Intern - Multimodal Generative AI and Robotics",
-  "url": "https://www.metacareers.com/jobs/1139865145249047"
+  "url": "https://www.metacareers.com/jobs/1139865145249047",
+  "visa": null,
+  "visa_read": false
  },
  "meta|research scientist intern multimodal learning for robotics phd": {
   "company": "Meta",
@@ -4040,7 +4370,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Research Scientist Intern - Multimodal Learning for Robotics - PhD",
-  "url": "https://www.metacareers.com/jobs/1656954472496223"
+  "url": "https://www.metacareers.com/jobs/1656954472496223",
+  "visa": null,
+  "visa_read": false
  },
  "meta|research scientist intern physics grounded multimodal robot learning": {
   "company": "Meta",
@@ -4064,7 +4396,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Research Scientist Intern - Physics-Grounded Multimodal Robot Learning",
-  "url": "https://www.metacareers.com/jobs/994911809842621"
+  "url": "https://www.metacareers.com/jobs/994911809842621",
+  "visa": null,
+  "visa_read": false
  },
  "meta|research scientist intern robotics": {
   "company": "Meta",
@@ -4090,7 +4424,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Research Scientist Intern - Robotics",
-  "url": "https://www.metacareers.com/jobs/1940312740718917"
+  "url": "https://www.metacareers.com/jobs/1940312740718917",
+  "visa": null,
+  "visa_read": false
  },
  "meta|research scientist intern robotics foundation models agentic rl": {
   "company": "Meta",
@@ -4114,7 +4450,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Research Scientist Intern - Robotics Foundation Models - Agentic RL",
-  "url": "https://www.metacareers.com/jobs/1414987577372371"
+  "url": "https://www.metacareers.com/jobs/1414987577372371",
+  "visa": null,
+  "visa_read": false
  },
  "meta|research scientist intern robotics hardware": {
   "company": "Meta",
@@ -4138,7 +4476,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Research Scientist Intern - Robotics Hardware",
-  "url": "https://www.metacareers.com/jobs/2105411693413958"
+  "url": "https://www.metacareers.com/jobs/2105411693413958",
+  "visa": null,
+  "visa_read": false
  },
  "meta|research scientist intern robotics world models embodied ai": {
   "company": "Meta",
@@ -4162,7 +4502,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Research Scientist Intern - Robotics - World Models & Embodied AI",
-  "url": "https://www.metacareers.com/jobs/2281070982817094"
+  "url": "https://www.metacareers.com/jobs/2281070982817094",
+  "visa": null,
+  "visa_read": false
  },
  "meta|robotics intern": {
   "company": "Meta",
@@ -4186,7 +4528,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robotics Intern",
-  "url": "https://www.metacareers.com/jobs/1019098644606906"
+  "url": "https://www.metacareers.com/jobs/1019098644606906",
+  "visa": null,
+  "visa_read": true
  },
  "microsoft|research intern robotics and control": {
   "company": "Microsoft",
@@ -4210,7 +4554,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Research Intern - Robotics and Control",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393557158988"
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557158988",
+  "visa": null,
+  "visa_read": true
  },
  "mit lincoln laboratory|summer research program intern tactical autonomy group": {
   "company": "MIT Lincoln Laboratory",
@@ -4235,7 +4581,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Summer Research Program Intern - Tactical Autonomy Group",
-  "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Tactical-Autonomy-(Group-10-03)-MA-02420/1456506000/?ats=successfactors"
+  "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Tactical-Autonomy-(Group-10-03)-MA-02420/1456506000/?ats=successfactors",
+  "visa": "citizen",
+  "visa_read": true
  },
  "mit lincoln laboratory|tactical autonomy co op group": {
   "company": "MIT Lincoln Laboratory",
@@ -4259,7 +4607,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Tactical Autonomy Co-op - Group",
-  "url": "https://careers.ll.mit.edu/job/Lexington-Tactical-Autonomy-Co-Op-(Spring-2027)-Group-10-03-MA-02420/1452276600/?ats=successfactors"
+  "url": "https://careers.ll.mit.edu/job/Lexington-Tactical-Autonomy-Co-Op-(Spring-2027)-Group-10-03-MA-02420/1452276600/?ats=successfactors",
+  "visa": "citizen",
+  "visa_read": true
  },
  "mitre|autonomous systems intern": {
   "company": "MITRE",
@@ -4283,7 +4633,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Autonomous Systems Intern",
-  "url": "https://careers.mitre.org/us/en/job/R117720"
+  "url": "https://careers.mitre.org/us/en/job/R117720",
+  "visa": null,
+  "visa_read": true
  },
  "mitsubishi electric research laboratories|embodied ai humanoid robotics intern": {
   "company": "Mitsubishi Electric Research Laboratories",
@@ -4307,7 +4659,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Embodied AI & Humanoid Robotics Intern",
-  "url": "https://merl.clearcompany.com/careers/jobs/e620640e-7cf0-5449-b4b3-b5b90dbadbd9/apply"
+  "url": "https://merl.clearcompany.com/careers/jobs/e620640e-7cf0-5449-b4b3-b5b90dbadbd9/apply",
+  "visa": null,
+  "visa_read": false
  },
  "mitsubishi electric research laboratories|multimodal embodied ai intern": {
   "company": "Mitsubishi Electric Research Laboratories",
@@ -4331,7 +4685,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Multimodal Embodied AI Intern",
-  "url": "https://merl.clearcompany.com/careers/jobs/4a823b25-a8e4-e763-b6c1-6d364b132f24/apply"
+  "url": "https://merl.clearcompany.com/careers/jobs/4a823b25-a8e4-e763-b6c1-6d364b132f24/apply",
+  "visa": null,
+  "visa_read": false
  },
  "mitsubishi electric research laboratories|physical ai for dexterous contact rich humanoid manipulation intern": {
   "company": "Mitsubishi Electric Research Laboratories",
@@ -4355,7 +4711,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Physical AI for Dexterous, Contact-Rich Humanoid Manipulation Intern",
-  "url": "https://merl.clearcompany.com/careers/jobs/3772111d-be87-1494-0baf-8035fef8d0f9/apply"
+  "url": "https://merl.clearcompany.com/careers/jobs/3772111d-be87-1494-0baf-8035fef8d0f9/apply",
+  "visa": null,
+  "visa_read": false
  },
  "mitsubishi electric research laboratories|physical ai reasoning intern": {
   "company": "Mitsubishi Electric Research Laboratories",
@@ -4379,7 +4737,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Physical AI Reasoning Intern",
-  "url": "https://merl.clearcompany.com/careers/jobs/6318615a-25da-f43d-5231-0222d2f4a456/apply"
+  "url": "https://merl.clearcompany.com/careers/jobs/6318615a-25da-f43d-5231-0222d2f4a456/apply",
+  "visa": null,
+  "visa_read": false
  },
  "mitsubishi electric research laboratories|robot learning research intern human guided robot learning and collaborative interactions": {
   "company": "Mitsubishi Electric Research Laboratories",
@@ -4403,7 +4763,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robot Learning Research Intern - Human-Guided Robot Learning and Collaborative Interactions",
-  "url": "https://merl.clearcompany.com/careers/jobs/f6dd2a52-d147-50e0-c8ba-a94763926d7c/apply"
+  "url": "https://merl.clearcompany.com/careers/jobs/f6dd2a52-d147-50e0-c8ba-a94763926d7c/apply",
+  "visa": null,
+  "visa_read": false
  },
  "mitsubishi electric research laboratories|robotic manipulation and control of deformable objects intern": {
   "company": "Mitsubishi Electric Research Laboratories",
@@ -4427,7 +4789,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robotic Manipulation and Control of Deformable Objects Intern",
-  "url": "https://merl.clearcompany.com/careers/jobs/3a2b21a9-a921-0ff4-8473-3c4eac1615d4/apply"
+  "url": "https://merl.clearcompany.com/careers/jobs/3a2b21a9-a921-0ff4-8473-3c4eac1615d4/apply",
+  "visa": null,
+  "visa_read": false
  },
  "mobius logic|computational research autonomous systems intern": {
   "company": "Mobius Logic",
@@ -4451,7 +4815,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Computational Research & Autonomous Systems Intern",
-  "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845"
+  "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845",
+  "visa": "citizen",
+  "visa_read": true
  },
  "monarch quantum|robotics software engineer": {
   "company": "Monarch Quantum",
@@ -4475,7 +4841,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Robotics Software Engineer",
-  "url": "https://apply.workable.com/monarch-quantum/j/A4277C493D/apply"
+  "url": "https://apply.workable.com/monarch-quantum/j/A4277C493D/apply",
+  "visa": null,
+  "visa_read": false
  },
  "motional|2027 engineer intern infrastructure onboard operating system": {
   "company": "Motional",
@@ -4500,7 +4868,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "2027 Engineer Intern - Infrastructure, Onboard Operating System",
-  "url": "https://motional.com/open-positions/?gh_jid=8240616003#/8240616003"
+  "url": "https://motional.com/open-positions/?gh_jid=8240616003#/8240616003",
+  "visa": null,
+  "visa_read": true
  },
  "motional|engineer intern infrastructure data foundry": {
   "company": "Motional",
@@ -4524,7 +4894,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Engineer Intern - Infrastructure, Data Foundry",
-  "url": "https://motional.com/open-positions/?gh_jid=8238599003#/8238599003"
+  "url": "https://motional.com/open-positions/?gh_jid=8238599003#/8238599003",
+  "visa": null,
+  "visa_read": true
  },
  "motional|research engineer intern infrastructure ml evaluation": {
   "company": "Motional",
@@ -4549,7 +4921,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Research Engineer Intern - Infrastructure, ML Evaluation",
-  "url": "https://motional.com/open-positions/?gh_jid=8241034003#/8241034003"
+  "url": "https://motional.com/open-positions/?gh_jid=8241034003#/8241034003",
+  "visa": null,
+  "visa_read": true
  },
  "motional|research engineer intern phd infrastructure": {
   "company": "Motional",
@@ -4574,7 +4948,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Research Engineer Intern - PhD, Infrastructure",
-  "url": "https://motional.com/open-positions/?gh_jid=8240747003#/8240747003"
+  "url": "https://motional.com/open-positions/?gh_jid=8240747003#/8240747003",
+  "visa": null,
+  "visa_read": true
  },
  "motional|research engineering intern actions motion planning": {
   "company": "Motional",
@@ -4599,7 +4975,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Research Engineering Intern - Actions, Motion Planning",
-  "url": "https://motional.com/open-positions/?gh_jid=8240164003#/8240164003"
+  "url": "https://motional.com/open-positions/?gh_jid=8240164003#/8240164003",
+  "visa": null,
+  "visa_read": true
  },
  "motional|research engineering intern behaviors": {
   "company": "Motional",
@@ -4624,7 +5002,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Research Engineering Intern - Behaviors",
-  "url": "https://motional.com/open-positions/?gh_jid=8238532003#/8238532003"
+  "url": "https://motional.com/open-positions/?gh_jid=8238532003#/8238532003",
+  "visa": null,
+  "visa_read": true
  },
  "ncr atleos|robotics automation intern": {
   "company": "NCR Atleos",
@@ -4648,7 +5028,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robotics & Automation Intern",
-  "url": "https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Robotics---Automation-Internship_R1155213"
+  "url": "https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Robotics---Automation-Internship_R1155213",
+  "visa": null,
+  "visa_read": false
  },
  "neros technologies|ai native electrical engineer pcb design": {
   "company": "Neros Technologies",
@@ -4672,7 +5054,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "AI-Native Electrical Engineer - PCB Design",
-  "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5209589007"
+  "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5209589007",
+  "visa": null,
+  "visa_read": false
  },
  "neuralink|electrical engineer intern robotics and surgery engineering": {
   "company": "Neuralink",
@@ -4697,7 +5081,9 @@
   "scope": "title",
   "source": "greenhouse:neuralink",
   "title": "Electrical Engineer Intern, Robotics and Surgery Engineering",
-  "url": "https://boards.greenhouse.io/neuralink/jobs/6607398003?gh_jid=6607398003"
+  "url": "https://boards.greenhouse.io/neuralink/jobs/6607398003?gh_jid=6607398003",
+  "visa": null,
+  "visa_read": true
  },
  "neuralink|firmware engineer intern robotics and surgery engineering": {
   "company": "Neuralink",
@@ -4721,7 +5107,9 @@
   "scope": "title",
   "source": "greenhouse:neuralink",
   "title": "Firmware Engineer Intern, Robotics and Surgery Engineering",
-  "url": "https://boards.greenhouse.io/neuralink/jobs/6648992003?gh_jid=6648992003"
+  "url": "https://boards.greenhouse.io/neuralink/jobs/6648992003?gh_jid=6648992003",
+  "visa": null,
+  "visa_read": true
  },
  "neuralink|manufacturing intern surgery robot hardware": {
   "company": "Neuralink",
@@ -4745,7 +5133,9 @@
   "scope": "title",
   "source": "greenhouse:neuralink",
   "title": "Manufacturing Intern, Surgery & Robot Hardware",
-  "url": "https://boards.greenhouse.io/neuralink/jobs/7666761003?gh_jid=7666761003"
+  "url": "https://boards.greenhouse.io/neuralink/jobs/7666761003?gh_jid=7666761003",
+  "visa": null,
+  "visa_read": true
  },
  "neuralink|mechanical engineering intern robotics and surgery engineering": {
   "company": "Neuralink",
@@ -4769,7 +5159,9 @@
   "scope": "title",
   "source": "greenhouse:neuralink",
   "title": "Mechanical Engineering Intern, Robotics and Surgery Engineering",
-  "url": "https://boards.greenhouse.io/neuralink/jobs/6514169003?gh_jid=6514169003"
+  "url": "https://boards.greenhouse.io/neuralink/jobs/6514169003?gh_jid=6514169003",
+  "visa": null,
+  "visa_read": true
  },
  "neuralink|software engineer intern robotics": {
   "company": "Neuralink",
@@ -4794,7 +5186,9 @@
   "scope": "title",
   "source": "greenhouse:neuralink",
   "title": "Software Engineer Intern, Robotics",
-  "url": "https://boards.greenhouse.io/neuralink/jobs/5469305003?gh_jid=5469305003"
+  "url": "https://boards.greenhouse.io/neuralink/jobs/5469305003?gh_jid=5469305003",
+  "visa": null,
+  "visa_read": true
  },
  "nimble robotics|forward deployed robotics engineer": {
   "company": "Nimble Robotics",
@@ -4818,7 +5212,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Forward Deployed Robotics Engineer",
-  "url": "https://nimble.ai/careers?gh_jid=4453394009"
+  "url": "https://nimble.ai/careers?gh_jid=4453394009",
+  "visa": null,
+  "visa_read": false
  },
  "nimble robotics|robotics field engineer": {
   "company": "Nimble Robotics",
@@ -4842,7 +5238,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Robotics Field Engineer",
-  "url": "https://job-boards.greenhouse.io/nimblerobotics/jobs/4204567009"
+  "url": "https://job-boards.greenhouse.io/nimblerobotics/jobs/4204567009",
+  "visa": null,
+  "visa_read": false
  },
  "nio|ai robotics researcher": {
   "company": "Nio",
@@ -4866,7 +5264,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "AI Robotics Researcher",
-  "url": "https://jobs.lever.co/nio-usa/aeb18492-fd65-481d-88a3-00dcceb55840/apply"
+  "url": "https://jobs.lever.co/nio-usa/aeb18492-fd65-481d-88a3-00dcceb55840/apply",
+  "visa": null,
+  "visa_read": false
  },
  "nissan global|ai robotics research intern": {
   "company": "Nissan Global",
@@ -4890,7 +5290,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "AI Robotics Research Intern",
-  "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/AI-Robotics-Research-Intern---Summer-2027---Santa-Clara--CA_R00214267"
+  "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/AI-Robotics-Research-Intern---Summer-2027---Santa-Clara--CA_R00214267",
+  "visa": null,
+  "visa_read": false
  },
  "nissan global|physical ai manufacturing intern": {
   "company": "Nissan Global",
@@ -4914,7 +5316,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Physical AI Manufacturing Intern",
-  "url": "https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Smyrna-Tennessee---United-States-of-America/Physical-AI-Manufacturing-Intern---Summer-2027---Smyrna--TN_R00214526"
+  "url": "https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Smyrna-Tennessee---United-States-of-America/Physical-AI-Manufacturing-Intern---Summer-2027---Smyrna--TN_R00214526",
+  "visa": null,
+  "visa_read": false
  },
  "noble machines|robotics software engineer": {
   "company": "Noble Machines",
@@ -4938,7 +5342,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Robotics Software Engineer",
-  "url": "https://job-boards.greenhouse.io/undercontrolroboticsinc/jobs/4396196009"
+  "url": "https://job-boards.greenhouse.io/undercontrolroboticsinc/jobs/4396196009",
+  "visa": null,
+  "visa_read": false
  },
  "nuro|embedded software engineer intern": {
   "company": "Nuro",
@@ -4962,7 +5368,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Embedded Software Engineer Intern",
-  "url": "https://nuro.ai/careersitem?gh_jid=8470421"
+  "url": "https://nuro.ai/careersitem?gh_jid=8470421",
+  "visa": null,
+  "visa_read": true
  },
  "nvidia|autonomous vehicles and robotics intern": {
   "company": "NVIDIA",
@@ -4986,7 +5394,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Autonomous Vehicles and Robotics Intern",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496"
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496",
+  "visa": null,
+  "visa_read": false
  },
  "nvidia|hardware applications engineer intern physical ai": {
   "company": "NVIDIA",
@@ -5010,7 +5420,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Hardware Applications Engineer Intern - Physical AI",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120"
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120",
+  "visa": null,
+  "visa_read": false
  },
  "nvidia|phd research intern embodied and agentic ai": {
   "company": "NVIDIA",
@@ -5035,7 +5447,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "PhD Research Intern - Embodied and Agentic AI",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Embodied-and-Agentic-AI---2027_JR2025792"
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Embodied-and-Agentic-AI---2027_JR2025792",
+  "visa": null,
+  "visa_read": false
  },
  "nvidia|phd research intern generalist embodied agents research": {
   "company": "NVIDIA",
@@ -5060,7 +5474,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "PhD Research Intern - Generalist Embodied Agents Research",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generalist-Embodied-Agents-Research---2027_JR2025103"
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generalist-Embodied-Agents-Research---2027_JR2025103",
+  "visa": null,
+  "visa_read": false
  },
  "nvidia|phd research intern generative ai for physical ai": {
   "company": "NVIDIA",
@@ -5084,7 +5500,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "PhD Research Intern - Generative AI for Physical AI",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generative-AI-for-Physical-AI---2027_JR2025025"
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generative-AI-for-Physical-AI---2027_JR2025025",
+  "visa": null,
+  "visa_read": false
  },
  "nvidia|research intern robotic perception and learning": {
   "company": "NVIDIA",
@@ -5110,7 +5528,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Research Intern - Robotic Perception and Learning",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/PhD-Research-Intern--Robotic-Perception-and-Learning---2027_JR2027089"
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/PhD-Research-Intern--Robotic-Perception-and-Learning---2027_JR2027089",
+  "visa": null,
+  "visa_read": false
  },
  "nvidia|research intern robotics": {
   "company": "NVIDIA",
@@ -5135,7 +5555,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Research Intern - Robotics",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Intern--Robotics---Summer-2027_JR2025647"
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Intern--Robotics---Summer-2027_JR2025647",
+  "visa": null,
+  "visa_read": false
  },
  "nvidia|research intern world models and synthetic data for autonomous driving": {
   "company": "NVIDIA",
@@ -5159,7 +5581,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Research Intern - World Models and Synthetic Data for Autonomous Driving",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--World-Models-and-Synthetic-Data-for-Autonomous-Driving---Summer-2027_JR2026839-1"
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--World-Models-and-Synthetic-Data-for-Autonomous-Driving---Summer-2027_JR2026839-1",
+  "visa": null,
+  "visa_read": false
  },
  "nvidia|research scientist new grad autonomous systems and physical ai research": {
   "company": "NVIDIA",
@@ -5185,7 +5609,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Research Scientist New Grad - Autonomous Systems and Physical AI Research",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2027_JR2031336-1"
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2027_JR2031336-1",
+  "visa": null,
+  "visa_read": false
  },
  "nvidia|research scientist new grad robotics research": {
   "company": "NVIDIA",
@@ -5209,7 +5635,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Research Scientist New Grad - Robotics Research",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473"
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473",
+  "visa": null,
+  "visa_read": false
  },
  "nvidia|research scientist physical ai foundation models": {
   "company": "NVIDIA",
@@ -5235,7 +5663,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Research Scientist - Physical AI - Foundation Models",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Generative-AI-for-Physical-AI---PhD-New-College-Grad-2026_JR2016032"
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Generative-AI-for-Physical-AI---PhD-New-College-Grad-2026_JR2016032",
+  "visa": null,
+  "visa_read": false
  },
  "nvidia|research scientist robotics research": {
   "company": "NVIDIA",
@@ -5259,7 +5689,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Research Scientist - Robotics Research",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792"
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792",
+  "visa": null,
+  "visa_read": false
  },
  "oceaneering|c robotics algorithm developer intern": {
   "company": "Oceaneering",
@@ -5283,7 +5715,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "C++ Robotics Algorithm Developer Intern",
-  "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11713"
+  "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11713",
+  "visa": null,
+  "visa_read": true
  },
  "odys aviation|robotics embedded systems intern": {
   "company": "Odys Aviation",
@@ -5307,7 +5741,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robotics & Embedded Systems Intern",
-  "url": "https://jobs.ashbyhq.com/odys-aviation/d15b1f56-d160-403e-8d12-90f531eb490f/application?embed=true"
+  "url": "https://jobs.ashbyhq.com/odys-aviation/d15b1f56-d160-403e-8d12-90f531eb490f/application?embed=true",
+  "visa": null,
+  "visa_read": false
  },
  "one robot|machine learning intern": {
   "company": "One Robot",
@@ -5331,7 +5767,9 @@
   "scope": "robotics",
   "source": "ashby:onerobot",
   "title": "Machine Learning Intern",
-  "url": "https://jobs.ashbyhq.com/onerobot/12fc1098-421d-4068-9879-e1737fb91571"
+  "url": "https://jobs.ashbyhq.com/onerobot/12fc1098-421d-4068-9879-e1737fb91571",
+  "visa": null,
+  "visa_read": true
  },
  "oshkosh|autonomy engineering intern": {
   "company": "Oshkosh",
@@ -5355,7 +5793,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Autonomy Engineering Intern",
-  "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Frederick-Maryland-United-States/Autonomy-Engineering-Intern_R49417"
+  "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Frederick-Maryland-United-States/Autonomy-Engineering-Intern_R49417",
+  "visa": null,
+  "visa_read": false
  },
  "oshkosh|autonomy engineering intern summer 2027": {
   "company": "Oshkosh",
@@ -5379,7 +5819,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Autonomy Engineering Intern - Summer 2027",
-  "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/New-Hudson-Michigan-United-States/Autonomy-Intern---Summer-2027_R50320"
+  "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/New-Hudson-Michigan-United-States/Autonomy-Intern---Summer-2027_R50320",
+  "visa": null,
+  "visa_read": false
  },
  "overland ai|software engineering intern": {
   "company": "Overland AI",
@@ -5403,7 +5845,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Software Engineering Intern",
-  "url": "https://ats.rippling.com/overland-ai/jobs/37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e"
+  "url": "https://ats.rippling.com/overland-ai/jobs/37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e",
+  "visa": null,
+  "visa_read": false
  },
  "palona ai|phd research intern robotics physical ai": {
   "company": "Palona AI",
@@ -5427,7 +5871,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "PhD Research Intern - Robotics & Physical AI",
-  "url": "https://apply.workable.com/palona/j/7B3B722546/apply"
+  "url": "https://apply.workable.com/palona/j/7B3B722546/apply",
+  "visa": null,
+  "visa_read": false
  },
  "path robotics|manufacturing design engineering internship spring 2027": {
   "company": "Path Robotics",
@@ -5451,7 +5897,9 @@
   "scope": "robotics",
   "source": "greenhouse:pathrobotics",
   "title": "Manufacturing Design Engineering Internship - Spring 2027",
-  "url": "https://boards.greenhouse.io/pathrobotics/jobs/8911569002?gh_jid=8911569002"
+  "url": "https://boards.greenhouse.io/pathrobotics/jobs/8911569002?gh_jid=8911569002",
+  "visa": "us_person",
+  "visa_read": true
  },
  "persona ai|engineer i perception": {
   "company": "Persona AI",
@@ -5476,7 +5924,9 @@
   "scope": "robotics",
   "source": "ashby:persona.ai",
   "title": "Engineer I, Perception",
-  "url": "https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6"
+  "url": "https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6",
+  "visa": null,
+  "visa_read": true
  },
  "physical intelligence|mechatronics intern": {
   "company": "Physical Intelligence",
@@ -5500,7 +5950,9 @@
   "scope": "robotics",
   "source": "ashby:physicalintelligence",
   "title": "Mechatronics Intern",
-  "url": "https://jobs.ashbyhq.com/physicalintelligence/0bcf909e-b38b-4276-91a1-e55c4c56a33a"
+  "url": "https://jobs.ashbyhq.com/physicalintelligence/0bcf909e-b38b-4276-91a1-e55c4c56a33a",
+  "visa": null,
+  "visa_read": true
  },
  "physical intelligence|research internships": {
   "company": "Physical Intelligence",
@@ -5524,7 +5976,9 @@
   "scope": "robotics",
   "source": "ashby:physicalintelligence",
   "title": "Research Internships",
-  "url": "https://jobs.ashbyhq.com/physicalintelligence/f020ff1a-4b4c-4415-8434-2da5010a7076"
+  "url": "https://jobs.ashbyhq.com/physicalintelligence/f020ff1a-4b4c-4415-8434-2da5010a7076",
+  "visa": null,
+  "visa_read": true
  },
  "pivotal software|autonomy intern autonomy path planning": {
   "company": "Pivotal Software",
@@ -5548,7 +6002,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Autonomy Intern - Autonomy - Path Planning",
-  "url": "https://jobs.lever.co/pivotal/092eb283-16ac-4f68-a6e9-b6a0a9564067/apply"
+  "url": "https://jobs.lever.co/pivotal/092eb283-16ac-4f68-a6e9-b6a0a9564067/apply",
+  "visa": null,
+  "visa_read": false
  },
  "primordiant|robot software intern": {
   "company": "Primordiant",
@@ -5572,7 +6028,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robot Software Intern",
-  "url": "https://jobs.ashbyhq.com/primordiant/947178f1-64d1-461c-a494-92557c7e3538/application?embed=true"
+  "url": "https://jobs.ashbyhq.com/primordiant/947178f1-64d1-461c-a494-92557c7e3538/application?embed=true",
+  "visa": null,
+  "visa_read": true
  },
  "qualcomm|deep learning research intern embodied ai interim engineering intern systems": {
   "company": "Qualcomm",
@@ -5596,7 +6054,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Deep Learning Research Intern - Embodied AI - Interim Engineering Intern - Systems",
-  "url": "https://qualcomm.eightfold.ai/careers/job/446721858024"
+  "url": "https://qualcomm.eightfold.ai/careers/job/446721858024",
+  "visa": null,
+  "visa_read": false
  },
  "red cat holdings|junior autonomy and applied ai software engineer": {
   "company": "Red Cat Holdings",
@@ -5620,7 +6080,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Junior Autonomy and Applied AI Software Engineer",
-  "url": "https://www.paycomonline.net/v4/ats/web.php/portal/df82f4fec533913ce59d380dc7829351/jobs/441464"
+  "url": "https://www.paycomonline.net/v4/ats/web.php/portal/df82f4fec533913ce59d380dc7829351/jobs/441464",
+  "visa": "citizen",
+  "visa_read": true
  },
  "red rabbit robotics|mechatronics engineer intern": {
   "company": "Red Rabbit Robotics",
@@ -5644,7 +6106,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Mechatronics Engineer Intern",
-  "url": "https://apply.workable.com/red-rabbit-robotics/j/5B8938477D/apply"
+  "url": "https://apply.workable.com/red-rabbit-robotics/j/5B8938477D/apply",
+  "visa": null,
+  "visa_read": false
  },
  "reliable robotics|displays engineer intern summer 2027": {
   "company": "Reliable Robotics",
@@ -5668,7 +6132,9 @@
   "scope": "robotics",
   "source": "ashby:reliable-robotics",
   "title": "Displays Engineer Intern (Summer 2027)",
-  "url": "https://jobs.ashbyhq.com/reliable-robotics/6112c488-7072-4ce3-8c0f-645faa0e7cf9"
+  "url": "https://jobs.ashbyhq.com/reliable-robotics/6112c488-7072-4ce3-8c0f-645faa0e7cf9",
+  "visa": null,
+  "visa_read": true
  },
  "reliable robotics|electrical systems integration intern summer 2027": {
   "company": "Reliable Robotics",
@@ -5692,7 +6158,9 @@
   "scope": "robotics",
   "source": "ashby:reliable-robotics",
   "title": "Electrical Systems Integration Intern (Summer 2027)",
-  "url": "https://jobs.ashbyhq.com/reliable-robotics/b5068379-a36c-4b10-ab38-1c0282f24a69"
+  "url": "https://jobs.ashbyhq.com/reliable-robotics/b5068379-a36c-4b10-ab38-1c0282f24a69",
+  "visa": null,
+  "visa_read": true
  },
  "reliable robotics|flight control law intern summer 2027": {
   "company": "Reliable Robotics",
@@ -5716,7 +6184,9 @@
   "scope": "robotics",
   "source": "ashby:reliable-robotics",
   "title": "Flight Control Law Intern (Summer 2027)",
-  "url": "https://jobs.ashbyhq.com/reliable-robotics/5f247482-543f-4b65-8b22-7b4f3a31776c"
+  "url": "https://jobs.ashbyhq.com/reliable-robotics/5f247482-543f-4b65-8b22-7b4f3a31776c",
+  "visa": null,
+  "visa_read": true
  },
  "reliable robotics|flight software engineer intern summer 2027": {
   "company": "Reliable Robotics",
@@ -5740,7 +6210,9 @@
   "scope": "robotics",
   "source": "ashby:reliable-robotics",
   "title": "Flight Software Engineer Intern (Summer 2027)",
-  "url": "https://jobs.ashbyhq.com/reliable-robotics/cbd31c94-5a83-4d1e-8252-de67a5e594ed"
+  "url": "https://jobs.ashbyhq.com/reliable-robotics/cbd31c94-5a83-4d1e-8252-de67a5e594ed",
+  "visa": null,
+  "visa_read": true
  },
  "reliable robotics|flight test integration engineer intern summer 2027": {
   "company": "Reliable Robotics",
@@ -5764,7 +6236,9 @@
   "scope": "robotics",
   "source": "ashby:reliable-robotics",
   "title": "Flight Test Integration Engineer Intern (Summer 2027)",
-  "url": "https://jobs.ashbyhq.com/reliable-robotics/1d020651-71bb-4e47-baa6-2286dc780d96"
+  "url": "https://jobs.ashbyhq.com/reliable-robotics/1d020651-71bb-4e47-baa6-2286dc780d96",
+  "visa": null,
+  "visa_read": true
  },
  "reliable robotics|fpga engineering intern summer 2027": {
   "company": "Reliable Robotics",
@@ -5788,7 +6262,9 @@
   "scope": "robotics",
   "source": "ashby:reliable-robotics",
   "title": "FPGA Engineering Intern (Summer 2027)",
-  "url": "https://jobs.ashbyhq.com/reliable-robotics/131987a0-ede9-4291-9cd2-1aaadabd2a54"
+  "url": "https://jobs.ashbyhq.com/reliable-robotics/131987a0-ede9-4291-9cd2-1aaadabd2a54",
+  "visa": null,
+  "visa_read": true
  },
  "reliable robotics|hardware test engineering intern summer 2027": {
   "company": "Reliable Robotics",
@@ -5812,7 +6288,9 @@
   "scope": "robotics",
   "source": "ashby:reliable-robotics",
   "title": "Hardware Test Engineering Intern (Summer 2027)",
-  "url": "https://jobs.ashbyhq.com/reliable-robotics/0af72d5a-87b7-49a1-b49e-424d28758c9e"
+  "url": "https://jobs.ashbyhq.com/reliable-robotics/0af72d5a-87b7-49a1-b49e-424d28758c9e",
+  "visa": null,
+  "visa_read": true
  },
  "reliable robotics|manufacturing engineering intern summer 2027": {
   "company": "Reliable Robotics",
@@ -5836,7 +6314,9 @@
   "scope": "robotics",
   "source": "ashby:reliable-robotics",
   "title": "Manufacturing Engineering Intern (Summer 2027)",
-  "url": "https://jobs.ashbyhq.com/reliable-robotics/1085bdf8-f023-4cf6-90ed-93a2f4f6ded8"
+  "url": "https://jobs.ashbyhq.com/reliable-robotics/1085bdf8-f023-4cf6-90ed-93a2f4f6ded8",
+  "visa": null,
+  "visa_read": true
  },
  "reliable robotics|mechanical engineering intern summer 2027": {
   "company": "Reliable Robotics",
@@ -5860,7 +6340,9 @@
   "scope": "robotics",
   "source": "ashby:reliable-robotics",
   "title": "Mechanical Engineering Intern (Summer 2027)",
-  "url": "https://jobs.ashbyhq.com/reliable-robotics/4aa17839-d94c-478f-9ce9-9974df00314b"
+  "url": "https://jobs.ashbyhq.com/reliable-robotics/4aa17839-d94c-478f-9ce9-9974df00314b",
+  "visa": null,
+  "visa_read": true
  },
  "reliable robotics|supplier engineering intern summer 2027": {
   "company": "Reliable Robotics",
@@ -5884,7 +6366,9 @@
   "scope": "robotics",
   "source": "ashby:reliable-robotics",
   "title": "Supplier Engineering Intern (Summer 2027)",
-  "url": "https://jobs.ashbyhq.com/reliable-robotics/bac27e34-c847-42f7-96d6-2bbd42df649c"
+  "url": "https://jobs.ashbyhq.com/reliable-robotics/bac27e34-c847-42f7-96d6-2bbd42df649c",
+  "visa": null,
+  "visa_read": true
  },
  "relling|robotics software engineer intern": {
   "company": "Relling",
@@ -5908,7 +6392,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robotics Software Engineer Intern",
-  "url": "https://jobs.ashbyhq.com/relling/fd72719f-24d6-4b1c-9e34-285d6a575e3e/application?embed=true"
+  "url": "https://jobs.ashbyhq.com/relling/fd72719f-24d6-4b1c-9e34-285d6a575e3e/application?embed=true",
+  "visa": null,
+  "visa_read": false
  },
  "relling|robotics software engineer new grad": {
   "company": "Relling",
@@ -5932,7 +6418,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Robotics Software Engineer New Grad",
-  "url": "https://jobs.ashbyhq.com/relling/a31f91ae-30f9-4e36-b9d2-2cb74c398d2e/application?embed=true"
+  "url": "https://jobs.ashbyhq.com/relling/a31f91ae-30f9-4e36-b9d2-2cb74c398d2e/application?embed=true",
+  "visa": null,
+  "visa_read": false
  },
  "revise robotics|engineering intern summer fall 2026": {
   "company": "Revise Robotics",
@@ -5957,7 +6445,9 @@
   "scope": "robotics",
   "source": "ashby:reviserobotics",
   "title": "Engineering Intern - Summer/Fall 2026",
-  "url": "https://jobs.ashbyhq.com/reviserobotics/7b0426d4-cf8c-4fdf-98a8-5a0360706633"
+  "url": "https://jobs.ashbyhq.com/reviserobotics/7b0426d4-cf8c-4fdf-98a8-5a0360706633",
+  "visa": null,
+  "visa_read": true
  },
  "rhoda ai|optical sensing intern robot perception": {
   "company": "Rhoda AI",
@@ -5981,7 +6471,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Optical Sensing Intern - Robot Perception",
-  "url": "https://jobs.ashbyhq.com/rhoda-ai/df2aa2a4-ca56-4fa6-b106-89a7fc6a9bb4/application?embed=true"
+  "url": "https://jobs.ashbyhq.com/rhoda-ai/df2aa2a4-ca56-4fa6-b106-89a7fc6a9bb4/application?embed=true",
+  "visa": null,
+  "visa_read": false
  },
  "rivian|adas hw systems validation intern": {
   "company": "Rivian",
@@ -6005,7 +6497,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "ADAS HW Systems Validation Intern",
-  "url": "https://careers.rivian.com/jobs/39947?icims=1&lang=en-us"
+  "url": "https://careers.rivian.com/jobs/39947?icims=1&lang=en-us",
+  "visa": null,
+  "visa_read": false
  },
  "rivian|adas hw systems validation intern adas hw systems validation": {
   "company": "Rivian",
@@ -6029,7 +6523,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "ADAS HW Systems Validation Intern - ADAS HW Systems Validation",
-  "url": "https://careers.rivian.com/jobs/36514?icims=1&lang=en-us"
+  "url": "https://careers.rivian.com/jobs/36514?icims=1&lang=en-us",
+  "visa": null,
+  "visa_read": false
  },
  "rivian|software engineer intern ai platform autonomy": {
   "company": "Rivian",
@@ -6053,7 +6549,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Software Engineer Intern - AI Platform, Autonomy",
-  "url": "https://careers.rivian.com/jobs/37339?icims=1&lang=en-us"
+  "url": "https://careers.rivian.com/jobs/37339?icims=1&lang=en-us",
+  "visa": null,
+  "visa_read": false
  },
  "roboforce|ai resident": {
   "company": "RoboForce",
@@ -6077,7 +6575,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "AI Resident",
-  "url": "https://job-boards.greenhouse.io/roboforce/jobs/5459229008"
+  "url": "https://job-boards.greenhouse.io/roboforce/jobs/5459229008",
+  "visa": null,
+  "visa_read": false
  },
  "roboforce|machine learning engineer intern ai robotics": {
   "company": "RoboForce",
@@ -6101,7 +6601,9 @@
   "scope": "robotics",
   "source": "greenhouse:roboforce",
   "title": "Machine Learning Engineer Intern, AI & Robotics",
-  "url": "https://job-boards.greenhouse.io/roboforce/jobs/5470001008"
+  "url": "https://job-boards.greenhouse.io/roboforce/jobs/5470001008",
+  "visa": null,
+  "visa_read": true
  },
  "roboforce|robotics electrical engineering intern fall winter 2026": {
   "company": "RoboForce",
@@ -6125,7 +6627,9 @@
   "scope": "robotics",
   "source": "greenhouse:roboforce",
   "title": "Robotics Electrical Engineering Intern (Fall/Winter 2026)",
-  "url": "https://job-boards.greenhouse.io/roboforce/jobs/5181214008"
+  "url": "https://job-boards.greenhouse.io/roboforce/jobs/5181214008",
+  "visa": null,
+  "visa_read": true
  },
  "roboforce|robotics mechanical engineering intern fall winter 2026": {
   "company": "RoboForce",
@@ -6149,7 +6653,9 @@
   "scope": "robotics",
   "source": "greenhouse:roboforce",
   "title": "Robotics Mechanical Engineering Intern (Fall/Winter 2026)",
-  "url": "https://job-boards.greenhouse.io/roboforce/jobs/5441463008"
+  "url": "https://job-boards.greenhouse.io/roboforce/jobs/5441463008",
+  "visa": null,
+  "visa_read": true
  },
  "rugged robotics|electrical engineering intern co op spring or summer 27": {
   "company": "Rugged Robotics",
@@ -6173,7 +6679,9 @@
   "scope": "robotics",
   "source": "greenhouse:ruggedrobotics",
   "title": "Electrical Engineering Intern/Co-op (Spring or Summer '27)",
-  "url": "https://job-boards.greenhouse.io/ruggedrobotics/jobs/4724214005"
+  "url": "https://job-boards.greenhouse.io/ruggedrobotics/jobs/4724214005",
+  "visa": null,
+  "visa_read": true
  },
  "rugged robotics|mechanical engineering intern co op spring or summer 2027": {
   "company": "Rugged Robotics",
@@ -6197,7 +6705,9 @@
   "scope": "robotics",
   "source": "greenhouse:ruggedrobotics",
   "title": "Mechanical Engineering Intern/Co-op (Spring or Summer 2027)",
-  "url": "https://job-boards.greenhouse.io/ruggedrobotics/jobs/4730900005"
+  "url": "https://job-boards.greenhouse.io/ruggedrobotics/jobs/4730900005",
+  "visa": null,
+  "visa_read": true
  },
  "rugged robotics|robotic software intern co op spring or summer 2027": {
   "company": "Rugged Robotics",
@@ -6221,7 +6731,9 @@
   "scope": "robotics",
   "source": "greenhouse:ruggedrobotics",
   "title": "Robotic Software Intern/Co-op (Spring or Summer 2027)",
-  "url": "https://job-boards.greenhouse.io/ruggedrobotics/jobs/4730908005"
+  "url": "https://job-boards.greenhouse.io/ruggedrobotics/jobs/4730908005",
+  "visa": null,
+  "visa_read": true
  },
  "samsung research america|robotics lab intern": {
   "company": "Samsung Research America",
@@ -6245,7 +6757,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robotics Lab Intern",
-  "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927812002"
+  "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927812002",
+  "visa": null,
+  "visa_read": false
  },
  "saronic|electrical engineer intern summer 2027": {
   "company": "Saronic",
@@ -6269,7 +6783,9 @@
   "scope": "robotics",
   "source": "ashby:saronic",
   "title": "Electrical Engineer Intern (Summer 2027)",
-  "url": "https://jobs.ashbyhq.com/saronic/c7779462-3c4c-44d9-8314-1be93a0e478a"
+  "url": "https://jobs.ashbyhq.com/saronic/c7779462-3c4c-44d9-8314-1be93a0e478a",
+  "visa": "us_person",
+  "visa_read": true
  },
  "saronic|enterprise technology intern ai and automation summer 2027": {
   "company": "Saronic",
@@ -6293,7 +6809,9 @@
   "scope": "robotics",
   "source": "ashby:saronic",
   "title": "Enterprise Technology Intern - AI and Automation (Summer 2027)",
-  "url": "https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1"
+  "url": "https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1",
+  "visa": "us_person",
+  "visa_read": true
  },
  "saronic|manufacturing engineer intern summer 2027": {
   "company": "Saronic",
@@ -6318,7 +6836,9 @@
   "scope": "robotics",
   "source": "ashby:saronic",
   "title": "Manufacturing Engineer Intern (Summer 2027)",
-  "url": "https://jobs.ashbyhq.com/saronic/2b037fca-754c-4077-b224-eb35cf2b2b97"
+  "url": "https://jobs.ashbyhq.com/saronic/2b037fca-754c-4077-b224-eb35cf2b2b97",
+  "visa": "us_person",
+  "visa_read": true
  },
  "saronic|mechanical engineer intern summer 2027": {
   "company": "Saronic",
@@ -6342,7 +6862,9 @@
   "scope": "robotics",
   "source": "ashby:saronic",
   "title": "Mechanical Engineer Intern (Summer 2027)",
-  "url": "https://jobs.ashbyhq.com/saronic/f52ae6eb-7eba-4c64-97c7-57e2a234e088"
+  "url": "https://jobs.ashbyhq.com/saronic/f52ae6eb-7eba-4c64-97c7-57e2a234e088",
+  "visa": "us_person",
+  "visa_read": true
  },
  "saronic|perception and autonomy engineer": {
   "company": "Saronic",
@@ -6366,7 +6888,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Perception and Autonomy Engineer",
-  "url": "https://jobs.ashbyhq.com/saronic/36bc1c45-abbf-47dc-8fcb-11570da920bb/application"
+  "url": "https://jobs.ashbyhq.com/saronic/36bc1c45-abbf-47dc-8fcb-11570da920bb/application",
+  "visa": null,
+  "visa_read": false
  },
  "saronic|software engineer intern summer 2027": {
   "company": "Saronic",
@@ -6390,7 +6914,9 @@
   "scope": "robotics",
   "source": "ashby:saronic",
   "title": "Software Engineer Intern (Summer 2027)",
-  "url": "https://jobs.ashbyhq.com/saronic/60afb634-5515-4347-824a-3816735541c2"
+  "url": "https://jobs.ashbyhq.com/saronic/60afb634-5515-4347-824a-3816735541c2",
+  "visa": "us_person",
+  "visa_read": true
  },
  "sba communications|uas automation ai specialist drone program": {
   "company": "SBA Communications",
@@ -6414,7 +6940,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "UAS Automation & AI Specialist - Drone Program",
-  "url": "https://sbasite.wd5.myworkdayjobs.com/SBA_Communications_Careers/job/Boca-Raton-FL-Corporate-Office/UAS-Automation---AI-Specialist_JR102771"
+  "url": "https://sbasite.wd5.myworkdayjobs.com/SBA_Communications_Careers/job/Boca-Raton-FL-Corporate-Office/UAS-Automation---AI-Specialist_JR102771",
+  "visa": null,
+  "visa_read": false
  },
  "scout ai|ai engineer intern fury team summer 2027": {
   "company": "Scout AI",
@@ -6438,7 +6966,9 @@
   "scope": "robotics",
   "source": "ashby:scout-ai",
   "title": "AI Engineer Intern - Fury Team (Summer 2027)",
-  "url": "https://jobs.ashbyhq.com/scout-ai/3b639e39-abd7-4a0c-9bea-e1cd0a72db99"
+  "url": "https://jobs.ashbyhq.com/scout-ai/3b639e39-abd7-4a0c-9bea-e1cd0a72db99",
+  "visa": "us_person",
+  "visa_read": true
  },
  "scout ai|ai engineer new grad 2027": {
   "company": "Scout AI",
@@ -6462,7 +6992,9 @@
   "scope": "robotics",
   "source": "ashby:scout-ai",
   "title": "AI Engineer (New Grad, 2027)",
-  "url": "https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed"
+  "url": "https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed",
+  "visa": "us_person",
+  "visa_read": true
  },
  "scout ai|research engineer simulation": {
   "company": "Scout AI",
@@ -6486,7 +7018,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Research Engineer - Simulation",
-  "url": "https://jobs.ashbyhq.com/scout-ai/3000d62c-3ae4-4136-9da4-21034a56beac/application?embed=true"
+  "url": "https://jobs.ashbyhq.com/scout-ai/3000d62c-3ae4-4136-9da4-21034a56beac/application?embed=true",
+  "visa": "us_person",
+  "visa_read": true
  },
  "scout ai|software engineer agent harnessing new grad 2027": {
   "company": "Scout AI",
@@ -6510,7 +7044,9 @@
   "scope": "robotics",
   "source": "ashby:scout-ai",
   "title": "Software Engineer, Agent Harnessing (New Grad, 2027)",
-  "url": "https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e"
+  "url": "https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e",
+  "visa": "us_person",
+  "visa_read": true
  },
  "scout ai|software engineer core systems new grad 2027": {
   "company": "Scout AI",
@@ -6534,7 +7070,9 @@
   "scope": "robotics",
   "source": "ashby:scout-ai",
   "title": "Software Engineer, Core Systems (New Grad, 2027)",
-  "url": "https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897"
+  "url": "https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897",
+  "visa": "us_person",
+  "visa_read": true
  },
  "securitas technology|application engineer robotics": {
   "company": "Securitas Technology",
@@ -6558,7 +7096,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Application Engineer - Robotics",
-  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=dc06b8e7-58c0-4a04-bed7-f7fc807d3866&jobId=9201260679474_605&requisitionId=9201260679474_605"
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=dc06b8e7-58c0-4a04-bed7-f7fc807d3866&jobId=9201260679474_605&requisitionId=9201260679474_605",
+  "visa": null,
+  "visa_read": false
  },
  "shield ai|2027 june co op electrical engineering hardware test 6382": {
   "company": "Shield AI",
@@ -6582,7 +7122,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "2027 June Co-op - Electrical Engineering, Hardware Test - 6382",
-  "url": "https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef"
+  "url": "https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|2027 summer intern hardware test mechanical engineering 6426": {
   "company": "Shield AI",
@@ -6606,7 +7148,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "2027 Summer Intern - Hardware Test, Mechanical Engineering - 6426",
-  "url": "https://jobs.ashbyhq.com/shield/ae99a34d-b5cc-44de-88ce-2aebe6874d0b"
+  "url": "https://jobs.ashbyhq.com/shield/ae99a34d-b5cc-44de-88ce-2aebe6874d0b",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|2027 summer intern hardware test software engineering 6342": {
   "company": "Shield AI",
@@ -6630,7 +7174,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "2027 Summer Intern - Hardware Test, Software Engineering #6342",
-  "url": "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29"
+  "url": "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|2027 summer intern solution systems engineer 6537 6540 6541": {
   "company": "Shield AI",
@@ -6655,7 +7201,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "2027 Summer Intern - Solution Systems Engineer (6537, 6540, 6541)",
-  "url": "https://jobs.ashbyhq.com/shield/354d464d-ca91-4ce3-bd3f-d811b13755be"
+  "url": "https://jobs.ashbyhq.com/shield/354d464d-ca91-4ce3-bd3f-d811b13755be",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|2027 summer intern supplier development engineer 6463": {
   "company": "Shield AI",
@@ -6679,7 +7227,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "2027 Summer Intern - Supplier Development Engineer - 6463",
-  "url": "https://jobs.ashbyhq.com/shield/463966b6-fd51-47ef-b9b1-cb53c47cc275"
+  "url": "https://jobs.ashbyhq.com/shield/463966b6-fd51-47ef-b9b1-cb53c47cc275",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|2027 summer intern x bat engineering avionics 5923": {
   "company": "Shield AI",
@@ -6703,7 +7253,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "2027 Summer Intern - X-BAT Engineering Avionics - 5923",
-  "url": "https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286"
+  "url": "https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|electrical engineer hardware test": {
   "company": "Shield AI",
@@ -6727,7 +7279,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Electrical Engineer - Hardware Test",
-  "url": "https://jobs.ashbyhq.com/shield/3584f206-a5f4-43f9-a311-f9b832af6e2a/application?embed=true"
+  "url": "https://jobs.ashbyhq.com/shield/3584f206-a5f4-43f9-a311-f9b832af6e2a/application?embed=true",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|electrical engineer i integration test new grad r5136": {
   "company": "Shield AI",
@@ -6751,7 +7305,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Electrical Engineer I, Integration & Test - New Grad (R5136)",
-  "url": "https://jobs.ashbyhq.com/shield/278bdf33-85f0-49ab-a448-567e7e362ca2"
+  "url": "https://jobs.ashbyhq.com/shield/278bdf33-85f0-49ab-a448-567e7e362ca2",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|electrical engineer i new grad bos": {
   "company": "Shield AI",
@@ -6775,7 +7331,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Electrical Engineer I - New Grad (BOS)",
-  "url": "https://jobs.ashbyhq.com/shield/4abd60c3-04fa-4168-bed7-bc63707e1d0a"
+  "url": "https://jobs.ashbyhq.com/shield/4abd60c3-04fa-4168-bed7-bc63707e1d0a",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|electrical engineer i new grad sea r6107": {
   "company": "Shield AI",
@@ -6799,7 +7357,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Electrical Engineer I - New Grad (SEA) (R6107)",
-  "url": "https://jobs.ashbyhq.com/shield/88fb99dc-26b8-4937-92a9-b8d13ce4e0f0"
+  "url": "https://jobs.ashbyhq.com/shield/88fb99dc-26b8-4937-92a9-b8d13ce4e0f0",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|electrical engineer i x bat new grad": {
   "company": "Shield AI",
@@ -6823,7 +7383,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Electrical Engineer I, X-BAT (New Grad)",
-  "url": "https://jobs.ashbyhq.com/shield/10eb4e64-8f2d-473f-a53a-1dc53e90f1d6"
+  "url": "https://jobs.ashbyhq.com/shield/10eb4e64-8f2d-473f-a53a-1dc53e90f1d6",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|electrical engineering 2027 january co op": {
   "company": "Shield AI",
@@ -6847,7 +7409,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Electrical Engineering - 2027 January Co-Op",
-  "url": "https://jobs.ashbyhq.com/shield/7c6f4d6d-fac0-4d71-9d4e-7581db11dc33"
+  "url": "https://jobs.ashbyhq.com/shield/7c6f4d6d-fac0-4d71-9d4e-7581db11dc33",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|engineer i flight test new grad 6219": {
   "company": "Shield AI",
@@ -6871,7 +7435,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Engineer I, Flight Test - New Grad - 6219",
-  "url": "https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6"
+  "url": "https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|engineer i mechanical": {
   "company": "Shield AI",
@@ -6895,7 +7461,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Engineer I, Mechanical",
-  "url": "https://jobs.ashbyhq.com/shield/e058b36d-43a2-4a80-8df1-5034e40b53bb"
+  "url": "https://jobs.ashbyhq.com/shield/e058b36d-43a2-4a80-8df1-5034e40b53bb",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|engineer i mechanical r6302 new grad": {
   "company": "Shield AI",
@@ -6919,7 +7487,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Engineer I, Mechanical (R6302) - New Grad",
-  "url": "https://jobs.ashbyhq.com/shield/35306be5-82af-4251-8e6a-36d686d09ae8"
+  "url": "https://jobs.ashbyhq.com/shield/35306be5-82af-4251-8e6a-36d686d09ae8",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|engineer i pcb new grad r6065": {
   "company": "Shield AI",
@@ -6943,7 +7513,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Engineer I, PCB - New Grad (R6065)",
-  "url": "https://jobs.ashbyhq.com/shield/6ef12308-4d4e-4dc9-859b-0e1f0f2ba4a7"
+  "url": "https://jobs.ashbyhq.com/shield/6ef12308-4d4e-4dc9-859b-0e1f0f2ba4a7",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|engineer i quality r5976": {
   "company": "Shield AI",
@@ -6967,7 +7539,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Engineer I, Quality (R5976)",
-  "url": "https://jobs.ashbyhq.com/shield/dd6f21a8-c591-4c14-8d49-16e1c09d6a27"
+  "url": "https://jobs.ashbyhq.com/shield/dd6f21a8-c591-4c14-8d49-16e1c09d6a27",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|engineer i software autonomous pilot integration new grad 6125": {
   "company": "Shield AI",
@@ -6992,7 +7566,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Engineer I, Software - Autonomous Pilot Integration - New Grad - 6125",
-  "url": "https://jobs.ashbyhq.com/shield/29917792-e504-4cb5-9e70-9d74212d3b1f"
+  "url": "https://jobs.ashbyhq.com/shield/29917792-e504-4cb5-9e70-9d74212d3b1f",
+  "visa": "clearance",
+  "visa_read": true
  },
  "shield ai|engineer i software autonomy capabilities new grad 6129": {
   "company": "Shield AI",
@@ -7017,7 +7593,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Engineer I, Software - Autonomy Capabilities - New Grad - 6129",
-  "url": "https://jobs.ashbyhq.com/shield/955d48ad-9380-4621-91f4-51f3f093ac10"
+  "url": "https://jobs.ashbyhq.com/shield/955d48ad-9380-4621-91f4-51f3f093ac10",
+  "visa": "clearance",
+  "visa_read": true
  },
  "shield ai|engineer i software integration new grad 6214": {
   "company": "Shield AI",
@@ -7041,7 +7619,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Engineer I, Software Integration - New Grad - 6214",
-  "url": "https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b252"
+  "url": "https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b252",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|engineer i software new grad 6531": {
   "company": "Shield AI",
@@ -7066,7 +7646,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Engineer I, Software - New Grad - 6531",
-  "url": "https://jobs.ashbyhq.com/shield/7e0ae8a3-4872-431c-a04a-2f2b8988b527"
+  "url": "https://jobs.ashbyhq.com/shield/7e0ae8a3-4872-431c-a04a-2f2b8988b527",
+  "visa": "clearance",
+  "visa_read": true
  },
  "shield ai|engineer i software test and automation new grad 6218": {
   "company": "Shield AI",
@@ -7091,7 +7673,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Engineer I, Software Test and Automation - New Grad - 6218",
-  "url": "https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d"
+  "url": "https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|engineer i structural analysis r5164": {
   "company": "Shield AI",
@@ -7115,7 +7699,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Engineer I, Structural Analysis (R5164)",
-  "url": "https://jobs.ashbyhq.com/shield/c2302c64-26bc-4646-bd9b-2168995bf2fc"
+  "url": "https://jobs.ashbyhq.com/shield/c2302c64-26bc-4646-bd9b-2168995bf2fc",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|engineer ii integration new grad 6202": {
   "company": "Shield AI",
@@ -7139,7 +7725,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Engineer II, Integration - New Grad - 6202",
-  "url": "https://jobs.ashbyhq.com/shield/1ecb2a62-28a4-405b-86cd-7a889996e989"
+  "url": "https://jobs.ashbyhq.com/shield/1ecb2a62-28a4-405b-86cd-7a889996e989",
+  "visa": "clearance",
+  "visa_read": true
  },
  "shield ai|engineer ii software autonomous pilot integration new grad 6127": {
   "company": "Shield AI",
@@ -7164,7 +7752,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Engineer II, Software - Autonomous Pilot Integration - New Grad - 6127",
-  "url": "https://jobs.ashbyhq.com/shield/a97fe80e-3ff6-427c-8789-2a7480326bc3"
+  "url": "https://jobs.ashbyhq.com/shield/a97fe80e-3ff6-427c-8789-2a7480326bc3",
+  "visa": "clearance",
+  "visa_read": true
  },
  "shield ai|engineer ii software autonomy capabilities new grad 6131": {
   "company": "Shield AI",
@@ -7190,7 +7780,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Engineer II, Software - Autonomy Capabilities - New Grad - 6131",
-  "url": "https://jobs.ashbyhq.com/shield/24de5a65-86ce-4269-ad26-0a3e85b42eec"
+  "url": "https://jobs.ashbyhq.com/shield/24de5a65-86ce-4269-ad26-0a3e85b42eec",
+  "visa": "clearance",
+  "visa_read": true
  },
  "shield ai|engineer ii software ground control station full stack new grad 6140": {
   "company": "Shield AI",
@@ -7215,7 +7807,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Engineer II, Software - Ground Control Station - Full Stack - New Grad - 6140",
-  "url": "https://jobs.ashbyhq.com/shield/e7cb113f-9656-452c-a214-40241dfc04b0"
+  "url": "https://jobs.ashbyhq.com/shield/e7cb113f-9656-452c-a214-40241dfc04b0",
+  "visa": "clearance",
+  "visa_read": true
  },
  "shield ai|engineer ii software perception sd dc bos new grad 6139": {
   "company": "Shield AI",
@@ -7241,7 +7835,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Engineer II, Software - Perception (SD/DC/Bos) - New Grad - 6139",
-  "url": "https://jobs.ashbyhq.com/shield/2aa92f37-7e2f-4c12-9f2c-1316e1a743a7"
+  "url": "https://jobs.ashbyhq.com/shield/2aa92f37-7e2f-4c12-9f2c-1316e1a743a7",
+  "visa": "clearance",
+  "visa_read": true
  },
  "shield ai|ewis harness design engineer i new grad": {
   "company": "Shield AI",
@@ -7265,7 +7861,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "EWIS Harness Design - Engineer I - New Grad",
-  "url": "https://jobs.ashbyhq.com/shield/a0ea5b02-79ed-48e8-b2a6-e31443dd5411"
+  "url": "https://jobs.ashbyhq.com/shield/a0ea5b02-79ed-48e8-b2a6-e31443dd5411",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|june 2027 co op component engineer 5955": {
   "company": "Shield AI",
@@ -7289,7 +7887,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "June 2027 Co-Op - Component Engineer - 5955",
-  "url": "https://jobs.ashbyhq.com/shield/0591cbb2-aa91-4421-8746-6074b0c7e5e7"
+  "url": "https://jobs.ashbyhq.com/shield/0591cbb2-aa91-4421-8746-6074b0c7e5e7",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|june 2027 co op electrical engineering inter": {
   "company": "Shield AI",
@@ -7313,7 +7913,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "June 2027 Co-Op - Electrical Engineering Inter",
-  "url": "https://jobs.ashbyhq.com/shield/e7d4bfb2-db9c-47ae-a5d0-8c9ce6a702d0"
+  "url": "https://jobs.ashbyhq.com/shield/e7d4bfb2-db9c-47ae-a5d0-8c9ce6a702d0",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|june 2027 co op software engineer intern": {
   "company": "Shield AI",
@@ -7337,7 +7939,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "June 2027 Co-Op - Software Engineer Intern",
-  "url": "https://jobs.ashbyhq.com/shield/a28e047a-ee12-452c-883b-ecd995d1b6b2"
+  "url": "https://jobs.ashbyhq.com/shield/a28e047a-ee12-452c-883b-ecd995d1b6b2",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|junior 3d graphics software engineer ks": {
   "company": "Shield AI",
@@ -7361,7 +7965,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Junior 3D Graphics Software Engineer - KS",
-  "url": "https://jobs.ashbyhq.com/shield/bc09cfab-c16d-4996-9a75-f61a509f077a"
+  "url": "https://jobs.ashbyhq.com/shield/bc09cfab-c16d-4996-9a75-f61a509f077a",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|mechanical engineer i hardware test 6301": {
   "company": "Shield AI",
@@ -7385,7 +7991,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Mechanical Engineer I, Hardware Test - 6301",
-  "url": "https://jobs.ashbyhq.com/shield/8e4c450e-a3f3-413c-94af-f91478519530"
+  "url": "https://jobs.ashbyhq.com/shield/8e4c450e-a3f3-413c-94af-f91478519530",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|perception engineer multimodal embodied ai": {
   "company": "Shield AI",
@@ -7409,7 +8017,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Perception Engineer - Multimodal & Embodied AI",
-  "url": "https://jobs.ashbyhq.com/shield/99726ac8-75b2-4719-b0ea-e470cda3148b/application?embed=true"
+  "url": "https://jobs.ashbyhq.com/shield/99726ac8-75b2-4719-b0ea-e470cda3148b/application?embed=true",
+  "visa": null,
+  "visa_read": false
  },
  "shield ai|power electronics electrical engineer i": {
   "company": "Shield AI",
@@ -7433,7 +8043,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Power Electronics - Electrical Engineer I",
-  "url": "https://jobs.ashbyhq.com/shield/1b197484-45f1-4dc4-b72e-cccf3f5b5fcc"
+  "url": "https://jobs.ashbyhq.com/shield/1b197484-45f1-4dc4-b72e-cccf3f5b5fcc",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|rf engineer i new grad r6108": {
   "company": "Shield AI",
@@ -7457,7 +8069,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "RF Engineer I - New Grad (R6108)",
-  "url": "https://jobs.ashbyhq.com/shield/076e1129-ec52-4ee7-9219-dabb0541dd17"
+  "url": "https://jobs.ashbyhq.com/shield/076e1129-ec52-4ee7-9219-dabb0541dd17",
+  "visa": "clearance",
+  "visa_read": true
  },
  "shield ai|software development engineer new graduate": {
   "company": "Shield AI",
@@ -7483,7 +8097,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Software Development Engineer - New Graduate",
-  "url": "https://jobs.ashbyhq.com/shield/c0735824-2b3c-46a2-a888-99e7376a9606"
+  "url": "https://jobs.ashbyhq.com/shield/c0735824-2b3c-46a2-a888-99e7376a9606",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|software engineer i hardware test 6647": {
   "company": "Shield AI",
@@ -7507,7 +8123,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Software Engineer I, Hardware Test - 6647",
-  "url": "https://jobs.ashbyhq.com/shield/f4f24ca8-3345-4078-bdfb-f4da4dbd30cc"
+  "url": "https://jobs.ashbyhq.com/shield/f4f24ca8-3345-4078-bdfb-f4da4dbd30cc",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|structures mechanical test co op january 2027 co op": {
   "company": "Shield AI",
@@ -7531,7 +8149,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Structures / Mechanical Test Co-op - January 2027 Co-op",
-  "url": "https://jobs.ashbyhq.com/shield/ebdcc6cf-04da-47a7-971d-17e43f64c37c"
+  "url": "https://jobs.ashbyhq.com/shield/ebdcc6cf-04da-47a7-971d-17e43f64c37c",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|summer 2027 advanced manufacturing engineering intern": {
   "company": "Shield AI",
@@ -7556,7 +8176,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Summer 2027 - Advanced Manufacturing Engineering Intern",
-  "url": "https://jobs.ashbyhq.com/shield/043c739e-ff80-4faa-b2be-5d1e96768dfa"
+  "url": "https://jobs.ashbyhq.com/shield/043c739e-ff80-4faa-b2be-5d1e96768dfa",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|summer 2027 electrical engineering intern": {
   "company": "Shield AI",
@@ -7580,7 +8202,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Summer 2027 - Electrical Engineering Intern",
-  "url": "https://jobs.ashbyhq.com/shield/c546e532-4378-41d3-8ef3-4861cc3427e6"
+  "url": "https://jobs.ashbyhq.com/shield/c546e532-4378-41d3-8ef3-4861cc3427e6",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|summer 2027 mechanical engineering intern": {
   "company": "Shield AI",
@@ -7604,7 +8228,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Summer 2027 - Mechanical Engineering Intern",
-  "url": "https://jobs.ashbyhq.com/shield/38ba128e-815b-4a14-b4d2-446ffc190a33"
+  "url": "https://jobs.ashbyhq.com/shield/38ba128e-815b-4a14-b4d2-446ffc190a33",
+  "visa": null,
+  "visa_read": true
  },
  "shield ai|summer 2027 software engineer intern": {
   "company": "Shield AI",
@@ -7631,7 +8257,9 @@
   "scope": "robotics",
   "source": "ashby:shield",
   "title": "Summer 2027 - Software Engineer Intern",
-  "url": "https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a"
+  "url": "https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a",
+  "visa": null,
+  "visa_read": true
  },
  "simbe robotics|computer vision applied ai intern summer 2027": {
   "company": "Simbe Robotics",
@@ -7656,7 +8284,9 @@
   "scope": "robotics",
   "source": "lever:SimbeRobotics",
   "title": "Computer Vision / Applied AI Intern - Summer 2027",
-  "url": "https://jobs.lever.co/SimbeRobotics/d8e862ca-212d-4a88-af74-de400b0c6bf8"
+  "url": "https://jobs.lever.co/SimbeRobotics/d8e862ca-212d-4a88-af74-de400b0c6bf8",
+  "visa": null,
+  "visa_read": true
  },
  "simbe robotics|data analytics data science intern summer 2027": {
   "company": "Simbe Robotics",
@@ -7681,7 +8311,9 @@
   "scope": "robotics",
   "source": "lever:SimbeRobotics",
   "title": "Data Analytics & Data Science Intern - Summer 2027",
-  "url": "https://jobs.lever.co/SimbeRobotics/96ee45fb-f094-4751-a43d-3e376f32667f"
+  "url": "https://jobs.lever.co/SimbeRobotics/96ee45fb-f094-4751-a43d-3e376f32667f",
+  "visa": null,
+  "visa_read": true
  },
  "simbe robotics|hardware mechanical engineering intern summer 2027": {
   "company": "Simbe Robotics",
@@ -7705,7 +8337,9 @@
   "scope": "robotics",
   "source": "lever:SimbeRobotics",
   "title": "Hardware / Mechanical Engineering Intern - Summer 2027",
-  "url": "https://jobs.lever.co/SimbeRobotics/715377a7-1dc0-41b9-8146-ac2d2d752ca3"
+  "url": "https://jobs.lever.co/SimbeRobotics/715377a7-1dc0-41b9-8146-ac2d2d752ca3",
+  "visa": null,
+  "visa_read": true
  },
  "simbe robotics|robot software engineer intern summer 2027": {
   "company": "Simbe Robotics",
@@ -7730,7 +8364,9 @@
   "scope": "robotics",
   "source": "lever:SimbeRobotics",
   "title": "Robot Software Engineer Intern - Summer 2027",
-  "url": "https://jobs.lever.co/SimbeRobotics/d91f42b9-50b8-4b5f-8daf-00281d7dd61c"
+  "url": "https://jobs.lever.co/SimbeRobotics/d91f42b9-50b8-4b5f-8daf-00281d7dd61c",
+  "visa": null,
+  "visa_read": true
  },
  "skild ai|junior it support engineer": {
   "company": "Skild AI",
@@ -7754,7 +8390,9 @@
   "scope": "robotics",
   "source": "greenhouse:skildai-careers",
   "title": "Junior IT Support Engineer",
-  "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5464102008"
+  "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5464102008",
+  "visa": null,
+  "visa_read": true
  },
  "skydio|autonomy engineer intern 2027": {
   "company": "Skydio",
@@ -7778,7 +8416,9 @@
   "scope": "robotics",
   "source": "ashby:skydio",
   "title": "Autonomy Engineer Intern, 2027",
-  "url": "https://jobs.ashbyhq.com/skydio/d39c46ce-a4e9-45d2-99bf-17e3b7dac34b"
+  "url": "https://jobs.ashbyhq.com/skydio/d39c46ce-a4e9-45d2-99bf-17e3b7dac34b",
+  "visa": null,
+  "visa_read": true
  },
  "skydio|autonomy engineer intern autonomy infrastructure systems and tools 2027 hq": {
   "company": "Skydio",
@@ -7802,7 +8442,9 @@
   "scope": "robotics",
   "source": "ashby:skydio",
   "title": "Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ)",
-  "url": "https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb"
+  "url": "https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb",
+  "visa": null,
+  "visa_read": true
  },
  "skydio|autonomy engineer intern computer vision deep learning 2027": {
   "company": "Skydio",
@@ -7826,7 +8468,9 @@
   "scope": "robotics",
   "source": "ashby:skydio",
   "title": "Autonomy Engineer Intern, Computer Vision / Deep Learning, 2027",
-  "url": "https://jobs.ashbyhq.com/skydio/ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9"
+  "url": "https://jobs.ashbyhq.com/skydio/ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9",
+  "visa": null,
+  "visa_read": true
  },
  "skydio|autonomy engineer intern reinforcement learning 2027 zurich": {
   "company": "Skydio",
@@ -7850,7 +8494,9 @@
   "scope": "robotics",
   "source": "ashby:skydio",
   "title": "Autonomy Engineer Intern, Reinforcement Learning, 2027 (Zurich)",
-  "url": "https://jobs.ashbyhq.com/skydio/bdf927bf-8ec0-4bf4-9145-8211db836b6a"
+  "url": "https://jobs.ashbyhq.com/skydio/bdf927bf-8ec0-4bf4-9145-8211db836b6a",
+  "visa": null,
+  "visa_read": true
  },
  "skydio|autonomy engineer intern simulation robotics 2027 zurich": {
   "company": "Skydio",
@@ -7874,7 +8520,9 @@
   "scope": "robotics",
   "source": "ashby:skydio",
   "title": "Autonomy Engineer Intern, Simulation & Robotics, 2027 (Zurich)",
-  "url": "https://jobs.ashbyhq.com/skydio/05f020b1-9023-49c5-bac4-42dbd8552d3a"
+  "url": "https://jobs.ashbyhq.com/skydio/05f020b1-9023-49c5-bac4-42dbd8552d3a",
+  "visa": null,
+  "visa_read": true
  },
  "skydio|camera systems engineering intern summer 2027": {
   "company": "Skydio",
@@ -7898,7 +8546,9 @@
   "scope": "robotics",
   "source": "ashby:skydio",
   "title": "Camera Systems Engineering Intern - Summer 2027",
-  "url": "https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52"
+  "url": "https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52",
+  "visa": null,
+  "visa_read": true
  },
  "skydio|electrical engineer intern": {
   "company": "Skydio",
@@ -7922,7 +8572,9 @@
   "scope": "robotics",
   "source": "ashby:skydio",
   "title": "Electrical Engineer Intern",
-  "url": "https://jobs.ashbyhq.com/skydio/57336f0f-a8ed-4ede-b6da-d399e5335fe4"
+  "url": "https://jobs.ashbyhq.com/skydio/57336f0f-a8ed-4ede-b6da-d399e5335fe4",
+  "visa": null,
+  "visa_read": true
  },
  "skydio|embedded software engineer intern fall 2027": {
   "company": "Skydio",
@@ -7946,7 +8598,9 @@
   "scope": "robotics",
   "source": "ashby:skydio",
   "title": "Embedded Software Engineer Intern - Fall 2027",
-  "url": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260"
+  "url": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260",
+  "visa": null,
+  "visa_read": true
  },
  "skydio|frontend software engineer intern": {
   "company": "Skydio",
@@ -7970,7 +8624,9 @@
   "scope": "robotics",
   "source": "ashby:skydio",
   "title": "Frontend Software Engineer Intern",
-  "url": "https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd"
+  "url": "https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd",
+  "visa": null,
+  "visa_read": true
  },
  "skydio|hardware in loop hil software engineer intern winter 2027": {
   "company": "Skydio",
@@ -7994,7 +8650,9 @@
   "scope": "robotics",
   "source": "ashby:skydio",
   "title": "Hardware In Loop (HIL) Software Engineer Intern - Winter 2027",
-  "url": "https://jobs.ashbyhq.com/skydio/add7fd86-78e6-483e-98cd-cdfc1029fded"
+  "url": "https://jobs.ashbyhq.com/skydio/add7fd86-78e6-483e-98cd-cdfc1029fded",
+  "visa": null,
+  "visa_read": true
  },
  "skydio|manufacturing intern summer 2027": {
   "company": "Skydio",
@@ -8018,7 +8676,9 @@
   "scope": "robotics",
   "source": "ashby:skydio",
   "title": "Manufacturing Intern - Summer 2027",
-  "url": "https://jobs.ashbyhq.com/skydio/8f4f62b0-a2ea-498d-b78f-6f661b724a3c"
+  "url": "https://jobs.ashbyhq.com/skydio/8f4f62b0-a2ea-498d-b78f-6f661b724a3c",
+  "visa": null,
+  "visa_read": true
  },
  "skydio|middleware software engineer intern summer 2027": {
   "company": "Skydio",
@@ -8042,7 +8702,9 @@
   "scope": "robotics",
   "source": "ashby:skydio",
   "title": "Middleware Software Engineer Intern - Summer 2027",
-  "url": "https://jobs.ashbyhq.com/skydio/c85af510-9fe4-4167-a914-c3ab344bef03"
+  "url": "https://jobs.ashbyhq.com/skydio/c85af510-9fe4-4167-a914-c3ab344bef03",
+  "visa": null,
+  "visa_read": true
  },
  "skydio|mobile software engineer intern summer 2027": {
   "company": "Skydio",
@@ -8066,7 +8728,9 @@
   "scope": "robotics",
   "source": "ashby:skydio",
   "title": "Mobile Software Engineer Intern - Summer 2027",
-  "url": "https://jobs.ashbyhq.com/skydio/8a237302-3fe8-4403-b32b-7690f333ba52"
+  "url": "https://jobs.ashbyhq.com/skydio/8a237302-3fe8-4403-b32b-7690f333ba52",
+  "visa": null,
+  "visa_read": true
  },
  "skydio|phd autonomy engineer intern 2027": {
   "company": "Skydio",
@@ -8090,7 +8754,9 @@
   "scope": "robotics",
   "source": "ashby:skydio",
   "title": "PhD Autonomy Engineer Intern, 2027",
-  "url": "https://jobs.ashbyhq.com/skydio/fe26fdf8-15b2-44e6-8e43-ace13431453c"
+  "url": "https://jobs.ashbyhq.com/skydio/fe26fdf8-15b2-44e6-8e43-ace13431453c",
+  "visa": null,
+  "visa_read": true
  },
  "skydio|phd autonomy engineer intern deep learning computer vision 2027": {
   "company": "Skydio",
@@ -8114,7 +8780,9 @@
   "scope": "robotics",
   "source": "ashby:skydio",
   "title": "PhD Autonomy Engineer Intern - Deep Learning / Computer Vision, 2027",
-  "url": "https://jobs.ashbyhq.com/skydio/f1a72f5b-6157-47c1-8de9-379a32c7419f"
+  "url": "https://jobs.ashbyhq.com/skydio/f1a72f5b-6157-47c1-8de9-379a32c7419f",
+  "visa": null,
+  "visa_read": true
  },
  "skydio|process engineering intern summer 2027": {
   "company": "Skydio",
@@ -8138,7 +8806,9 @@
   "scope": "robotics",
   "source": "ashby:skydio",
   "title": "Process Engineering Intern - Summer 2027",
-  "url": "https://jobs.ashbyhq.com/skydio/6e76d5fa-981e-4986-955b-602aa6ddcb1b"
+  "url": "https://jobs.ashbyhq.com/skydio/6e76d5fa-981e-4986-955b-602aa6ddcb1b",
+  "visa": null,
+  "visa_read": true
  },
  "skydio|product design engineer early career": {
   "company": "Skydio",
@@ -8162,7 +8832,9 @@
   "scope": "robotics",
   "source": "ashby:skydio",
   "title": "Product Design Engineer (Early Career)",
-  "url": "https://jobs.ashbyhq.com/skydio/ba62805c-ebe7-4b99-85af-f58c807b4dd1"
+  "url": "https://jobs.ashbyhq.com/skydio/ba62805c-ebe7-4b99-85af-f58c807b4dd1",
+  "visa": null,
+  "visa_read": true
  },
  "skydio|product design engineer intern": {
   "company": "Skydio",
@@ -8186,7 +8858,9 @@
   "scope": "robotics",
   "source": "ashby:skydio",
   "title": "Product Design Engineer Intern",
-  "url": "https://jobs.ashbyhq.com/skydio/e541e878-567c-4c03-add8-baf19c63418f"
+  "url": "https://jobs.ashbyhq.com/skydio/e541e878-567c-4c03-add8-baf19c63418f",
+  "visa": null,
+  "visa_read": true
  },
  "skydio|software engineer intern summer 2027": {
   "company": "Skydio",
@@ -8210,7 +8884,9 @@
   "scope": "robotics",
   "source": "ashby:skydio",
   "title": "Software Engineer Intern - Summer 2027",
-  "url": "https://jobs.ashbyhq.com/skydio/79fdda46-4ff5-42c7-b208-55f2084cdb8c"
+  "url": "https://jobs.ashbyhq.com/skydio/79fdda46-4ff5-42c7-b208-55f2084cdb8c",
+  "visa": null,
+  "visa_read": true
  },
  "skydio|systems engineering intern": {
   "company": "Skydio",
@@ -8234,7 +8910,9 @@
   "scope": "robotics",
   "source": "ashby:skydio",
   "title": "Systems Engineering Intern",
-  "url": "https://jobs.ashbyhq.com/skydio/33f1f123-8cec-4e6a-b125-e8831603a62a"
+  "url": "https://jobs.ashbyhq.com/skydio/33f1f123-8cec-4e6a-b125-e8831603a62a",
+  "visa": null,
+  "visa_read": true
  },
  "skydio|wireless hardware engineer intern summer 2027": {
   "company": "Skydio",
@@ -8258,7 +8936,9 @@
   "scope": "robotics",
   "source": "ashby:skydio",
   "title": "Wireless Hardware Engineer Intern - Summer 2027",
-  "url": "https://jobs.ashbyhq.com/skydio/1ac972b1-8094-4765-8869-63e1c4d50dea"
+  "url": "https://jobs.ashbyhq.com/skydio/1ac972b1-8094-4765-8869-63e1c4d50dea",
+  "visa": null,
+  "visa_read": true
  },
  "skydio|wireless software engineer intern summer 2027": {
   "company": "Skydio",
@@ -8282,7 +8962,9 @@
   "scope": "robotics",
   "source": "ashby:skydio",
   "title": "Wireless Software Engineer Intern - Summer 2027",
-  "url": "https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639"
+  "url": "https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639",
+  "visa": null,
+  "visa_read": true
  },
  "sorting robotics|robotics engineer co op intern": {
   "company": "Sorting Robotics",
@@ -8306,7 +8988,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Robotics Engineer Co-op Intern",
-  "url": "https://apply.workable.com/sorting-robotics/j/05B01A3981/apply"
+  "url": "https://apply.workable.com/sorting-robotics/j/05B01A3981/apply",
+  "visa": null,
+  "visa_read": false
  },
  "stackav|research intern phd autonomy": {
   "company": "StackAV",
@@ -8332,7 +9016,9 @@
   "scope": "robotics",
   "source": "greenhouse:stackav",
   "title": "Research Intern (PhD), Autonomy",
-  "url": "https://job-boards.greenhouse.io/stackav/jobs/5287594007"
+  "url": "https://job-boards.greenhouse.io/stackav/jobs/5287594007",
+  "visa": "us_person",
+  "visa_read": true
  },
  "studyfetch|robotics intern learning kits curriculum": {
   "company": "StudyFetch",
@@ -8356,7 +9042,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robotics Intern - Learning Kits & Curriculum",
-  "url": "https://ats.rippling.com/studyfetch/jobs/2ba84837-7cb6-4278-bd58-ad554ee0b8f5"
+  "url": "https://ats.rippling.com/studyfetch/jobs/2ba84837-7cb6-4278-bd58-ad554ee0b8f5",
+  "visa": null,
+  "visa_read": false
  },
  "sunday robotics|memory developer": {
   "company": "Sunday Robotics",
@@ -8380,7 +9068,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Memory Developer",
-  "url": "https://jobs.ashbyhq.com/sunday/f92adbe3-da24-4edd-8599-4f60dec7bd5f/application?embed=true"
+  "url": "https://jobs.ashbyhq.com/sunday/f92adbe3-da24-4edd-8599-4f60dec7bd5f/application?embed=true",
+  "visa": null,
+  "visa_read": false
  },
  "sunday robotics|memory developer in house pm shift": {
   "company": "Sunday Robotics",
@@ -8404,7 +9094,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Memory Developer - In-house - PM Shift",
-  "url": "https://jobs.ashbyhq.com/sunday/41d7bd17-a739-46a5-8d5f-e8c85daa541d/application?embed=true"
+  "url": "https://jobs.ashbyhq.com/sunday/41d7bd17-a739-46a5-8d5f-e8c85daa541d/application?embed=true",
+  "visa": null,
+  "visa_read": false
  },
  "swarm aero|software engineer real time systems early career": {
   "company": "Swarm Aero",
@@ -8428,7 +9120,9 @@
   "scope": "robotics",
   "source": "ashby:swarmaero",
   "title": "Software Engineer, Real-Time Systems (Early Career)",
-  "url": "https://jobs.ashbyhq.com/swarmaero/7d3783c5-f98c-4def-8c33-6de907aab30e"
+  "url": "https://jobs.ashbyhq.com/swarmaero/7d3783c5-f98c-4def-8c33-6de907aab30e",
+  "visa": "us_person",
+  "visa_read": true
  },
  "symbotic|applied scientist routing": {
   "company": "Symbotic",
@@ -8452,7 +9146,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Applied Scientist - Routing",
-  "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/PhD-Applied-Scientist--Routing_R7966"
+  "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/PhD-Applied-Scientist--Routing_R7966",
+  "visa": null,
+  "visa_read": false
  },
  "symbotic|hardware engineer": {
   "company": "Symbotic",
@@ -8476,7 +9172,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Hardware Engineer",
-  "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R7976"
+  "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R7976",
+  "visa": null,
+  "visa_read": false
  },
  "symbotic|hardware engineer intern hardware engineering": {
   "company": "Symbotic",
@@ -8500,7 +9198,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Hardware Engineer Intern - Hardware Engineering",
-  "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R8101"
+  "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R8101",
+  "visa": null,
+  "visa_read": false
  },
  "symbotic|robot perception": {
   "company": "Symbotic",
@@ -8524,7 +9224,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Robot Perception",
-  "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robot-Perception_R7964"
+  "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robot-Perception_R7964",
+  "visa": null,
+  "visa_read": false
  },
  "symbotic|robotics controls engineer new grad": {
   "company": "Symbotic",
@@ -8548,7 +9250,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Robotics Controls Engineer New Grad",
-  "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807"
+  "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807",
+  "visa": null,
+  "visa_read": true
  },
  "terranova|controls robotics intern": {
   "company": "Terranova",
@@ -8572,7 +9276,9 @@
   "scope": "title",
   "source": "ashby:terranova",
   "title": "Controls/Robotics Intern",
-  "url": "https://jobs.ashbyhq.com/Terranova/58b4f28b-80eb-449a-ad41-63469edb8c6d"
+  "url": "https://jobs.ashbyhq.com/Terranova/58b4f28b-80eb-449a-ad41-63469edb8c6d",
+  "visa": null,
+  "visa_read": true
  },
  "terranova|controls robotics intern summer 2027": {
   "company": "Terranova",
@@ -8596,7 +9302,9 @@
   "scope": "title",
   "source": "ashby:terranova",
   "title": "Controls/Robotics Intern - Summer 2027",
-  "url": "https://jobs.ashbyhq.com/Terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656"
+  "url": "https://jobs.ashbyhq.com/Terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656",
+  "visa": null,
+  "visa_read": true
  },
  "tesla|data engineer intern fleet data self driving": {
   "company": "Tesla",
@@ -8620,7 +9328,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Data Engineer Intern - Fleet Data, Self-Driving",
-  "url": "https://www.tesla.com/careers/search/job/293527"
+  "url": "https://www.tesla.com/careers/search/job/293527",
+  "visa": null,
+  "visa_read": false
  },
  "tesla|robotics audio dsp engineer intern": {
   "company": "Tesla",
@@ -8644,7 +9354,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robotics Audio DSP Engineer Intern",
-  "url": "https://www.tesla.com/careers/search/job/291227"
+  "url": "https://www.tesla.com/careers/search/job/291227",
+  "visa": null,
+  "visa_read": false
  },
  "tesla|robotics electronic design engineer intern": {
   "company": "Tesla",
@@ -8668,7 +9380,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robotics Electronic Design Engineer Intern",
-  "url": "https://www.tesla.com/careers/search/job/291226"
+  "url": "https://www.tesla.com/careers/search/job/291226",
+  "visa": null,
+  "visa_read": false
  },
  "tesla|software engineer intern robotaxi": {
   "company": "Tesla",
@@ -8692,7 +9406,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Software Engineer Intern - Robotaxi",
-  "url": "https://www.tesla.com/careers/search/job/291830"
+  "url": "https://www.tesla.com/careers/search/job/291830",
+  "visa": null,
+  "visa_read": false
  },
  "tesla|software engineer intern robotaxi experience": {
   "company": "Tesla",
@@ -8716,7 +9432,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Software Engineer Intern - Robotaxi Experience",
-  "url": "https://www.tesla.com/careers/search/job/293427"
+  "url": "https://www.tesla.com/careers/search/job/293427",
+  "visa": null,
+  "visa_read": false
  },
  "the allen institute for ai|research intern robotics": {
   "company": "The Allen Institute for AI",
@@ -8740,7 +9458,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Research Intern - Robotics",
-  "url": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8293641"
+  "url": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8293641",
+  "visa": null,
+  "visa_read": false
  },
  "torc robotics|application integration engineer 1": {
   "company": "Torc Robotics",
@@ -8764,7 +9484,9 @@
   "scope": "robotics",
   "source": "greenhouse:torcrobotics",
   "title": "Application Integration Engineer 1",
-  "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8924000002"
+  "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8924000002",
+  "visa": null,
+  "visa_read": true
  },
  "toyota research institute|automated driving advanced development intern machine learning research": {
   "company": "Toyota Research Institute",
@@ -8788,7 +9510,9 @@
   "scope": "title",
   "source": "lever:tri",
   "title": "Automated Driving Advanced Development Intern, Machine Learning Research",
-  "url": "https://jobs.lever.co/tri/da4b4832-36e7-4703-9841-c319efd6d495"
+  "url": "https://jobs.lever.co/tri/da4b4832-36e7-4703-9841-c319efd6d495",
+  "visa": null,
+  "visa_read": true
  },
  "toyota research institute|automated driving advanced development intern machine learning research explainable ai": {
   "company": "Toyota Research Institute",
@@ -8812,7 +9536,9 @@
   "scope": "title",
   "source": "lever:tri",
   "title": "Automated Driving Advanced Development Intern, Machine Learning Research (Explainable AI)",
-  "url": "https://jobs.lever.co/tri/e7cc38d2-2b08-4349-b322-4d56cac9fb1b"
+  "url": "https://jobs.lever.co/tri/e7cc38d2-2b08-4349-b322-4d56cac9fb1b",
+  "visa": null,
+  "visa_read": true
  },
  "toyota research institute|automated driving advanced development intern ml research": {
   "company": "Toyota Research Institute",
@@ -8836,7 +9562,9 @@
   "scope": "title",
   "source": "lever:tri",
   "title": "Automated Driving Advanced Development Intern, ML Research",
-  "url": "https://jobs.lever.co/tri/9c48b236-e6ad-4b97-9380-c675e5432415"
+  "url": "https://jobs.lever.co/tri/9c48b236-e6ad-4b97-9380-c675e5432415",
+  "visa": null,
+  "visa_read": true
  },
  "toyota research institute|human interactive driving research intern learning based control for safe autonomous driving": {
   "company": "Toyota Research Institute",
@@ -8860,7 +9588,9 @@
   "scope": "title",
   "source": "lever:tri",
   "title": "Human Interactive Driving Research Intern, Learning-Based Control for Safe Autonomous Driving",
-  "url": "https://jobs.lever.co/tri/e67d9f3e-f731-4f66-ab87-bdc45fe45d88"
+  "url": "https://jobs.lever.co/tri/e67d9f3e-f731-4f66-ab87-bdc45fe45d88",
+  "visa": null,
+  "visa_read": true
  },
  "toyota research institute|robotics intern agentic robotics": {
   "company": "Toyota Research Institute",
@@ -8884,7 +9614,9 @@
   "scope": "title",
   "source": "lever:tri",
   "title": "Robotics Intern, Agentic Robotics",
-  "url": "https://jobs.lever.co/tri/7f676d3c-6a86-4b00-a9fd-c1009035fe49"
+  "url": "https://jobs.lever.co/tri/7f676d3c-6a86-4b00-a9fd-c1009035fe49",
+  "visa": null,
+  "visa_read": true
  },
  "toyota research institute|robotics intern continual adaptation for robotics": {
   "company": "Toyota Research Institute",
@@ -8908,7 +9640,9 @@
   "scope": "title",
   "source": "lever:tri",
   "title": "Robotics Intern, Continual Adaptation for Robotics",
-  "url": "https://jobs.lever.co/tri/6c9002a1-6ed1-42b7-829c-5ba6661446ac"
+  "url": "https://jobs.lever.co/tri/6c9002a1-6ed1-42b7-829c-5ba6661446ac",
+  "visa": null,
+  "visa_read": true
  },
  "toyota research institute|robotics intern generalist robot learning grl": {
   "company": "Toyota Research Institute",
@@ -8932,7 +9666,9 @@
   "scope": "title",
   "source": "lever:tri",
   "title": "Robotics Intern, Generalist Robot Learning (GRL)",
-  "url": "https://jobs.lever.co/tri/4cac9569-cc90-4dcd-96b8-d9777c35c943"
+  "url": "https://jobs.lever.co/tri/4cac9569-cc90-4dcd-96b8-d9777c35c943",
+  "visa": null,
+  "visa_read": true
  },
  "toyota research institute|robotics intern human aware interactions and learning": {
   "company": "Toyota Research Institute",
@@ -8956,7 +9692,9 @@
   "scope": "title",
   "source": "lever:tri",
   "title": "Robotics Intern, Human Aware Interactions and Learning",
-  "url": "https://jobs.lever.co/tri/71e99c38-aa29-4414-956d-cc526644b9b7"
+  "url": "https://jobs.lever.co/tri/71e99c38-aa29-4414-956d-cc526644b9b7",
+  "visa": null,
+  "visa_read": true
  },
  "toyota research institute|robotics intern human machine interaction research": {
   "company": "Toyota Research Institute",
@@ -8981,7 +9719,9 @@
   "scope": "title",
   "source": "lever:tri",
   "title": "Robotics Intern, Human-Machine Interaction Research",
-  "url": "https://jobs.lever.co/tri/16336213-1880-482f-87d0-b15fa4141047"
+  "url": "https://jobs.lever.co/tri/16336213-1880-482f-87d0-b15fa4141047",
+  "visa": null,
+  "visa_read": true
  },
  "toyota research institute|robotics intern manipulation": {
   "company": "Toyota Research Institute",
@@ -9005,7 +9745,9 @@
   "scope": "title",
   "source": "lever:tri",
   "title": "Robotics Intern, Manipulation",
-  "url": "https://jobs.lever.co/tri/17acdd1f-f234-4a30-a313-34be94a1adcd"
+  "url": "https://jobs.lever.co/tri/17acdd1f-f234-4a30-a313-34be94a1adcd",
+  "visa": null,
+  "visa_read": true
  },
  "toyota research institute|robotics intern mechanical engineering": {
   "company": "Toyota Research Institute",
@@ -9029,7 +9771,9 @@
   "scope": "title",
   "source": "lever:tri",
   "title": "Robotics Intern, Mechanical Engineering",
-  "url": "https://jobs.lever.co/tri/8955d154-acfc-4e6b-a68c-14f1438034c9"
+  "url": "https://jobs.lever.co/tri/8955d154-acfc-4e6b-a68c-14f1438034c9",
+  "visa": null,
+  "visa_read": true
  },
  "toyota research institute|robotics intern mobile manipulation": {
   "company": "Toyota Research Institute",
@@ -9053,7 +9797,9 @@
   "scope": "title",
   "source": "lever:tri",
   "title": "Robotics Intern, Mobile Manipulation",
-  "url": "https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72"
+  "url": "https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72",
+  "visa": null,
+  "visa_read": true
  },
  "toyota research institute|robotics intern post training and continual learning": {
   "company": "Toyota Research Institute",
@@ -9077,7 +9823,9 @@
   "scope": "title",
   "source": "lever:tri",
   "title": "Robotics Intern, Post-Training and Continual Learning",
-  "url": "https://jobs.lever.co/tri/f6541d1f-b72f-456f-829f-bf118ac10c43"
+  "url": "https://jobs.lever.co/tri/f6541d1f-b72f-456f-829f-bf118ac10c43",
+  "visa": null,
+  "visa_read": true
  },
  "toyota research institute|robotics intern spatial intelligence for robotics": {
   "company": "Toyota Research Institute",
@@ -9101,7 +9849,9 @@
   "scope": "title",
   "source": "lever:tri",
   "title": "Robotics Intern, Spatial Intelligence for Robotics",
-  "url": "https://jobs.lever.co/tri/2d65fd58-00bb-49bc-b4db-e381df1ebd1e"
+  "url": "https://jobs.lever.co/tri/2d65fd58-00bb-49bc-b4db-e381df1ebd1e",
+  "visa": null,
+  "visa_read": true
  },
  "toyota research institute|robotics intern tactile sensing": {
   "company": "Toyota Research Institute",
@@ -9125,7 +9875,9 @@
   "scope": "title",
   "source": "lever:tri",
   "title": "Robotics Intern, Tactile Sensing",
-  "url": "https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149"
+  "url": "https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149",
+  "visa": null,
+  "visa_read": true
  },
  "toyota research institute|robotics intern teleoperation and spatial computing": {
   "company": "Toyota Research Institute",
@@ -9149,7 +9901,9 @@
   "scope": "title",
   "source": "lever:tri",
   "title": "Robotics Intern, Teleoperation and Spatial Computing",
-  "url": "https://jobs.lever.co/tri/4ea8d663-1060-4c55-aede-91fd8f945871"
+  "url": "https://jobs.lever.co/tri/4ea8d663-1060-4c55-aede-91fd8f945871",
+  "visa": null,
+  "visa_read": true
  },
  "toyota research institute|robotics intern trustworthy learning under uncertainty": {
   "company": "Toyota Research Institute",
@@ -9173,7 +9927,9 @@
   "scope": "title",
   "source": "lever:tri",
   "title": "Robotics Intern, Trustworthy Learning under Uncertainty",
-  "url": "https://jobs.lever.co/tri/6f60ff79-c902-466a-912c-7ab849ce6424"
+  "url": "https://jobs.lever.co/tri/6f60ff79-c902-466a-912c-7ab849ce6424",
+  "visa": null,
+  "visa_read": true
  },
  "toyota research institute|robotics intern world foundation models": {
   "company": "Toyota Research Institute",
@@ -9197,7 +9953,9 @@
   "scope": "title",
   "source": "lever:tri",
   "title": "Robotics Intern, World Foundation Models",
-  "url": "https://jobs.lever.co/tri/016bbb58-857a-4367-b1aa-0cdc9f818478"
+  "url": "https://jobs.lever.co/tri/016bbb58-857a-4367-b1aa-0cdc9f818478",
+  "visa": null,
+  "visa_read": true
  },
  "toyota research institute|robotics intern world models multimodal sensing": {
   "company": "Toyota Research Institute",
@@ -9221,7 +9979,9 @@
   "scope": "title",
   "source": "lever:tri",
   "title": "Robotics Intern, World Models, Multimodal Sensing",
-  "url": "https://jobs.lever.co/tri/c6569529-4b6b-4229-b2c9-f97467c26cd3"
+  "url": "https://jobs.lever.co/tri/c6569529-4b6b-4229-b2c9-f97467c26cd3",
+  "visa": null,
+  "visa_read": true
  },
  "trace labs|robotics engineer intern hardware software": {
   "company": "Trace Labs",
@@ -9245,7 +10005,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robotics Engineer Intern - Hardware & Software",
-  "url": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true"
+  "url": "https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true",
+  "visa": null,
+  "visa_read": false
  },
  "trench group|ai robotics intern": {
   "company": "Trench Group",
@@ -9269,7 +10031,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "AI & Robotics Intern",
-  "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench"
+  "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench",
+  "visa": null,
+  "visa_read": false
  },
  "trener robotics|robotics engineer lab technician intern": {
   "company": "Trener Robotics",
@@ -9294,7 +10058,9 @@
   "scope": "robotics",
   "source": "ashby:trener-robotics",
   "title": "Robotics Engineer/ Lab Technician (Intern)",
-  "url": "https://jobs.ashbyhq.com/trener-robotics/49c2c8a6-7016-4c54-895e-9a3a4a060a74"
+  "url": "https://jobs.ashbyhq.com/trener-robotics/49c2c8a6-7016-4c54-895e-9a3a4a060a74",
+  "visa": null,
+  "visa_read": true
  },
  "tutor intelligence|electrical engineer robotics early career": {
   "company": "Tutor Intelligence",
@@ -9318,7 +10084,9 @@
   "scope": "robotics",
   "source": "ashby:tutor-intelligence",
   "title": "Electrical Engineer, Robotics (Early Career)",
-  "url": "https://jobs.ashbyhq.com/tutor-intelligence/a76329b0-b3bb-44bc-a682-84c858478611"
+  "url": "https://jobs.ashbyhq.com/tutor-intelligence/a76329b0-b3bb-44bc-a682-84c858478611",
+  "visa": null,
+  "visa_read": true
  },
  "tutor intelligence|mechanical engineer robotics early career": {
   "company": "Tutor Intelligence",
@@ -9342,7 +10110,9 @@
   "scope": "robotics",
   "source": "ashby:tutor-intelligence",
   "title": "Mechanical Engineer, Robotics (Early Career)",
-  "url": "https://jobs.ashbyhq.com/tutor-intelligence/c5dbb1e8-9440-4c20-b712-3ebc52f9dff2"
+  "url": "https://jobs.ashbyhq.com/tutor-intelligence/c5dbb1e8-9440-4c20-b712-3ebc52f9dff2",
+  "visa": null,
+  "visa_read": true
  },
  "university of texas at austin|robotics and autonomy engineer": {
   "company": "University of Texas at Austin",
@@ -9366,7 +10136,9 @@
   "scope": "title",
   "source": "simplify:new_grad",
   "title": "Robotics and Autonomy Engineer",
-  "url": "https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/PICKLE-RESEARCH-CAMPUS/Robotics-and-Autonomy-Engineer--ESA-_R_00048989-1"
+  "url": "https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/PICKLE-RESEARCH-CAMPUS/Robotics-and-Autonomy-Engineer--ESA-_R_00048989-1",
+  "visa": null,
+  "visa_read": false
  },
  "university system of new hampshire|robotics intern": {
   "company": "University System of New Hampshire",
@@ -9391,7 +10163,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robotics Intern",
-  "url": "https://usnh.wd5.myworkdayjobs.com/Careers/job/University-of-New-Hampshire--Main-Campus/Research-Intern_JR8972"
+  "url": "https://usnh.wd5.myworkdayjobs.com/Careers/job/University-of-New-Hampshire--Main-Campus/Research-Intern_JR8972",
+  "visa": null,
+  "visa_read": false
  },
  "untillabs|robotics software intern": {
   "company": "UntilLabs",
@@ -9416,7 +10190,9 @@
   "scope": "title",
   "source": "lever:until",
   "title": "Robotics & Software Intern",
-  "url": "https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c"
+  "url": "https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c",
+  "visa": null,
+  "visa_read": true
  },
  "verne robotics|engineering intern": {
   "company": "Verne Robotics",
@@ -9440,7 +10216,9 @@
   "scope": "robotics",
   "source": "ashby:verne",
   "title": "Engineering Intern",
-  "url": "https://jobs.ashbyhq.com/Verne/bb78cdd4-449b-49f0-bd10-2c62fc85f83b"
+  "url": "https://jobs.ashbyhq.com/Verne/bb78cdd4-449b-49f0-bd10-2c62fc85f83b",
+  "visa": null,
+  "visa_read": true
  },
  "waabi|2027 intern phd research scientist": {
   "company": "Waabi",
@@ -9466,7 +10244,9 @@
   "scope": "robotics",
   "source": "lever:waabi",
   "title": "2027 Intern, PhD Research Scientist",
-  "url": "https://jobs.lever.co/waabi/62700386-b9db-4c78-aec3-5ef59cbe841e"
+  "url": "https://jobs.lever.co/waabi/62700386-b9db-4c78-aec3-5ef59cbe841e",
+  "visa": null,
+  "visa_read": true
  },
  "waabi|research internship co op": {
   "company": "Waabi",
@@ -9492,7 +10272,9 @@
   "scope": "robotics",
   "source": "lever:waabi",
   "title": "Research Internship/Co-op",
-  "url": "https://jobs.lever.co/waabi/0fd4e30b-9bd1-4b53-9043-6088457363cb"
+  "url": "https://jobs.lever.co/waabi/0fd4e30b-9bd1-4b53-9043-6088457363cb",
+  "visa": null,
+  "visa_read": true
  },
  "warp sciences|robot learning intern robotics learning": {
   "company": "Warp Sciences",
@@ -9516,7 +10298,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Robot Learning Intern - Robotics Learning",
-  "url": "https://jobs.ashbyhq.com/warp-sciences/addb09af-18ab-4aa1-a7b5-861f8485e9a9/application?embed=true"
+  "url": "https://jobs.ashbyhq.com/warp-sciences/addb09af-18ab-4aa1-a7b5-861f8485e9a9/application?embed=true",
+  "visa": null,
+  "visa_read": false
  },
  "waymo|2027 summer intern ai foundations recipes": {
   "company": "Waymo",
@@ -9540,7 +10324,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "2027 Summer Intern - AI Foundations - Recipes",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8306841"
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8306841",
+  "visa": null,
+  "visa_read": false
  },
  "waymo|data science intern phd": {
   "company": "Waymo",
@@ -9565,7 +10351,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Data Science Intern - PhD",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8221956"
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8221956",
+  "visa": null,
+  "visa_read": false
  },
  "waymo|field safety engineer": {
   "company": "Waymo",
@@ -9589,7 +10377,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Field Safety Engineer",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8248373"
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8248373",
+  "visa": null,
+  "visa_read": false
  },
  "waymo|generative sensor simulation intern phd": {
   "company": "Waymo",
@@ -9613,7 +10403,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Generative Sensor Simulation Intern - PhD",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8414710"
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8414710",
+  "visa": null,
+  "visa_read": false
  },
  "waymo|human behavior analytics intern safety research": {
   "company": "Waymo",
@@ -9637,7 +10429,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Human Behavior Analytics Intern - Safety Research",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8197899"
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8197899",
+  "visa": null,
+  "visa_read": false
  },
  "waymo|machine learning intern": {
   "company": "Waymo",
@@ -9661,7 +10455,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Machine Learning Intern",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232"
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
+  "visa": null,
+  "visa_read": true
  },
  "waymo|machine learning intern generative world models controllable simulation": {
   "company": "Waymo",
@@ -9685,7 +10481,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Machine Learning Intern - Generative World Models & Controllable Simulation",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8351210"
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8351210",
+  "visa": null,
+  "visa_read": false
  },
  "waymo|machine learning intern planning prediction": {
   "company": "Waymo",
@@ -9709,7 +10507,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Machine Learning Intern - Planning/Prediction",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8279620"
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8279620",
+  "visa": null,
+  "visa_read": false
  },
  "waymo|machine learning intern simulation closed loop training": {
   "company": "Waymo",
@@ -9733,7 +10533,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Machine Learning Intern - Simulation & Closed-Loop Training",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8283558"
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8283558",
+  "visa": null,
+  "visa_read": false
  },
  "waymo|machine learning research intern planning prediction": {
   "company": "Waymo",
@@ -9757,7 +10559,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Machine Learning Research Intern - Planning/Prediction",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8237997"
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8237997",
+  "visa": null,
+  "visa_read": false
  },
  "waymo|research intern multimodal foundation models": {
   "company": "Waymo",
@@ -9781,7 +10585,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Research Intern - Multimodal Foundation Models",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8306867"
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8306867",
+  "visa": null,
+  "visa_read": false
  },
  "waymo|research intern perception foundation models": {
   "company": "Waymo",
@@ -9805,7 +10611,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Research Intern - Perception Foundation Models",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8257801"
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8257801",
+  "visa": null,
+  "visa_read": false
  },
  "waymo|research scientist intern": {
   "company": "Waymo",
@@ -9829,7 +10637,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Research Scientist Intern",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8337719"
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8337719",
+  "visa": null,
+  "visa_read": false
  },
  "waymo|sensor performance engineer intern": {
   "company": "Waymo",
@@ -9853,7 +10663,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Sensor Performance Engineer Intern",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8319171"
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8319171",
+  "visa": null,
+  "visa_read": false
  },
  "waymo|software engineer intern bs ms": {
   "company": "Waymo",
@@ -9877,7 +10689,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Software Engineer Intern - BS/MS",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8193731"
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8193731",
+  "visa": null,
+  "visa_read": false
  },
  "waymo|software engineer intern ms phd eval data infra": {
   "company": "Waymo",
@@ -9901,7 +10715,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Software Engineer Intern - MS/PhD - Eval Data Infra",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8257205"
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8257205",
+  "visa": null,
+  "visa_read": false
  },
  "waymo|software engineer intern ms phd ml frameworks and efficiency": {
   "company": "Waymo",
@@ -9925,7 +10741,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Software Engineer Intern - MS/PhD - ML Frameworks and Efficiency",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8287385"
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8287385",
+  "visa": null,
+  "visa_read": false
  },
  "waymo|software engineer intern ms phd simulation": {
   "company": "Waymo",
@@ -9949,7 +10767,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Software Engineer Intern - MS/PhD - Simulation",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8221851"
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8221851",
+  "visa": null,
+  "visa_read": false
  },
  "waymo|software engineer intern ms phd systems intelligence machine learning": {
   "company": "Waymo",
@@ -9973,7 +10793,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Software Engineer Intern - MS/PhD - Systems Intelligence & Machine Learning",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8233746"
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8233746",
+  "visa": null,
+  "visa_read": false
  },
  "waymo|software engineering intern ms phd sys intel ml": {
   "company": "Waymo",
@@ -9997,7 +10819,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Software Engineering Intern - MS/PhD - Sys Intel & ML",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8234161"
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8234161",
+  "visa": null,
+  "visa_read": false
  },
  "waymo|summer intern machine learning planning prediction": {
   "company": "Waymo",
@@ -10021,7 +10845,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Summer Intern - Machine Learning - Planning/Prediction",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8262154"
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8262154",
+  "visa": null,
+  "visa_read": false
  },
  "waymo|vehicle dynamics modeling and simulation intern ms phd": {
   "company": "Waymo",
@@ -10045,7 +10871,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Vehicle Dynamics Modeling and Simulation Intern - MS/PhD",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8471060"
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8471060",
+  "visa": null,
+  "visa_read": true
  },
  "wayve|intern spatial ai": {
   "company": "Wayve",
@@ -10072,7 +10900,9 @@
   "scope": "robotics",
   "source": "ashby:wayve",
   "title": "Intern, Spatial AI",
-  "url": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d"
+  "url": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d",
+  "visa": null,
+  "visa_read": true
  },
  "worldengine ai|research intern robotics data real to sim": {
   "company": "WorldEngine AI",
@@ -10096,7 +10926,9 @@
   "scope": "title",
   "source": "simplify:intern",
   "title": "Research Intern - Robotics Data - Real-to-Sim",
-  "url": "https://jobs.ashbyhq.com/worldengine/ba22a6ae-9b75-4078-83c4-d908a29ccdd9/application?embed=true"
+  "url": "https://jobs.ashbyhq.com/worldengine/ba22a6ae-9b75-4078-83c4-d908a29ccdd9/application?embed=true",
+  "visa": null,
+  "visa_read": false
  },
  "zipline|firmware engineer intern": {
   "company": "Zipline",
@@ -10120,7 +10952,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Firmware Engineer Intern",
-  "url": "https://www.zipline.com/open-roles/8020865003?gh_jid=8020865003"
+  "url": "https://www.zipline.com/open-roles/8020865003?gh_jid=8020865003",
+  "visa": null,
+  "visa_read": false
  },
  "zoox|ai engineering intern operational safety summer 2027": {
   "company": "Zoox",
@@ -10144,7 +10978,9 @@
   "scope": "robotics",
   "source": "lever:zoox",
   "title": "AI Engineering Intern, Operational Safety [Summer 2027]",
-  "url": "https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1"
+  "url": "https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
+  "visa": null,
+  "visa_read": true
  },
  "zoox|contract student worker software engineer 40hrs wk": {
   "company": "Zoox",
@@ -10168,7 +11004,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Contract Student Worker - Software Engineer - 40hrs/wk",
-  "url": "https://jobs.lever.co/zoox/839d987e-2236-4efe-8753-ee208b8d4e29/apply"
+  "url": "https://jobs.lever.co/zoox/839d987e-2236-4efe-8753-ee208b8d4e29/apply",
+  "visa": null,
+  "visa_read": false
  },
  "zoox|data science intern summer 2027": {
   "company": "Zoox",
@@ -10193,7 +11031,9 @@
   "scope": "robotics",
   "source": "lever:zoox",
   "title": "Data Science Intern [Summer 2027]",
-  "url": "https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97"
+  "url": "https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97",
+  "visa": null,
+  "visa_read": true
  },
  "zoox|data scientist": {
   "company": "Zoox",
@@ -10217,7 +11057,9 @@
   "scope": "robotics",
   "source": "simplify:new_grad",
   "title": "Data Scientist",
-  "url": "https://jobs.lever.co/zoox/c6d372ce-1203-4d34-bd3e-f637e7d23483/apply"
+  "url": "https://jobs.lever.co/zoox/c6d372ce-1203-4d34-bd3e-f637e7d23483/apply",
+  "visa": null,
+  "visa_read": false
  },
  "zoox|data scientist intern summer 2027": {
   "company": "Zoox",
@@ -10241,7 +11083,9 @@
   "scope": "robotics",
   "source": "lever:zoox",
   "title": "Data Scientist Intern [Summer 2027]",
-  "url": "https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db"
+  "url": "https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db",
+  "visa": null,
+  "visa_read": true
  },
  "zoox|firmware engineer intern fw core system services": {
   "company": "Zoox",
@@ -10267,7 +11111,9 @@
   "scope": "robotics",
   "source": "simplify:intern",
   "title": "Firmware Engineer Intern - FW Core System Services",
-  "url": "https://jobs.lever.co/zoox/54be0f19-9a45-466d-89bc-bc72dd3f9d68/apply"
+  "url": "https://jobs.lever.co/zoox/54be0f19-9a45-466d-89bc-bc72dd3f9d68/apply",
+  "visa": null,
+  "visa_read": false
  },
  "zoox|hardware engineer intern manufacturing operations summer 2027": {
   "company": "Zoox",
@@ -10291,7 +11137,9 @@
   "scope": "robotics",
   "source": "lever:zoox",
   "title": "Hardware Engineer Intern, Manufacturing Operations [Summer 2027]",
-  "url": "https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded"
+  "url": "https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded",
+  "visa": null,
+  "visa_read": true
  },
  "zoox|hardware engineer intern vehicle development summer 2027": {
   "company": "Zoox",
@@ -10315,7 +11163,9 @@
   "scope": "robotics",
   "source": "lever:zoox",
   "title": "Hardware Engineer Intern, Vehicle Development [Summer 2027]",
-  "url": "https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62"
+  "url": "https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62",
+  "visa": null,
+  "visa_read": true
  },
  "zoox|hardware engineer intern vehicle systems summer 2027": {
   "company": "Zoox",
@@ -10339,7 +11189,9 @@
   "scope": "robotics",
   "source": "lever:zoox",
   "title": "Hardware Engineer Intern, Vehicle Systems [Summer 2027]",
-  "url": "https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b"
+  "url": "https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b",
+  "visa": null,
+  "visa_read": true
  },
  "zoox|phd data scientist intern summer 2027": {
   "company": "Zoox",
@@ -10364,7 +11216,9 @@
   "scope": "robotics",
   "source": "lever:zoox",
   "title": "PhD Data Scientist Intern [Summer 2027]",
-  "url": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d"
+  "url": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d",
+  "visa": null,
+  "visa_read": true
  },
  "zoox|phd software engineer intern autonomy software summer 2027": {
   "company": "Zoox",
@@ -10388,7 +11242,9 @@
   "scope": "robotics",
   "source": "lever:zoox",
   "title": "PhD Software Engineer Intern, Autonomy Software [Summer 2027]",
-  "url": "https://jobs.lever.co/zoox/7b20b929-d9a4-4995-a472-16cd4925a877"
+  "url": "https://jobs.lever.co/zoox/7b20b929-d9a4-4995-a472-16cd4925a877",
+  "visa": null,
+  "visa_read": true
  },
  "zoox|software engineer intern software platforms product summer 2027": {
   "company": "Zoox",
@@ -10412,7 +11268,9 @@
   "scope": "robotics",
   "source": "lever:zoox",
   "title": "Software Engineer Intern, Software Platforms & Product [Summer 2027]",
-  "url": "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520"
+  "url": "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520",
+  "visa": null,
+  "visa_read": true
  },
  "zoox|software engineer intern software systems summer 2027": {
   "company": "Zoox",
@@ -10436,7 +11294,9 @@
   "scope": "robotics",
   "source": "lever:zoox",
   "title": "Software Engineer Intern, Software Systems [Summer 2027]",
-  "url": "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20"
+  "url": "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20",
+  "visa": null,
+  "visa_read": true
  },
  "zoox|systems safety engineering intern summer 2027": {
   "company": "Zoox",
@@ -10460,6 +11320,8 @@
   "scope": "robotics",
   "source": "lever:zoox",
   "title": "Systems & Safety Engineering Intern [Summer 2027]",
-  "url": "https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f"
+  "url": "https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f",
+  "visa": null,
+  "visa_read": true
  }
 }
