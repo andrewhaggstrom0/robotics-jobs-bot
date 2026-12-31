@@ -4261,6 +4261,30 @@
   "title": "Tactical Autonomy Co-op - Group",
   "url": "https://careers.ll.mit.edu/job/Lexington-Tactical-Autonomy-Co-Op-(Spring-2027)-Group-10-03-MA-02420/1452276600/?ats=successfactors"
  },
+ "mitre|autonomous systems intern": {
+  "company": "MITRE",
+  "discipline": "robotics",
+  "feed": "intern",
+  "id": "mitre|autonomous systems intern",
+  "intern_flag": false,
+  "key": "careers.mitre.org/us/en/job/r117720",
+  "keys": [
+   "careers.mitre.org/us/en/job/r117720"
+  ],
+  "level": "intern",
+  "locations": [
+   "McLean, VA"
+  ],
+  "n": null,
+  "pay": null,
+  "phd": false,
+  "phd_only": false,
+  "posted": 1798672721,
+  "scope": "title",
+  "source": "simplify:intern",
+  "title": "Autonomous Systems Intern",
+  "url": "https://careers.mitre.org/us/en/job/R117720"
+ },
  "mitsubishi electric research laboratories|embodied ai humanoid robotics intern": {
   "company": "Mitsubishi Electric Research Laboratories",
   "discipline": "software",
@@ -4310,7 +4334,6 @@
   "url": "https://merl.clearcompany.com/careers/jobs/4a823b25-a8e4-e763-b6c1-6d364b132f24/apply"
  },
  "mitsubishi electric research laboratories|physical ai for dexterous contact rich humanoid manipulation intern": {
-  "color": "#7A3FC9",
   "company": "Mitsubishi Electric Research Laboratories",
   "discipline": "software",
   "feed": "intern",
@@ -4335,7 +4358,6 @@
   "url": "https://merl.clearcompany.com/careers/jobs/3772111d-be87-1494-0baf-8035fef8d0f9/apply"
  },
  "mitsubishi electric research laboratories|physical ai reasoning intern": {
-  "color": "#7A3FC9",
   "company": "Mitsubishi Electric Research Laboratories",
   "discipline": "software",
   "feed": "intern",
@@ -4917,6 +4939,30 @@
   "source": "simplify:new_grad",
   "title": "Robotics Software Engineer",
   "url": "https://job-boards.greenhouse.io/undercontrolroboticsinc/jobs/4396196009"
+ },
+ "nuro|embedded software engineer intern": {
+  "company": "Nuro",
+  "discipline": "hardware",
+  "feed": "intern",
+  "id": "nuro|embedded software engineer intern",
+  "intern_flag": false,
+  "key": "gh-8470421",
+  "keys": [
+   "gh-8470421"
+  ],
+  "level": "intern",
+  "locations": [
+   "Mountain View, CA"
+  ],
+  "n": null,
+  "pay": null,
+  "phd": false,
+  "phd_only": false,
+  "posted": 1798678899,
+  "scope": "robotics",
+  "source": "simplify:intern",
+  "title": "Embedded Software Engineer Intern",
+  "url": "https://nuro.ai/careersitem?gh_jid=8470421"
  },
  "nvidia|autonomous vehicles and robotics intern": {
   "company": "NVIDIA",
@@ -6828,7 +6874,6 @@
   "url": "https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6"
  },
  "shield ai|engineer i mechanical": {
-  "color": "#1A1A1A",
   "company": "Shield AI",
   "discipline": "hardware",
   "feed": null,
@@ -7880,7 +7925,6 @@
   "url": "https://jobs.ashbyhq.com/skydio/57336f0f-a8ed-4ede-b6da-d399e5335fe4"
  },
  "skydio|embedded software engineer intern fall 2027": {
-  "color": "#9BD48A",
   "company": "Skydio",
   "discipline": "hardware",
   "feed": null,
@@ -8167,30 +8211,6 @@
   "source": "ashby:skydio",
   "title": "Software Engineer Intern - Summer 2027",
   "url": "https://jobs.ashbyhq.com/skydio/79fdda46-4ff5-42c7-b208-55f2084cdb8c"
- },
- "skydio|solutions engineer state local educational sled campus security": {
-  "company": "Skydio",
-  "discipline": "software",
-  "feed": null,
-  "id": "skydio|solutions engineer state local educational sled campus security",
-  "intern_flag": false,
-  "key": "2c431bf5-16ad-4ae2-84e6-6e8e3f73c2b2",
-  "keys": [
-   "2c431bf5-16ad-4ae2-84e6-6e8e3f73c2b2"
-  ],
-  "level": "new_grad",
-  "locations": [
-   "US Remote"
-  ],
-  "n": null,
-  "pay": "$150k to $200k/yr",
-  "phd": false,
-  "phd_only": false,
-  "posted": 1793899077,
-  "scope": "robotics",
-  "source": "ashby:skydio",
-  "title": "Solutions Engineer - State, Local, Educational (SLED) Campus Security",
-  "url": "https://jobs.ashbyhq.com/skydio/2c431bf5-16ad-4ae2-84e6-6e8e3f73c2b2"
  },
  "skydio|systems engineering intern": {
   "company": "Skydio",
@@ -9282,9 +9302,9 @@
   "feed": null,
   "id": "tutor intelligence|electrical engineer robotics early career",
   "intern_flag": false,
-  "key": "ce897be6-e6e5-417f-990f-1021f2e534e1",
+  "key": "a76329b0-b3bb-44bc-a682-84c858478611",
   "keys": [
-   "ce897be6-e6e5-417f-990f-1021f2e534e1"
+   "a76329b0-b3bb-44bc-a682-84c858478611"
   ],
   "level": "new_grad",
   "locations": [
@@ -9294,11 +9314,11 @@
   "pay": "$115k to $135k/yr",
   "phd": false,
   "phd_only": false,
-  "posted": 1797797967,
+  "posted": 1798691066,
   "scope": "robotics",
   "source": "ashby:tutor-intelligence",
   "title": "Electrical Engineer, Robotics (Early Career)",
-  "url": "https://jobs.ashbyhq.com/tutor-intelligence/ce897be6-e6e5-417f-990f-1021f2e534e1"
+  "url": "https://jobs.ashbyhq.com/tutor-intelligence/a76329b0-b3bb-44bc-a682-84c858478611"
  },
  "tutor intelligence|mechanical engineer robotics early career": {
   "company": "Tutor Intelligence",
@@ -9306,9 +9326,9 @@
   "feed": null,
   "id": "tutor intelligence|mechanical engineer robotics early career",
   "intern_flag": false,
-  "key": "e735c679-a9da-4b3b-acf1-59e92e30a6d8",
+  "key": "c5dbb1e8-9440-4c20-b712-3ebc52f9dff2",
   "keys": [
-   "e735c679-a9da-4b3b-acf1-59e92e30a6d8"
+   "c5dbb1e8-9440-4c20-b712-3ebc52f9dff2"
   ],
   "level": "new_grad",
   "locations": [
@@ -9318,11 +9338,11 @@
   "pay": "$115k to $135k/yr",
   "phd": false,
   "phd_only": false,
-  "posted": 1797797287,
+  "posted": 1798691068,
   "scope": "robotics",
   "source": "ashby:tutor-intelligence",
   "title": "Mechanical Engineer, Robotics (Early Career)",
-  "url": "https://jobs.ashbyhq.com/tutor-intelligence/e735c679-a9da-4b3b-acf1-59e92e30a6d8"
+  "url": "https://jobs.ashbyhq.com/tutor-intelligence/c5dbb1e8-9440-4c20-b712-3ebc52f9dff2"
  },
  "university of texas at austin|robotics and autonomy engineer": {
   "company": "University of Texas at Austin",
