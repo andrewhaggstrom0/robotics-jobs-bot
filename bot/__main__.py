@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 import requests
 import yaml
 
-from . import classify, hooks, page, pick, publish, render, sources
+from . import classify, hooks, page, pick, publish, render, sources, visa
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
@@ -37,11 +37,14 @@ def caption(jobs, now, recent):
             "Send this to a friend applying for robotics jobs.\n\n"
             "To apply, tap the link in our bio and search the role's number.\n")
     tail = (f"\n{recent} open roles from the last 30 days are on the full list.\n"
-            "Confirm details on the company's posting.\n\n" + " ".join(CFG["hashtags"]))
+            "Visa notes come from each posting. If a role has none, we did not find any, so ask the "
+            "recruiter. Confirm details before you apply.\n\n" + " ".join(CFG["hashtags"]))
     lines = []
     for i, j in enumerate(jobs):
         # Brackets, not "#214": Instagram would treat that as a hashtag, and it caps those.
         line = f"\n[{j['n']}] {j['company']}: {j['title']} ({render.places(j, 1)})"
+        if j.get("visa"):
+            line += f" - {visa.label(j)}"
         more = f"\n...and {len(jobs) - i} more"
         if len(head) + len("".join(lines)) + len(line) + len(more) + len(tail) > 2100:
             lines.append(more)
@@ -66,8 +69,12 @@ def build(_):
     raw, failed = sources.collect(COMPANIES)
     yes, unsure = classify.classify(raw)
     yes += classify.second_opinion(unsure, CFG["llm_model"])
-    jobs = pick.carry_over(pick.merge(yes), load("jobs.json"), set(failed))
+    before = load("jobs.json")
+    jobs = pick.carry_over(pick.merge(yes), before, set(failed))
     jobs = pick.drop_blocked(jobs, book)
+    tried, read = visa.fill(jobs, before, ts)
+    print(f"Visa details: read {read} of {tried} extra postings; "
+          f"{sum(bool(j.get('visa')) for j in jobs)} of {len(jobs)} roles state something")
     reel, carousel = pick.choose(jobs, load("posted.json")["jobs"], CFG, ts)
     if not CFG["post_carousel"]:
         carousel = reel  # only roles that are shown get a number; the rest wait their turn
@@ -118,10 +125,10 @@ def build(_):
     github("GITHUB_STEP_SUMMARY", f"## {now['label']}: {len(carousel)} new roles\n\n"
            + ("" if ready else "Today's post is already out.\n\n" if posted_today else
               f"Fewer than {CFG['min_new_roles']}, so nothing is posted today.\n\n")
-           + "| No. | Company | Role | Where | Level |\n|---|---|---|---|---|\n"
+           + "| No. | Company | Role | Where | Level | Visa |\n|---|---|---|---|---|---|\n"
            + "\n".join("| " + " | ".join(x.replace("|", "/") for x in (
                str(j["n"] or ""), j["company"], f"[{j['title'].replace('[', '(').replace(']', ')')}]({j['url']})",
-               render.places(j), j["level"])) + " |" for j in carousel)
+               render.places(j), j["level"], visa.label(j))) + " |" for j in carousel)
            + (f"\n\nSources that failed: {', '.join(sorted(failed))}" if failed else ""))
 
 

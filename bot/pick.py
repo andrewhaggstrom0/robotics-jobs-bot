@@ -19,6 +19,8 @@ def merge(jobs):
             g["locations"] = list(dict.fromkeys(g["locations"] + j["locations"]))
             g["pay"] = g["pay"] or j["pay"]
             g["phd"] = g["phd"] or j["phd"]
+            if not g["visa_read"]:
+                g["visa"], g["visa_read"] = j["visa"], j["visa_read"]
         by_key[j["key"]] = gid
         if j["key"] not in g["keys"]:
             g["keys"].append(j["key"])

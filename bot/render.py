@@ -14,6 +14,7 @@ import imageio_ffmpeg
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
+from . import visa
 from .pick import rgb
 
 FONTS = Path(__file__).resolve().parent.parent / "assets" / "fonts"
@@ -148,6 +149,7 @@ def job_card(job, now):
     rows = [("WHERE", places(job))]
     if job["pay"]:
         rows.append(("PAY", job["pay"]))
+    rows.append(("VISA", visa.label(job)))
     rows.append(("POSTED", when(job, now)))
     row_h = 86
     y = TAB_H + CARD_H - 30 - row_h * len(rows)

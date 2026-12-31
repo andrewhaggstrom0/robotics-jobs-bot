@@ -101,6 +101,84 @@ class Sources(unittest.TestCase):
             self.assertEqual(classify.classify(got)[0][0]["level"], "intern")
 
 
+class Visa(unittest.TestCase):
+    def test_wording(self):
+        from bot import visa
+        for want, text in [
+            ("us_person", "This position requires access to export-controlled information or items that "
+                          "require \u201cU.S. Person\u201d status."),
+            ("us_person", "Applicants must be a U.S. citizen, lawful permanent resident, or refugee."),
+            ("citizen", "U.S. citizenship is required for this role."),
+            ("citizen", "Must be a US Citizen."),
+            ("export", "To conform to export regulations, applicant must be a (i) U.S. citizen or national, "
+                       "(ii) U.S. lawful permanent resident, or be eligible to obtain the required "
+                       "authorizations from the U.S. Department of State."),
+            ("clearance", "Ability to obtain a Secret security clearance."),
+            ("no", "We are unable to sponsor visas at this time."),
+            ("no", "Visa sponsorship is not available for this position."),
+            ("no", "Candidates must be authorized to work in the US without current or future sponsorship."),
+            ("no", "This role does not offer sponsorship for employment visa status."),
+            ("no", "We don\u2019t sponsor work visas for interns."),
+            ("no_cpt", "We cannot support CPT or OPT for this internship."),
+            ("cpt", "We do not offer visa sponsorship, but students on CPT or OPT are welcome."),
+            ("cpt", "F-1 students with CPT/OPT are eligible."),
+            # Wording seen in real postings
+            ("auth", "Must have and maintain US work authorization."),
+            ("no", "We want every candidate who is eligible to work in the United States. However, we are "
+                   "not able to sponsor visas for this position."),
+            ("no", "Must be authorized to work in the United States and not require work authorization "
+                   "sponsorship by our company."),
+            ("no", "Authorized to work in the U.S. (no sponsorship available)"),
+            ("cpt", "If your work authorization is through CPT, please consult your school."),
+            ("us_person", "This team works on projects for the government which requires U.S. Person eligibility."),
+            ("us_person", "Applicants must qualify as a U.S. person under the ITAR. Some positions will "
+                          "require current U.S. Citizenship due to contract requirements."),
+            ("citizen", "Applicants must qualify as a U.S. person under the ITAR.\nITAR\nU.S. Citizenship required"),
+            ("export", "Employment is conditioned on authorization to work and the release of these items, "
+                       "which might include obtaining an export license."),
+            (None, "Must complete Form I-9 to verify you are authorized to work in the US."),
+            ("sponsors", "We sponsor visas for exceptional candidates."),
+            ("sponsors", "Visa sponsorship is available for this role."),
+            (None, "Skydio uses E-Verify to confirm employment eligibility in the United States of America."),
+            (None, "We hire without regard to race, citizenship, or immigration status. US citizens and all "
+                   "persons must be treated equally regardless of origin."),
+            (None, "Sponsor and mentor student robotics teams as part of employment."),
+            (None, "Active security clearance is a plus."),
+            (None, "Familiarity with export control processes."),
+            (None, "We sponsor visas. We are unable to sponsor visas for interns."),
+            (None, "Opt in to our newsletter. Not all candidates will be contacted."),
+            (None, ""),
+        ]:
+            self.assertEqual(visa.read(text), want, text)
+
+    def test_posting_address(self):
+        from bot import visa
+        self.assertEqual(
+            visa.api_url("https://acme.wd5.myworkdayjobs.com/en-US/Careers/job/Austin-TX/Intern_R12?x=1"),
+            "https://acme.wd5.myworkdayjobs.com/wday/cxs/acme/Careers/job/Austin-TX/Intern_R12")
+        self.assertEqual(visa.api_url("https://job-boards.greenhouse.io/acme/jobs/62?gh_jid=62"),
+                         "https://boards-api.greenhouse.io/v1/boards/acme/jobs/62")
+        self.assertIsNone(visa.api_url("https://acme.com/jobs/1"))
+
+    def test_fill_reads_once_and_survives_failure(self):
+        from bot import visa
+        a = {"id": "a", "url": "https://x.com/a", "posted": 1000, "visa": None, "visa_read": False}
+        page = "<script>var x='US citizens only required'</script><p>" + "Build robots. " * 60 \
+            + "</p><li>We are unable to sponsor visas.</li>"
+        with mock.patch.object(visa.requests, "get") as get:
+            get.return_value = mock.Mock(text=page)
+            visa.fill([a], {}, 1000)
+            self.assertEqual((a["visa"], a["visa_read"]), ("no", True))
+            b = {**a, "visa": None, "visa_read": False}
+            visa.fill([b], {"a": a}, 1000)
+            self.assertEqual((b["visa"], get.call_count), ("no", 1))
+            get.side_effect = OSError
+            c = {**b, "id": "c", "visa": None, "visa_read": False}
+            visa.fill([c], {}, 1000)
+            self.assertEqual((c["visa"], visa.label(c)), (None, visa.UNREAD))
+            self.assertEqual(visa.label({"visa": None, "visa_read": True}), visa.UNKNOWN)
+
+
 class Pick(unittest.TestCase):
     cfg = dict(max_age_days=7, include_phd_only=True, carousel_roles=40, reel_roles=4,
                max_per_company_in_reel=2)

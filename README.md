@@ -82,6 +82,7 @@ Intern". Without it those are left out. This is paid API usage.
 | `companies.yml` | Which boards to read |
 | `bot/sources.py` | Reads Greenhouse, Lever, Ashby and SimplifyJobs |
 | `bot/classify.py` | Is it robotics, technical, and early career? |
+| `bot/visa.py` | What each posting says about visas and citizenship |
 | `bot/pick.py` | Merges duplicates and picks today's roles |
 | `bot/hooks.py` | Opening line of the Reel and first line of the caption |
 | `bot/render.py` | Draws the Reel and slides, makes the music |

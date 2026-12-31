@@ -3,6 +3,7 @@ import html
 import json
 import shutil
 
+from . import visa
 from .render import FONTS
 
 CSS = """
@@ -32,6 +33,7 @@ li a:hover .t,li a:focus .t{text-decoration:underline;text-decoration-thickness:
 .c{display:flex;justify-content:space-between;gap:1rem;color:#625e54;font-weight:600}
 .c span:last-child{flex:none}
 .t{font-weight:700;font-size:1.6rem;line-height:1.12;margin:.1rem 0 .2rem;overflow-wrap:anywhere}
+.v{color:#625e54}
 footer{border-top:2px solid #161512;padding-top:1rem;margin-top:1rem;color:#625e54;font-size:1.1rem}
 footer a{color:inherit}
 """
@@ -46,29 +48,31 @@ const item=j=>{const li=document.createElement('li'),
   a.href=j.u;a.target='_blank';a.rel='noopener';
   if(j.n)who.append(el('span','n','#'+j.n));who.append(j.c);c.append(who,el('span','',ago(j.p)));
   a.append(c,el('div','t',j.t),el('div','',[j.l==='intern'?'Internship':'New grad',j.w,j.y]
-   .filter(Boolean).join('  |  ')));li.append(a);return li};
+   .filter(Boolean).join('  |  ')),el('div','v','Visa: '+j.v));li.append(a);return li};
 const post=L?L.numbers.map(n=>D.find(j=>j.n===n)).filter(Boolean):[];
 if(post.length){$('when').textContent='In the '+L.label+' post';$('post').append(...post.map(item))}
 function draw(){
  const raw=$('q').value.trim(),q=raw.toLowerCase().split(/\\s+/).filter(Boolean),
-  l=$('l').value,k=$('k').value,m=raw.match(/^[#\\[]?(\\d+)\\]?$/),hit=m&&D.find(j=>j.n===+m[1]);
+  l=$('l').value,k=$('k').value,s=$('s').value,m=raw.match(/^[#\\[]?(\\d+)\\]?$/),hit=m&&D.find(j=>j.n===+m[1]);
  // A role number finds exactly that role, whatever the filters say.
- const r=hit?[hit]:D.filter(j=>(!l||j.l===l)&&(!k||j.d===k)&&
+ const r=hit?[hit]:D.filter(j=>(!l||j.l===l)&&(!k||j.d===k)&&(!s||j.s>=+s)&&
   q.every(w=>(j.c+' '+j.t+' '+j.w).toLowerCase().includes(w)));
- $('new').hidden=!post.length||!!(raw||l||k);
+ $('new').hidden=!post.length||!!(raw||l||k||s);
  $('count').textContent=hit?'Role #'+hit.n:r.length+(r.length===1?' open role':' open roles');
  $('list').replaceChildren(...r.map(item));
  if(!r.length)$('list').append(el('li','',m?'No open role has number '+m[1]+'. It may have closed.'
   :'No roles match. Clear a filter to see more.'));
 }
-['q','l','k'].forEach(i=>$(i).addEventListener('input',draw));
+['q','l','k','s'].forEach(i=>$(i).addEventListener('input',draw));
 document.querySelector('form').addEventListener('submit',e=>e.preventDefault());draw();
 """
 
 
 def write_index(jobs, cfg, now, out, latest=None):
     rows = [{"n": j.get("n"), "c": j["company"], "t": j["title"], "w": " / ".join(j["locations"][:3]), "u": j["url"],
-             "l": j["level"], "d": j["discipline"], "p": j["posted"], "y": j["pay"]}
+             "l": j["level"], "d": j["discipline"], "p": j["posted"], "y": j["pay"],
+             "v": visa.label(j),
+             "s": 1 if j.get("visa") in visa.OPEN else -1 if j.get("visa") in visa.CLOSED else 0}
             for j in sorted(jobs, key=lambda j: -j["posted"]) if j["url"].startswith("https://")]
     data = json.dumps({"jobs": rows, "latest": latest}, separators=(",", ":")).replace("<", "\\u003c")
     brand = html.escape(cfg["brand"])
@@ -82,11 +86,12 @@ Saw one in a post? Search its number. Tap a role to apply on the company's site.
 <form role="search"><input id="q" type="search" placeholder="Number, company, title or city" aria-label="Search roles">
 <select id="l" aria-label="Level"><option value="">All levels<option value="intern">Internships<option value="new_grad">New grad</select>
 <select id="k" aria-label="Discipline"><option value="">All disciplines<option value="hardware">Hardware<option value="software">Software<option value="research">Research<option value="robotics">General robotics</select>
+<select id="s" aria-label="Visa"><option value="">Any visa status<option value="1">Sponsors or takes CPT/OPT<option value="0">Hide US-only and no-sponsor</select>
 </form></div></header>
 <main class="in"><section id="new" hidden><h2 id="when"></h2><ul id="post"></ul></section>
 <h2 id="count" aria-live="polite"></h2><ul id="list"></ul>
 <footer>Sources: company job boards and the open lists kept by
-<a href="https://github.com/SimplifyJobs">SimplifyJobs</a>. Always confirm details on the company's posting.</footer></main>
+<a href="https://github.com/SimplifyJobs">SimplifyJobs</a>. Visa notes are read automatically from each posting and can be wrong or incomplete. Always confirm with the company.</footer></main>
 <script type="application/json" id="d">{data}</script><script>{JS}</script></body></html>""",
                                     encoding="utf-8")
     shutil.copytree(FONTS, out / "fonts", dirs_exist_ok=True)

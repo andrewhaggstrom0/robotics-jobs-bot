@@ -11,6 +11,8 @@ from datetime import datetime, timezone
 
 import requests
 
+from . import visa
+
 UA = {"User-Agent": "robotics-jobs-bot (daily job digest)"}
 
 STATES = {n: a for n, a in (p.split(":") for p in (
@@ -116,6 +118,7 @@ def record(source, company, scope, title, url, posted, locations, **kw):
         "locations": list(dict.fromkeys(filter(None, map(tidy_location, locations)))),
         "pay": kw.get("pay"), "intern_flag": kw.get("intern_flag", False),
         "feed": kw.get("feed"), "phd_only": kw.get("phd_only", False),
+        "visa": visa.read(kw["text"]) if kw.get("text") else None, "visa_read": bool(kw.get("text")),
     }
 
 
@@ -133,7 +136,7 @@ def greenhouse(company, board, scope):
         out.append(record(f"greenhouse:{board}", company, scope, j["title"], j["absolute_url"],
                           iso_to_ts(j.get("first_published") or j.get("updated_at")),
                           re.split(r"\s*[;|]\s*", (j.get("location") or {}).get("name") or ""),
-                          pay=pay))
+                          pay=pay, text=visa.plain(j.get("content"))))
     return out
 
 
@@ -149,6 +152,8 @@ def lever(company, board, scope):
                           c.get("allLocations") or [c.get("location")],
                           pay=pay or pay_from_text((j.get("descriptionPlain") or "") + " "
                                                    + (j.get("additionalPlain") or "")),
+                          text="\n".join([j.get("descriptionPlain") or "", j.get("additionalPlain") or ""]
+                                         + [visa.plain(x.get("content")) for x in j.get("lists") or []]),
                           intern_flag="intern" in (c.get("commitment") or "").lower()))
     return out
 
@@ -170,6 +175,7 @@ def ashby(company, board, scope):
             [loc] + [s.get("location") for s in j.get("secondaryLocations") or []],
             pay=pay_from_text(comp.get("scrapeableCompensationSalarySummary") or "")
             or pay_from_text(j.get("descriptionPlain")),
+            text=j.get("descriptionPlain") or visa.plain(j.get("descriptionHtml")),
             intern_flag=j.get("employmentType") == "Intern"))
     return out
 
