@@ -1,11 +1,14 @@
 {
  "blocked": [],
  "colors": {
+  "boston dynamics": "#0B6E82",
   "intuitive surgical": "#B8A1F0",
   "microsoft": "#1F5FD6",
   "mit lincoln laboratory": "#0B7A5B",
+  "mitre": "#8A5A2B",
   "mitsubishi electric research laboratories": "#7A3FC9",
   "mobius logic": "#5BB318",
+  "nuro": "#D6336C",
   "oak ridge national laboratory": "#F2A65A",
   "oceaneering": "#F08CA0",
   "primordiant": "#E85D1F",
@@ -14,15 +17,14 @@
   "trench group": "#7FD1E8"
  },
  "latest": {
-  "label": "Wed, Dec 30",
+  "label": "Thu, Dec 31",
   "numbers": [
-   46,
-   47,
-   48,
-   49
+   50,
+   51,
+   52
   ]
  },
- "next": 50,
+ "next": 53,
  "numbers": {
   "3772111d-be87-1494-0baf-8035fef8d0f9": 48,
   "3a2b21a9-a921-0ff4-8473-3c4eac1615d4": 44,
@@ -42,15 +44,18 @@
   "be1430ea-f612-4271-ae5b-29e653b043b6": 30,
   "boston dynamics|software engineer intern multiple teams": 25,
   "boston dynamics|software intern multiple teams": 26,
+  "boston dynamics|systems test engineer co op": 51,
   "bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/waltham-office-post/software-intern--ai-ml---logistics-robotics--atlas-team_r3546-1": 26,
   "bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/waltham-office-post/software-intern--ai-ml---logistics-robotics--stretch-team_r3547": 25,
   "bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/waltham-office-post/software-intern--controls---logistics-robotics--stretch-team_r3549": 25,
   "bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/waltham-office-post/software-intern--general-software---logistics-robotics--stretch-team_r3548": 25,
+  "bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/waltham-office-post/systems-test-engineer-co-op_r3565": 51,
   "c21e036b-8e48-4882-8951-92c19122d39f": 12,
   "careers.honda.com/us/en/job/13419": 29,
   "careers.ll.mit.edu/job/lexington-summer-research-program-intern-2027,-tactical-autonomy-(group-10-03)-ma-02420/1439585400": 34,
   "careers.ll.mit.edu/job/lexington-summer-research-program-intern-2027,-tactical-autonomy-(group-10-03)-ma-02420/1456506000": 34,
   "careers.ll.mit.edu/job/lexington-tactical-autonomy-co-op-(spring-2027)-group-10-03-ma-02420/1452276600": 36,
+  "careers.mitre.org/us/en/job/r117720": 52,
   "ce897be6-e6e5-417f-990f-1021f2e534e1": 3,
   "cf799e53-ad85-46df-b1cd-8ff47b3b0bfa": 1,
   "collaborative robotics|robotics integration engineering intern": 1,
@@ -74,6 +79,7 @@
   "gh-8240616003": 9,
   "gh-8240747003": 14,
   "gh-8241034003": 13,
+  "gh-8470421": 50,
   "gh-8508232": 4,
   "hitachi.wd1.myworkdayjobs.com/hitachi/job/novi-michigan-united-states/robotics-intern_r0156119": 27,
   "hitachi|robotics intern": 27,
@@ -92,6 +98,7 @@
   "microsoft|research intern robotics and control": 33,
   "mit lincoln laboratory|summer research program intern tactical autonomy group": 34,
   "mit lincoln laboratory|tactical autonomy co op group": 36,
+  "mitre|autonomous systems intern": 52,
   "mitsubishi electric research laboratories|embodied ai humanoid robotics intern": 39,
   "mitsubishi electric research laboratories|multimodal embodied ai intern": 45,
   "mitsubishi electric research laboratories|physical ai for dexterous contact rich humanoid manipulation intern": 48,
@@ -105,6 +112,7 @@
   "motional|research engineer intern phd infrastructure": 14,
   "motional|research engineering intern actions motion planning": 15,
   "motional|research engineering intern behaviors": 16,
+  "nuro|embedded software engineer intern": 50,
   "oak ridge national laboratory|r d associate robotics and navigation": 42,
   "oceaneering|c robotics algorithm developer intern": 35,
   "primordiant|robot software intern": 32,

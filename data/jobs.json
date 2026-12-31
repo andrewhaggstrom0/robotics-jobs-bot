@@ -1224,6 +1224,33 @@
   "visa": null,
   "visa_read": true
  },
+ "boston dynamics|systems test engineer co op": {
+  "color": "#0B6E82",
+  "company": "Boston Dynamics",
+  "discipline": "hardware",
+  "feed": "intern",
+  "id": "boston dynamics|systems test engineer co op",
+  "intern_flag": false,
+  "key": "bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/waltham-office-post/systems-test-engineer-co-op_r3565",
+  "keys": [
+   "bostondynamics.wd1.myworkdayjobs.com/boston_dynamics/job/waltham-office-post/systems-test-engineer-co-op_r3565"
+  ],
+  "level": "intern",
+  "locations": [
+   "Waltham, MA"
+  ],
+  "n": 51,
+  "pay": null,
+  "phd": false,
+  "phd_only": false,
+  "posted": 1798675200,
+  "scope": "robotics",
+  "source": "simplify:intern",
+  "title": "Systems Test Engineer Co-op",
+  "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Co-Op_R3565",
+  "visa": null,
+  "visa_read": true
+ },
  "boston dynamics|vla research intern": {
   "company": "Boston Dynamics",
   "discipline": "research",
@@ -4612,6 +4639,7 @@
   "visa_read": true
  },
  "mitre|autonomous systems intern": {
+  "color": "#8A5A2B",
   "company": "MITRE",
   "discipline": "robotics",
   "feed": "intern",
@@ -4625,7 +4653,7 @@
   "locations": [
    "McLean, VA"
   ],
-  "n": null,
+  "n": 52,
   "pay": null,
   "phd": false,
   "phd_only": false,
@@ -5347,6 +5375,7 @@
   "visa_read": false
  },
  "nuro|embedded software engineer intern": {
+  "color": "#D6336C",
   "company": "Nuro",
   "discipline": "hardware",
   "feed": "intern",
@@ -5360,7 +5389,7 @@
   "locations": [
    "Mountain View, CA"
   ],
-  "n": null,
+  "n": 50,
   "pay": null,
   "phd": false,
   "phd_only": false,
