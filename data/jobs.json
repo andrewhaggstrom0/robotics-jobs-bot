@@ -1225,7 +1225,6 @@
   "visa_read": true
  },
  "boston dynamics|systems test engineer co op": {
-  "color": "#0B6E82",
   "company": "Boston Dynamics",
   "discipline": "hardware",
   "feed": "intern",
@@ -4639,7 +4638,6 @@
   "visa_read": true
  },
  "mitre|autonomous systems intern": {
-  "color": "#8A5A2B",
   "company": "MITRE",
   "discipline": "robotics",
   "feed": "intern",
@@ -5375,7 +5373,6 @@
   "visa_read": false
  },
  "nuro|embedded software engineer intern": {
-  "color": "#D6336C",
   "company": "Nuro",
   "discipline": "hardware",
   "feed": "intern",
@@ -7695,7 +7692,7 @@
    "Arlington, VA"
   ],
   "n": 2,
-  "pay": "$77k to $116k/yr",
+  "pay": "$108k to $160k/yr",
   "phd": false,
   "phd_only": false,
   "posted": 1797969014,
@@ -10038,32 +10035,6 @@
   "visa": null,
   "visa_read": false
  },
- "trench group|ai robotics intern": {
-  "company": "Trench Group",
-  "discipline": "software",
-  "feed": "intern",
-  "id": "trench group|ai robotics intern",
-  "intern_flag": false,
-  "key": "trench.csod.com/ux/ats/careersite/1/requisition/1722/application",
-  "keys": [
-   "trench.csod.com/ux/ats/careersite/1/requisition/1722/application"
-  ],
-  "level": "intern",
-  "locations": [
-   "Scarborough, ON, Canada"
-  ],
-  "n": 38,
-  "pay": null,
-  "phd": false,
-  "phd_only": false,
-  "posted": 1798300003,
-  "scope": "title",
-  "source": "simplify:intern",
-  "title": "AI & Robotics Intern",
-  "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench",
-  "visa": null,
-  "visa_read": false
- },
  "trener robotics|robotics engineer lab technician intern": {
   "company": "Trener Robotics",
   "discipline": "robotics",
@@ -10220,32 +10191,6 @@
   "source": "lever:until",
   "title": "Robotics & Software Intern",
   "url": "https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c",
-  "visa": null,
-  "visa_read": true
- },
- "verne robotics|engineering intern": {
-  "company": "Verne Robotics",
-  "discipline": "robotics",
-  "feed": null,
-  "id": "verne robotics|engineering intern",
-  "intern_flag": false,
-  "key": "bb78cdd4-449b-49f0-bd10-2c62fc85f83b",
-  "keys": [
-   "bb78cdd4-449b-49f0-bd10-2c62fc85f83b"
-  ],
-  "level": "intern",
-  "locations": [
-   "San Francisco, CA"
-  ],
-  "n": null,
-  "pay": null,
-  "phd": false,
-  "phd_only": false,
-  "posted": 1768958478,
-  "scope": "robotics",
-  "source": "ashby:verne",
-  "title": "Engineering Intern",
-  "url": "https://jobs.ashbyhq.com/Verne/bb78cdd4-449b-49f0-bd10-2c62fc85f83b",
   "visa": null,
   "visa_read": true
  },
